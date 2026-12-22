@@ -9,7 +9,7 @@
   <meta property="og:title" content="Quality | ROENLYN">
   <meta property="og:description" content="From incoming inspection to final QC, explore the quality checks ROENLYN builds into every PCB and PCBA order.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
     (function () {
       try {
@@ -26,8 +26,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body data-page="quality" data-meta-key="meta.quality.description">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -50,6 +50,9 @@
     <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
     <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></symbol>
   </svg>
 
   <header class="masthead" id="top">
@@ -61,8 +64,8 @@
     <div class="nav-shell">
       <div class="container nav-row">
         <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img class="logo logo--light" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
-          <img class="logo logo--dark" src="assets/logo-dark.svg" width="350" height="100" alt="">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="390" height="100" alt="">
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
@@ -159,6 +162,153 @@
           </div>
         </section>
 
+    <section class="qa-metrics" aria-label="Quality at a glance" data-i18n-attr="aria-label:qmetrics.aria">
+          <div class="container">
+            <div class="qa-metric-grid">
+              <div class="qa-metric"><strong>100%</strong><span data-i18n="qmetrics.1.label">AOI coverage on all SMT lines</span></div>
+              <div class="qa-metric"><strong>3</strong><span data-i18n="qmetrics.2.label">Independent checks before shipment</span></div>
+              <div class="qa-metric"><strong>≥5</strong><span data-i18n="qmetrics.3.label">Boards sampled per batch for X-ray</span></div>
+              <div class="qa-metric"><strong>100%</strong><span data-i18n="qmetrics.4.label">Electrical test coverage on delivered boards</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section qstack" id="inspection-stack" aria-labelledby="qstackTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="qstack.eyebrow">The inspection stack</span></p>
+                <h2 id="qstackTitle" data-i18n="qstack.title">Different defects need different eyes.</h2>
+              </div>
+              <p class="section-intro" data-i18n="qstack.intro">SPI, AOI, X-ray, electrical test and functional fixtures work as one chain of evidence — not a final gamble.</p>
+            </div>
+            <div class="service-grid">
+              <article class="service-card inspect-card">
+                <div class="service-top">
+                  <span class="service-num">01</span>
+                  <span class="qa-tag" data-i18n="qstack.1.tag">Every print</span>
+                </div>
+                <h3 data-i18n="qstack.1.title">3D solder paste inspection</h3>
+                <p class="service-body" data-i18n="qstack.1.body">Inline SPI checks paste volume, height, area and alignment on every pad after printing. Out-of-spec prints are cleaned and reprinted before reflow.</p>
+              </article>
+              <article class="service-card inspect-card">
+                <div class="service-top">
+                  <span class="service-num">02</span>
+                  <span class="qa-tag" data-i18n="qstack.2.tag">100% of SMT boards</span>
+                </div>
+                <h3 data-i18n="qstack.2.title">3D automated optical inspection</h3>
+                <p class="service-body" data-i18n="qstack.2.body">After reflow, inline AOI checks component presence, polarity, alignment, tombstoning and solder joints on every SMT board.</p>
+              </article>
+              <article class="service-card inspect-card">
+                <div class="service-top">
+                  <span class="service-num">03</span>
+                  <span class="qa-tag" data-i18n="qstack.3.tag">≥5 boards per batch</span>
+                </div>
+                <h3 data-i18n="qstack.3.title">Digital X-ray</h3>
+                <p class="service-body" data-i18n="qstack.3.body">X-ray looks beneath BGA and QFN packages to analyse hidden bridges, voids and solder ball shape. Sampling starts at five boards per batch.</p>
+              </article>
+              <article class="service-card inspect-card">
+                <div class="service-top">
+                  <span class="service-num">04</span>
+                  <span class="qa-tag" data-i18n="qstack.4.tag">Fixture-free</span>
+                </div>
+                <h3 data-i18n="qstack.4.title">Flying probe test</h3>
+                <p class="service-body" data-i18n="qstack.4.body">A four-head flying probe checks opens, shorts and component values without fixture tooling — a natural fit for prototypes and quick-turn builds.</p>
+              </article>
+              <article class="service-card inspect-card">
+                <div class="service-top">
+                  <span class="service-num">05</span>
+                  <span class="qa-tag" data-i18n="qstack.5.tag">Up to 3,072 test points</span>
+                </div>
+                <h3 data-i18n="qstack.5.title">In-circuit test</h3>
+                <p class="service-body" data-i18n="qstack.5.body">Fixture-based ICT verifies opens, shorts, resistor and capacitor values, diode orientation and basic IC connectivity, with pass/fail logging per board.</p>
+              </article>
+              <article class="service-card inspect-card">
+                <div class="service-top">
+                  <span class="service-num">06</span>
+                  <span class="qa-tag" data-i18n="qstack.6.tag">Built around your product</span>
+                </div>
+                <h3 data-i18n="qstack.6.title">Functional test</h3>
+                <p class="service-body" data-i18n="qstack.6.body">Custom fixtures and test scripts simulate operating conditions: power-up, signal integrity, firmware loading and system-level behaviour.</p>
+              </article>
+            </div>
+            <p class="stack-note"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="qstack.note">The inspection plan is matched to your board: not every build needs every test, but every test result is recorded.</span></p>
+          </div>
+        </section>
+
+        <section class="section qstd" id="standards" aria-labelledby="qstdTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="qstd.eyebrow">Standards &amp; compliance</span></p>
+                <h2 id="qstdTitle" data-i18n="qstd.title">The rules behind the records.</h2>
+              </div>
+              <p class="section-intro" data-i18n="qstd.intro">We work to recognised international standards so your quality team can audit the result, not just take our word for it.</p>
+            </div>
+            <div class="standard-grid">
+              <article class="standard-card">
+                <span class="standard-code">ISO 9001:2015</span>
+                <h3 data-i18n="qstd.1.name">Quality management</h3>
+                <p data-i18n="qstd.1.body">A documented quality system covering fabrication, assembly, testing and shipment.</p>
+              </article>
+              <article class="standard-card">
+                <span class="standard-code">IATF 16949</span>
+                <h3 data-i18n="qstd.2.name">Automotive quality</h3>
+                <p data-i18n="qstd.2.body">Process controls for automotive programs, with PPAP and IMDS documentation available.</p>
+              </article>
+              <article class="standard-card">
+                <span class="standard-code">UL 796</span>
+                <h3 data-i18n="qstd.3.name">PCB safety recognition</h3>
+                <p data-i18n="qstd.3.body">For end products that require UL component recognition for the fabricated board.</p>
+              </article>
+              <article class="standard-card">
+                <span class="standard-code">IPC Class 2/3</span>
+                <h3 data-i18n="qstd.4.name">Workmanship and acceptability</h3>
+                <p data-i18n="qstd.4.body">We work to IPC-A-600, IPC-6012, IPC-A-610 and J-STD-001 criteria, with Class 3 available for high-reliability builds.</p>
+              </article>
+              <article class="standard-card">
+                <span class="standard-code">ISO 14001:2015</span>
+                <h3 data-i18n="qstd.5.name">Environmental management</h3>
+                <p data-i18n="qstd.5.body">Lead-free processing, waste controls and energy-conscious operations across the facility.</p>
+              </article>
+              <article class="standard-card">
+                <span class="standard-code">RoHS &amp; REACH</span>
+                <h3 data-i18n="qstd.6.name">Restricted substances</h3>
+                <p data-i18n="qstd.6.body">Lead-free assembly lines and material declaration reports available per board.</p>
+              </article>
+            </div>
+            <p class="standard-note"><span data-i18n="qstd.note">Certificates and their scope depend on the specific product and program. Ask us which documents apply before you place your order.</span></p>
+          </div>
+        </section>
+
+        <section class="section qtrace" id="traceability" aria-labelledby="qtraceTitle">
+          <div class="container qtrace-grid">
+            <div class="qtrace-copy">
+              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="qtrace.eyebrow">The paper trail</span></p>
+              <h2 id="qtraceTitle" data-i18n="qtrace.title">Proof that travels with the product.</h2>
+              <p class="qtrace-body" data-i18n="qtrace.body">Quality is not only what we inspect. It is what we can show you afterwards. Documentation can be packed with each shipment so your quality team receives the evidence it needs.</p>
+            </div>
+            <ol class="trace-list">
+              <li>
+                <span class="trace-num">01</span>
+                <div><h3 data-i18n="qtrace.1.title">Serialized traceability</h3><p data-i18n="qtrace.1.body">Boards can be serialized and tracked through production, with digital inspection records kept for the lot.</p></div>
+              </li>
+              <li>
+                <span class="trace-num">02</span>
+                <div><h3 data-i18n="qtrace.2.title">First-article &amp; inspection reports</h3><p data-i18n="qtrace.2.body">Dimensional, visual and sample results documented for the build.</p></div>
+              </li>
+              <li>
+                <span class="trace-num">03</span>
+                <div><h3 data-i18n="qtrace.3.title">Material declarations</h3><p data-i18n="qtrace.3.body">Material and finish information for the parts and processes used on your board.</p></div>
+              </li>
+              <li>
+                <span class="trace-num">04</span>
+                <div><h3 data-i18n="qtrace.4.title">Test logs &amp; certificate of conformance</h3><p data-i18n="qtrace.4.body">Electrical and functional test results, pass/fail records and shipping documents ready for your quality file.</p></div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
     <section class="cta-band" id="contact" aria-labelledby="ctaTitle">
           <div class="cta-trace" aria-hidden="true"></div>
           <div class="container cta-inner">
@@ -181,7 +331,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+          <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
         </a>
         <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
       </div>

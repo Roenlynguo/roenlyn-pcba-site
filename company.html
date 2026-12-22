@@ -9,7 +9,7 @@
   <meta property="og:title" content="Company | ROENLYN">
   <meta property="og:description" content="Inside ROENLYN: our facility, team, and approach to PCB fabrication, component sourcing, and SMT assembly.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
     (function () {
       try {
@@ -26,8 +26,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body data-page="company" data-meta-key="meta.company.description">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -50,6 +50,9 @@
     <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
     <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></symbol>
   </svg>
 
   <header class="masthead" id="top">
@@ -61,8 +64,8 @@
     <div class="nav-shell">
       <div class="container nav-row">
         <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img class="logo logo--light" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
-          <img class="logo logo--dark" src="assets/logo-dark.svg" width="350" height="100" alt="">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="390" height="100" alt="">
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
@@ -138,6 +141,107 @@
           </div>
         </section>
 
+    <section class="section cstats" id="scale" aria-labelledby="cstatsTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cstats.eyebrow">At a glance</span></p>
+                <h2 id="cstatsTitle" data-i18n="cstats.title">Capacity you can count on.</h2>
+              </div>
+              <p class="section-intro" data-i18n="cstats.intro">The people, floor space and equipment behind every order — and the reach they support.</p>
+            </div>
+            <div class="number-grid">
+              <div class="number-card"><strong>45,000 m²</strong><span data-i18n="cstats.1.label">Production facility</span></div>
+              <div class="number-card"><strong>9</strong><span data-i18n="cstats.2.label">SMT lines</span></div>
+              <div class="number-card"><strong>4</strong><span data-i18n="cstats.3.label">DIP lines</span></div>
+              <div class="number-card"><strong>600+</strong><span data-i18n="cstats.4.label">Team members</span></div>
+              <div class="number-card"><strong>60+</strong><span data-i18n="cstats.5.label">Countries served</span></div>
+              <div class="number-card"><strong>8M</strong><span data-i18n="cstats.6.label">SMT placements per day</span></div>
+            </div>
+            <p class="number-note"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-globe"></use></svg><span data-i18n="cstats.note">Serving buyers and engineers across North America, Asia Pacific, the Middle East &amp; Africa and South America.</span></p>
+          </div>
+        </section>
+
+        <section class="section ctour" id="inside-the-facility" aria-labelledby="ctourTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ctour.eyebrow">Inside the facility</span></p>
+                <h2 id="ctourTitle" data-i18n="ctour.title">Four zones. One continuous line of sight.</h2>
+              </div>
+              <p class="section-intro" data-i18n="ctour.intro">Each stage has its own discipline and hands clean data to the next, so nothing gets lost between departments.</p>
+            </div>
+            <ol class="process-grid">
+              <li class="process-step">
+                <span class="process-num">01</span>
+                <h3 data-i18n="ctour.1.title">Fabrication engineering</h3>
+                <p data-i18n="ctour.1.body">DFM review, stack-up planning, tooling and panelization before the first copper layer is etched.</p>
+              </li>
+              <li class="process-step">
+                <span class="process-num">02</span>
+                <h3 data-i18n="ctour.2.title">SMT &amp; DIP production</h3>
+                <p data-i18n="ctour.2.body">Nine SMT lines and four DIP lines for high-speed placement, wave, selective and hand soldering.</p>
+              </li>
+              <li class="process-step">
+                <span class="process-num">03</span>
+                <h3 data-i18n="ctour.3.title">Inspection &amp; test</h3>
+                <p data-i18n="ctour.3.body">3D SPI, AOI, X-ray, flying probe, ICT and functional fixtures under one quality team.</p>
+              </li>
+              <li class="process-step">
+                <span class="process-num">04</span>
+                <h3 data-i18n="ctour.4.title">Coating, box build &amp; fulfillment</h3>
+                <p data-i18n="ctour.4.body">Conformal coating, potting, ultrasonic cleaning, final assembly and export-ready packing.</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="section cvalues" id="principles" aria-labelledby="cvaluesTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cvalues.eyebrow">How we work</span></p>
+                <h2 id="cvaluesTitle" data-i18n="cvalues.title">Principles we don't route around.</h2>
+              </div>
+              <p class="section-intro" data-i18n="cvalues.intro">The habits behind every quotation, build and shipment.</p>
+            </div>
+            <div class="service-grid service-grid--four">
+              <article class="service-card value-card">
+                <div class="service-top">
+                  <span class="service-num">01</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+                </div>
+                <h3 data-i18n="cvalues.1.title">Inspect before shipment</h3>
+                <p class="service-body" data-i18n="cvalues.1.body">Every board is reviewed and tested. We would rather find the problem here than let it reach your production line.</p>
+              </article>
+              <article class="service-card value-card">
+                <div class="service-top">
+                  <span class="service-num">02</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+                </div>
+                <h3 data-i18n="cvalues.2.title">Own the whole build</h3>
+                <p class="service-body" data-i18n="cvalues.2.body">From fabrication and components to finished assemblies, responsibility stays with one team.</p>
+              </article>
+              <article class="service-card value-card">
+                <div class="service-top">
+                  <span class="service-num">03</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></span>
+                </div>
+                <h3 data-i18n="cvalues.3.title">Share the data</h3>
+                <p class="service-body" data-i18n="cvalues.3.body">Clear DFM feedback, test results and status updates, in plain language and on schedule.</p>
+              </article>
+              <article class="service-card value-card">
+                <div class="service-top">
+                  <span class="service-num">04</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-swap"></use></svg></span>
+                </div>
+                <h3 data-i18n="cvalues.4.title">Keep improving</h3>
+                <p class="service-body" data-i18n="cvalues.4.body">We track quality data, close corrective actions and keep updating our process technology.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
     <section class="cta-band" id="contact" aria-labelledby="ctaTitle">
           <div class="cta-trace" aria-hidden="true"></div>
           <div class="container cta-inner">
@@ -160,7 +264,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+          <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
         </a>
         <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
       </div>

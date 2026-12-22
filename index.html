@@ -9,7 +9,7 @@
   <meta property="og:title" content="ROENLYN — From bare board to finished product">
   <meta property="og:description" content="PCB fabrication, component sourcing, SMT assembly, and testing under one roof.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
     (function () {
       try {
@@ -26,8 +26,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -50,6 +50,9 @@
     <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
     <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></symbol>
   </svg>
 
   <header class="masthead" id="top">
@@ -61,8 +64,8 @@
     <div class="nav-shell">
       <div class="container nav-row">
         <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img class="logo logo--light" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
-          <img class="logo logo--dark" src="assets/logo-dark.svg" width="350" height="100" alt="">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="390" height="100" alt="">
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
@@ -178,13 +181,58 @@
       </div>
     </section>
 
+    <!-- EXPLORE -->
+    <section class="section explore" id="explore" aria-labelledby="exploreTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="explore.eyebrow">Go deeper</span></p>
+            <h2 id="exploreTitle" data-i18n="explore.title">One site. Five ways to see how we build.</h2>
+          </div>
+          <p class="section-intro" data-i18n="explore.intro">The homepage gives you the overview. Each dedicated page opens the drawer on the details — specifications, equipment, sectors and answers.</p>
+        </div>
+        <div class="explore-grid">
+          <a class="explore-card" href="capabilities.html" data-internal data-base="capabilities.html">
+            <span class="explore-top"><span class="explore-num">01</span><span class="explore-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span></span>
+            <h3 data-i18n="explore.capabilities.title">Six disciplines, one floor</h3>
+            <p data-i18n="explore.capabilities.text">Fabrication, assembly, soldering, coating, testing and box build — plus the numbers behind them.</p>
+            <span class="explore-link"><span data-i18n="nav.capabilities">Capabilities</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
+          <a class="explore-card" href="industries.html" data-internal data-base="industries.html">
+            <span class="explore-top"><span class="explore-num">02</span><span class="explore-icon" aria-hidden="true"><svg class="icon"><use href="#i-globe"></use></svg></span></span>
+            <h3 data-i18n="explore.industries.title">Eight sectors, tuned differently</h3>
+            <p data-i18n="explore.industries.text">What changes for industrial, telecom, IoT, audio, automotive, medical, energy and aerospace builds.</p>
+            <span class="explore-link"><span data-i18n="nav.industries">Industries</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
+          <a class="explore-card" href="quality.html" data-internal data-base="quality.html">
+            <span class="explore-top"><span class="explore-num">03</span><span class="explore-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span></span>
+            <h3 data-i18n="explore.quality.title">The proof behind the promise</h3>
+            <p data-i18n="explore.quality.text">Inside the inspection stack, the standards we work to and the records that ship with your order.</p>
+            <span class="explore-link"><span data-i18n="nav.quality">Quality</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
+          <a class="explore-card" href="company.html" data-internal data-base="company.html">
+            <span class="explore-top"><span class="explore-num">04</span><span class="explore-icon" aria-hidden="true"><svg class="icon"><use href="#i-factory"></use></svg></span></span>
+            <h3 data-i18n="explore.company.title">The people and the floor</h3>
+            <p data-i18n="explore.company.text">Capacity, factory zones, principles and the footprint behind 60+ export markets.</p>
+            <span class="explore-link"><span data-i18n="nav.company">Company</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
+          <a class="explore-card" href="faq.html" data-internal data-base="faq.html">
+            <span class="explore-top"><span class="explore-num">05</span><span class="explore-icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span></span>
+            <h3 data-i18n="explore.faq.title">A clearer starting line</h3>
+            <p data-i18n="explore.faq.text">RFQ file list, lead-time questions, a plain-language glossary and the details buyers ask us most.</p>
+            <span class="explore-link"><span data-i18n="nav.faq">FAQ</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- CAPABILITIES -->
     <section class="section capabilities" id="capabilities" aria-labelledby="capTitle">
       <div class="container">
         <div class="section-head" data-reveal>
           <div>
             <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cap.eyebrow">What we do</span></p>
-            <h2 id="capTitle" data-i18n="cap.title">Three capabilities. One accountable team.</h2>
+            <h2 id="capTitle" data-i18n="cap.title">Six capabilities. One accountable team.</h2>
           </div>
           <p class="section-intro" data-i18n="cap.intro">Keep development, purchasing, and production in sync with a manufacturing partner that handles the whole build.</p>
         </div>
@@ -229,17 +277,68 @@
           <article class="service-card" data-reveal>
             <div class="service-top">
               <span class="service-num">03</span>
-              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg></span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
             </div>
-            <h3 data-i18n="cap.03.title">Testing &amp; Box Build</h3>
-            <p class="service-body" data-i18n="cap.03.body">Test, protect, and package your product so it arrives ready for the next step.</p>
+            <h3 data-i18n="cap.03.title">Testing &amp; Inspection</h3>
+            <p class="service-body" data-i18n="cap.03.body">Electrical and functional tests catch defects before the assembly leaves the floor.</p>
             <ul class="spec-list" role="list">
               <li data-i18n="cap.03.spec1">ICT and functional testing</li>
-              <li data-i18n="cap.03.spec2">Conformal coating</li>
-              <li data-i18n="cap.03.spec3">Box build and export packing</li>
+              <li data-i18n="cap.03.spec2">Flying probe &amp; X-ray inspection</li>
+              <li data-i18n="cap.03.spec3">Test reports &amp; traceability</li>
             </ul>
             <button class="text-link js-quote" type="button" data-service="box">
-              <span data-i18n="cap.03.cta">Talk about your build</span>
+              <span data-i18n="cap.03.cta">Plan your test strategy</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </article>
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-plug"></use></svg></span>
+            </div>
+            <h3 data-i18n="cap.04.title">Through-Hole &amp; Soldering</h3>
+            <p class="service-body" data-i18n="cap.04.body">Mixed-technology builds that bring connectors, power parts and fine-pitch SMT together.</p>
+            <ul class="spec-list" role="list">
+              <li data-i18n="cap.04.spec1">Wave &amp; selective soldering</li>
+              <li data-i18n="cap.04.spec2">Hand soldering &amp; rework</li>
+              <li data-i18n="cap.04.spec3">Press-fit connectors</li>
+            </ul>
+            <button class="text-link js-quote" type="button" data-service="turnkey">
+              <span data-i18n="cap.04.cta">Talk through your mixed build</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </article>
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">05</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            </div>
+            <h3 data-i18n="cap.05.title">Conformal Coating &amp; Cleaning</h3>
+            <p class="service-body" data-i18n="cap.05.body">Protect the assembly from moisture, dust, chemicals and the wear of service life.</p>
+            <ul class="spec-list" role="list">
+              <li data-i18n="cap.05.spec1">Acrylic, silicone &amp; urethane coatings</li>
+              <li data-i18n="cap.05.spec2">Selective or full coating</li>
+              <li data-i18n="cap.05.spec3">Ultrasonic &amp; DI-water cleaning</li>
+            </ul>
+            <button class="text-link js-quote" type="button" data-service="box">
+              <span data-i18n="cap.05.cta">Protect your assembly</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </article>
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">06</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg></span>
+            </div>
+            <h3 data-i18n="cap.06.title">Component Sourcing &amp; Box Build</h3>
+            <p class="service-body" data-i18n="cap.06.body">One accountable partner for the bill of materials and the finished unit.</p>
+            <ul class="spec-list" role="list">
+              <li data-i18n="cap.06.spec1">BOM review &amp; component sourcing</li>
+              <li data-i18n="cap.06.spec2">Kitting &amp; alternate-part validation</li>
+              <li data-i18n="cap.06.spec3">Cable, enclosure &amp; final assembly</li>
+            </ul>
+            <button class="text-link js-quote" type="button" data-service="turnkey">
+              <span data-i18n="cap.06.cta">Get a turnkey quote</span>
               <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </button>
           </article>
@@ -532,7 +631,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+          <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
         </a>
         <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
       </div>

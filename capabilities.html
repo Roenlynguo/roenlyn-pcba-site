@@ -9,7 +9,7 @@
   <meta property="og:title" content="Capabilities | ROENLYN">
   <meta property="og:description" content="Explore ROENLYN PCB fabrication, SMT assembly, and testing &amp; box build capabilities, then request a quote.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
     (function () {
       try {
@@ -26,8 +26,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body data-page="capabilities" data-meta-key="meta.capabilities.description">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -50,6 +50,9 @@
     <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
     <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
     <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></symbol>
   </svg>
 
   <header class="masthead" id="top">
@@ -61,8 +64,8 @@
     <div class="nav-shell">
       <div class="container nav-row">
         <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img class="logo logo--light" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
-          <img class="logo logo--dark" src="assets/logo-dark.svg" width="350" height="100" alt="">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="390" height="100" alt="">
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
@@ -109,7 +112,7 @@
             <div class="section-head" data-reveal>
               <div>
                 <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cap.eyebrow">What we do</span></p>
-                <h2 id="capTitle" data-i18n="cap.title">Three capabilities. One accountable team.</h2>
+                <h2 id="capTitle" data-i18n="cap.title">Six capabilities. One accountable team.</h2>
               </div>
               <p class="section-intro" data-i18n="cap.intro">Keep development, purchasing, and production in sync with a manufacturing partner that handles the whole build.</p>
             </div>
@@ -154,17 +157,181 @@
               <article class="service-card" data-reveal>
                 <div class="service-top">
                   <span class="service-num">03</span>
-                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg></span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
                 </div>
-                <h3 data-i18n="cap.03.title">Testing &amp; Box Build</h3>
-                <p class="service-body" data-i18n="cap.03.body">Test, protect, and package your product so it arrives ready for the next step.</p>
+                <h3 data-i18n="cap.03.title">Testing &amp; Inspection</h3>
+                <p class="service-body" data-i18n="cap.03.body">Electrical and functional tests catch defects before the assembly leaves the floor.</p>
                 <ul class="spec-list" role="list">
                   <li data-i18n="cap.03.spec1">ICT and functional testing</li>
-                  <li data-i18n="cap.03.spec2">Conformal coating</li>
-                  <li data-i18n="cap.03.spec3">Box build and export packing</li>
+                  <li data-i18n="cap.03.spec2">Flying probe &amp; X-ray inspection</li>
+                  <li data-i18n="cap.03.spec3">Test reports &amp; traceability</li>
                 </ul>
                 <button class="text-link js-quote" type="button" data-service="box">
-                  <span data-i18n="cap.03.cta">Talk about your build</span>
+                  <span data-i18n="cap.03.cta">Plan your test strategy</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </article>
+              <article class="service-card">
+                <div class="service-top">
+                  <span class="service-num">04</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-plug"></use></svg></span>
+                </div>
+                <h3 data-i18n="cap.04.title">Through-Hole &amp; Soldering</h3>
+                <p class="service-body" data-i18n="cap.04.body">Mixed-technology builds that bring connectors, power parts and fine-pitch SMT together.</p>
+                <ul class="spec-list" role="list">
+                  <li data-i18n="cap.04.spec1">Wave &amp; selective soldering</li>
+                  <li data-i18n="cap.04.spec2">Hand soldering &amp; rework</li>
+                  <li data-i18n="cap.04.spec3">Press-fit connectors</li>
+                </ul>
+                <button class="text-link js-quote" type="button" data-service="turnkey">
+                  <span data-i18n="cap.04.cta">Talk through your mixed build</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </article>
+              <article class="service-card">
+                <div class="service-top">
+                  <span class="service-num">05</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+                </div>
+                <h3 data-i18n="cap.05.title">Conformal Coating &amp; Cleaning</h3>
+                <p class="service-body" data-i18n="cap.05.body">Protect the assembly from moisture, dust, chemicals and the wear of service life.</p>
+                <ul class="spec-list" role="list">
+                  <li data-i18n="cap.05.spec1">Acrylic, silicone &amp; urethane coatings</li>
+                  <li data-i18n="cap.05.spec2">Selective or full coating</li>
+                  <li data-i18n="cap.05.spec3">Ultrasonic &amp; DI-water cleaning</li>
+                </ul>
+                <button class="text-link js-quote" type="button" data-service="box">
+                  <span data-i18n="cap.05.cta">Protect your assembly</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </article>
+              <article class="service-card">
+                <div class="service-top">
+                  <span class="service-num">06</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg></span>
+                </div>
+                <h3 data-i18n="cap.06.title">Component Sourcing &amp; Box Build</h3>
+                <p class="service-body" data-i18n="cap.06.body">One accountable partner for the bill of materials and the finished unit.</p>
+                <ul class="spec-list" role="list">
+                  <li data-i18n="cap.06.spec1">BOM review &amp; component sourcing</li>
+                  <li data-i18n="cap.06.spec2">Kitting &amp; alternate-part validation</li>
+                  <li data-i18n="cap.06.spec3">Cable, enclosure &amp; final assembly</li>
+                </ul>
+                <button class="text-link js-quote" type="button" data-service="turnkey">
+                  <span data-i18n="cap.06.cta">Get a turnkey quote</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+    <section class="section capspec" id="capability-specs" aria-labelledby="capspecTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="capspec.eyebrow">Technical snapshot</span></p>
+                <h2 id="capspecTitle" data-i18n="capspec.title">The numbers behind your build.</h2>
+              </div>
+              <p class="section-intro" data-i18n="capspec.intro">A quick reference for the envelopes we work in. Send your stack-up or assembly files and our engineers will confirm the exact process for your design.</p>
+            </div>
+            <div class="spec-panels">
+              <article class="spec-panel">
+                <div class="spec-panel-head">
+                  <span class="spec-panel-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+                  <div>
+                    <h3 data-i18n="capspec.fab.title">PCB fabrication</h3>
+                    <p data-i18n="capspec.fab.lede">From a two-layer control board to a high-density or heavy-copper build.</p>
+                  </div>
+                </div>
+                <dl class="spec-rows">
+                  <div class="spec-row"><dt data-i18n="capspec.fab1.t">2–32 layers</dt><dd data-i18n="capspec.fab1.d">Quick-turn two-layer boards through complex high-layer backplanes.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.fab2.t">HDI &amp; microvias</dt><dd data-i18n="capspec.fab2.d">Laser-drilled 75 µm microvias, stacked or staggered, with via-in-pad options.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.fab3.t">Heavy copper</dt><dd data-i18n="capspec.fab3.d">Up to 12 oz copper for power distribution, busbar replacement and thermal management.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.fab4.t">Controlled impedance</dt><dd data-i18n="capspec.fab4.d">±5% tolerance, TDR-verified, for single-ended and differential pairs.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.fab5.t">Materials</dt><dd data-i18n="capspec.fab5.d">Standard and high-Tg FR-4, polyimide, Rogers high-frequency laminates and metal-core.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.fab6.t">Surface finishes</dt><dd data-i18n="capspec.fab6.d">ENIG, HASL, OSP, immersion silver or tin, and hard gold for edge fingers.</dd></div>
+                </dl>
+              </article>
+              <article class="spec-panel">
+                <div class="spec-panel-head">
+                  <span class="spec-panel-icon" aria-hidden="true"><svg class="icon"><use href="#i-chip"></use></svg></span>
+                  <div>
+                    <h3 data-i18n="capspec.asm.title">SMT &amp; assembly</h3>
+                    <p data-i18n="capspec.asm.lede">High-speed placement, mixed-technology soldering and test under one roof.</p>
+                  </div>
+                </div>
+                <dl class="spec-rows">
+                  <div class="spec-row"><dt data-i18n="capspec.asm1.t">01005 to fine-pitch BGA</dt><dd data-i18n="capspec.asm1.d">Passives down to 01005 plus BGA, QFN, QFP and PoP packages.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.asm2.t">8M placements per day</dt><dd data-i18n="capspec.asm2.d">Nine SMT lines combining high-speed placement with rapid changeover.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.asm3.t">100% AOI coverage</dt><dd data-i18n="capspec.asm3.d">3D solder paste inspection before reflow, then 3D AOI on every SMT board.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.asm4.t">X-ray &amp; electrical test</dt><dd data-i18n="capspec.asm4.d">Digital X-ray for hidden joints, plus flying probe or ICT per build.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.asm5.t">Soldering &amp; protection</dt><dd data-i18n="capspec.asm5.d">Lead-free reflow, wave, selective and hand soldering; conformal coating and potting.</dd></div>
+                  <div class="spec-row"><dt data-i18n="capspec.asm6.t">Box build &amp; packing</dt><dd data-i18n="capspec.asm6.d">Final assembly, labeling and export-ready packing for the finished unit.</dd></div>
+                </dl>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section capmodels" id="delivery-models" aria-labelledby="capmodelsTitle">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="capsmodel.eyebrow">Choose your route</span></p>
+                <h2 id="capmodelsTitle" data-i18n="capsmodel.title">From first article to repeat production.</h2>
+              </div>
+              <p class="section-intro" data-i18n="capsmodel.intro">Start where you are. We scale the process, inspection and paperwork to match the stage of your product.</p>
+            </div>
+            <div class="service-grid">
+              <article class="service-card">
+                <div class="service-top">
+                  <span class="service-num">01</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+                </div>
+                <h3 data-i18n="capsmodel.1.title">Prototype &amp; NPI</h3>
+                <p class="service-body" data-i18n="capsmodel.1.body">Validate the design with quick-turn samples and engineering feedback before committing to volume.</p>
+                <ul class="spec-list" role="list">
+                  <li data-i18n="capsmodel.1.b1">DFM review before tooling</li>
+                  <li data-i18n="capsmodel.1.b2">Small-batch builds for design validation</li>
+                  <li data-i18n="capsmodel.1.b3">First-article inspection feedback</li>
+                </ul>
+                <button class="text-link js-quote" type="button" data-service="turnkey">
+                  <span data-i18n="capsmodel.1.cta">Start a prototype</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </article>
+              <article class="service-card">
+                <div class="service-top">
+                  <span class="service-num">02</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+                </div>
+                <h3 data-i18n="capsmodel.2.title">Pilot &amp; mid-volume</h3>
+                <p class="service-body" data-i18n="capsmodel.2.body">Repeatable builds for product launches, field trials and specialist equipment.</p>
+                <ul class="spec-list" role="list">
+                  <li data-i18n="capsmodel.2.b1">Dedicated stencils and test fixtures</li>
+                  <li data-i18n="capsmodel.2.b2">BOM kitting and qualified alternates</li>
+                  <li data-i18n="capsmodel.2.b3">Same process controls run after run</li>
+                </ul>
+                <button class="text-link js-quote" type="button" data-service="turnkey">
+                  <span data-i18n="capsmodel.2.cta">Plan a pilot build</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+              </article>
+              <article class="service-card">
+                <div class="service-top">
+                  <span class="service-num">03</span>
+                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-factory"></use></svg></span>
+                </div>
+                <h3 data-i18n="capsmodel.3.title">Volume production</h3>
+                <p class="service-body" data-i18n="capsmodel.3.body">Repeatable output on nine SMT lines, with inspection and traceability built into every step.</p>
+                <ul class="spec-list" role="list">
+                  <li data-i18n="capsmodel.3.b1">High-speed placement up to 8M per day</li>
+                  <li data-i18n="capsmodel.3.b2">100% AOI and electrical test</li>
+                  <li data-i18n="capsmodel.3.b3">Traceable records and export-ready packing</li>
+                </ul>
+                <button class="text-link js-quote" type="button" data-service="turnkey">
+                  <span data-i18n="capsmodel.3.cta">Scale your build</span>
                   <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
                 </button>
               </article>
@@ -194,7 +361,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
-          <img src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+          <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
         </a>
         <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
       </div>

@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 100" role="img" aria-label="ROENLYN">
-  <text x="175" y="69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" letter-spacing="4">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 100" role="img" aria-label="ROENLYN">
+  <defs>
+    <linearGradient id="roenlyn-mark-gradient" x1="8" y1="6" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB15E"/>
+      <stop offset="1" stop-color="#FF7E3B"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 12) scale(1.1875)">
+    <rect width="64" height="64" rx="15" fill="url(#roenlyn-mark-gradient)"/>
+    <path d="M21 48V16h12c9.5 0 15 4.5 15 11.5S42.5 39 33 39H21M33.5 39 46.5 49" fill="none" stroke="#0C222D" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="241" y="67" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700" letter-spacing="3.2">
     <tspan fill="#1b2620">R</tspan><tspan fill="#c64c1d">O</tspan><tspan fill="#1b2620">ENLYN</tspan>
   </text>
 </svg>
