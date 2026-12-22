@@ -1,0 +1,941 @@
+(() => {
+  "use strict";
+
+  const EN = {
+    "meta.title": "HUAXING PCBA | PCB Fabrication & SMT Assembly in Shenzhen",
+    "meta.description": "Factory-direct PCB fabrication, SMT assembly, and box build from Shenzhen. Explore HUAXING PCBA capabilities and request a quote.",
+    "a11y.skip": "Skip to main content",
+    "topbar.note": "Factory-direct PCB & PCBA manufacturing from Shenzhen",
+    "topbar.hours": "Sales desk · Mon–Fri, UTC+8",
+    "nav.capabilities": "Capabilities",
+    "nav.industries": "Industries",
+    "nav.quality": "Quality",
+    "nav.company": "Company",
+    "nav.faq": "FAQ",
+    "nav.quote": "Get a quote",
+    "nav.homeLabel": "ROENLYN — Home",
+    "nav.primaryLabel": "Primary navigation",
+    "nav.mobileLabel": "Mobile navigation",
+    "nav.langSwitch": "Switch to Spanish",
+    "nav.openMenu": "Open menu",
+    "nav.closeMenu": "Close menu",
+    "hero.eyebrow": "PCB fabrication · SMT assembly · Box build",
+    "hero.title1": "From bare board",
+    "hero.title2": "to finished",
+    "hero.title3": "product.",
+    "hero.body": "HUAXING manufactures PCBs, sources components, and assembles electronics under one roof in Shenzhen — so your team can move from prototype to production without the handoffs.",
+    "hero.quote": "Request a quote",
+    "hero.explore": "Explore capabilities",
+    "hero.proof1": "Factory-direct pricing",
+    "hero.proof2": "Free DFM review",
+    "hero.proof3": "IPC Class 2/3",
+    "hero.boardAlt": "Blue industrial control circuit board with connectors and heatsink",
+    "hero.panelKicker": "In-house, end to end",
+    "hero.stampLabel": "AOI coverage",
+    "hero.panelTitle": "One partner. Every step.",
+    "hero.spec1": "Fabrication",
+    "hero.spec2": "Assembly",
+    "hero.spec3": "Testing",
+    "stats.aria": "Company at a glance",
+    "stats.facility": "Shenzhen facility",
+    "stats.smt": "SMT lines",
+    "stats.countries": "Countries served",
+    "stats.aoi": "AOI coverage on SMT",
+    "trust.label": "Quality systems:",
+    "cap.eyebrow": "What we do",
+    "cap.title": "Three capabilities. One accountable team.",
+    "cap.intro": "Keep development, purchasing, and production in sync with a manufacturing partner that handles the whole build.",
+    "cap.01.title": "PCB Fabrication",
+    "cap.01.body": "Rigid, flex, and rigid-flex boards — from quick-turn prototypes to repeat production.",
+    "cap.01.spec1": "2–32 layers",
+    "cap.01.spec2": "HDI, rigid-flex & heavy copper",
+    "cap.01.spec3": "Controlled impedance to ±5%",
+    "cap.01.cta": "Get a PCB quote",
+    "cap.02.title": "SMT Assembly",
+    "cap.02.body": "Fine-pitch placement with in-line inspection at every critical step.",
+    "cap.02.spec1": "8M placements per day",
+    "cap.02.spec2": "01005 passives to fine-pitch BGA",
+    "cap.02.spec3": "AOI and X-ray inspection",
+    "cap.02.cta": "Get an assembly quote",
+    "cap.03.title": "Testing & Box Build",
+    "cap.03.body": "Test, protect, and package your product so it arrives ready for the next step.",
+    "cap.03.spec1": "ICT and functional testing",
+    "cap.03.spec2": "Conformal coating",
+    "cap.03.spec3": "Box build and export packing",
+    "cap.03.cta": "Talk about your build",
+    "ind.eyebrow": "Where we build",
+    "ind.title": "Engineered for the products you're shipping next.",
+    "ind.intro": "Different boards. Different demands. We tune materials, process, and inspection to the job.",
+    "ind.01.tag": "01 / Industrial",
+    "ind.01.title": "Industrial Control",
+    "ind.01.lead": "Reliability that holds up shift after shift.",
+    "ind.01.body": "Motion controllers, PLCs, and motor drives built for heat, vibration, and long service life.",
+    "ind.01.spec1": "Heavy copper up to 12 oz",
+    "ind.01.spec2": "−40 to +125°C operating range",
+    "ind.01.spec3": "High-Tg FR-4 and polyimide options",
+    "ind.01.cta": "Discuss an industrial board",
+    "ind.01.alt": "Green industrial PCI circuit board with gold edge connector",
+    "ind.02.tag": "02 / IoT & Communication",
+    "ind.02.title": "IoT & Communication",
+    "ind.02.lead": "Small form factor. Strong connection.",
+    "ind.02.body": "Wireless modules, gateways, and sensor nodes with the RF performance your certification team expects.",
+    "ind.02.spec1": "Rigid-flex up to 8 layers",
+    "ind.02.spec2": "RF impedance control to ±5%",
+    "ind.02.spec3": "Rogers + FR-4 hybrid stack-ups",
+    "ind.02.cta": "Discuss an IoT board",
+    "ind.02.alt": "Green GSM and STM32 wireless communication circuit board",
+    "ind.03.tag": "03 / Consumer & Audio",
+    "ind.03.title": "Consumer & Audio",
+    "ind.03.lead": "From first build to full volume.",
+    "ind.03.body": "HDI and mixed-technology assemblies for smart-home, audio, and connected consumer products.",
+    "ind.03.spec1": "Any-layer HDI with 75 µm microvias",
+    "ind.03.spec2": "01005 passives and fine-pitch BGA",
+    "ind.03.spec3": "High-volume production on 9 SMT lines",
+    "ind.03.cta": "Discuss a consumer build",
+    "ind.03.alt": "Red smart-home control circuit board with multiple connectors",
+    "ind.more": "Also supporting automotive, medical, and energy programs. Ask us about the documentation your project needs.",
+    "ind.moreCta": "Ask about your industry",
+    "quality.eyebrow": "Quality, built in",
+    "quality.title": "Checked at every step. Traceable to the last.",
+    "quality.body": "Quality isn't a final inspection here. It's a chain of checks built into the line, with records that travel with your order.",
+    "quality.chip1": "100% AOI",
+    "quality.chip2": "3D SPI",
+    "quality.chip3": "X-ray inspection",
+    "quality.chip4": "IPC Class 2/3",
+    "quality.step1.title": "Incoming inspection",
+    "quality.step1.body": "Boards and components are checked for dimensions, date codes, and solderability.",
+    "quality.step2.title": "Solder paste inspection",
+    "quality.step2.body": "3D SPI measures paste volume and alignment before reflow.",
+    "quality.step3.title": "AOI + X-ray",
+    "quality.step3.body": "3D optical inspection on every board; X-ray for hidden BGA and QFN joints.",
+    "quality.step4.title": "Electrical & functional test",
+    "quality.step4.body": "ICT, flying probe, and custom functional fixtures validate the build.",
+    "quality.step5.title": "Final QC & packing",
+    "quality.step5.body": "Visual inspection, documentation, and export packing before dispatch.",
+    "company.eyebrow": "Direct from Shenzhen",
+    "company.title": "A real factory. A direct line to your team.",
+    "company.body": "HUAXING was built by manufacturing people, not traders. From our 45,000 m² facility in Fuyong, Shenzhen, our engineers review your files, flag issues early, and keep your project moving.",
+    "company.point1": "Free DFM review before you commit to production",
+    "company.point2": "Direct access to process engineers",
+    "company.point3": "One team from prototype through volume",
+    "company.cta": "Talk to our team",
+    "company.altMain": "Surface-mount production line inside the HUAXING factory in Shenzhen",
+    "company.altLab": "Inspection workstation at the HUAXING factory",
+    "company.capMain": "SMT line · Fuyong, Shenzhen",
+    "company.capLab": "Inspection workstation",
+    "company.badge1": "45,000 m² facility",
+    "company.badge2": "Fuyong, Shenzhen",
+    "process.nav": "How we work",
+    "process.eyebrow": "How we work",
+    "process.title": "A clear path from files to freight.",
+    "process.intro": "No black boxes. You'll know what happens next, who owns it, and what we need from you.",
+    "process.01.title": "Share your brief",
+    "process.01.body": "Send Gerber, BOM, and quantities — or describe the idea if you're still at prototype stage.",
+    "process.02.title": "DFM & quote",
+    "process.02.body": "We review manufacturability and return a clear quotation, typically within 24 hours.",
+    "process.03.title": "Approve & build",
+    "process.03.body": "We confirm your stack-up, materials, and schedule, then release the build to the floor.",
+    "process.04.title": "Test & ship",
+    "process.04.body": "Each order leaves with the agreed test records, labels, and export paperwork.",
+    "process.cta": "Start your RFQ",
+    "faq.eyebrow": "FAQ",
+    "faq.title": "Answers before you ask.",
+    "faq.intro": "Still unsure about something? Send us the question with your files — we'd rather clarify early.",
+    "faq.contactCta": "Ask a question",
+    "faq.q1": "What do you need for a quote?",
+    "faq.a1": "Gerber files, a BOM for assembly (Excel or CSV), pick-and-place data, quantities, and your target delivery date. If something isn't ready yet, send what you have and we'll guide you.",
+    "faq.q2": "Do you support prototypes and volume production?",
+    "faq.a2": "Yes. We build from single boards and low-volume prototypes through repeat production on 9 SMT lines.",
+    "faq.q3": "Which PCB technologies can you manufacture?",
+    "faq.a3": "Rigid, flex, and rigid-flex PCBs, HDI and controlled-impedance designs, high-layer-count boards, and heavy copper up to 12 oz.",
+    "faq.q4": "How is quality verified?",
+    "faq.a4": "Every board goes through 3D SPI, AOI, and electrical test. Hidden joints are checked with X-ray where required, and functional testing can be added to your build.",
+    "faq.q5": "Where do you ship?",
+    "faq.a5": "We export worldwide from Shenzhen. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.",
+    "faq.q6": "Can you work from a partial package?",
+    "faq.a6": "Often, yes. Send the files you have and tell us what's missing. Our engineers will confirm what is needed before quoting.",
+    "cta.eyebrow": "Start a project",
+    "cta.title": "Ready to build your next board?",
+    "cta.body": "Send your files or tell us what you're working on. We'll reply with DFM feedback and a clear quotation within one business day.",
+    "cta.button": "Request a quote",
+    "cta.or": "Prefer email?",
+    "footer.blurb": "PCB fabrication, SMT assembly, and box build from Fuyong, Shenzhen — serving buyers and engineers worldwide.",
+    "footer.explore": "Explore",
+    "footer.contact": "Contact",
+    "footer.address": "Building A, Huaxing Industrial Park, Fuyong Street, Bao'an District, Shenzhen, Guangdong 518103, China",
+    "footer.hours": "Office hours (UTC+8): Mon–Fri 8:00–18:00 · Sat 9:00–17:00",
+    "footer.styleLink": "Style directions",
+    "footer.copyright": "© 2026 HUAXING PCBA. All rights reserved.",
+    "footer.backTop": "Back to top",
+    "footer.emailUs": "Email HUAXING PCBA",
+    "footer.callUs": "Call HUAXING PCBA",
+    "quote.eyebrow": "RFQ",
+    "quote.title": "Request a quote",
+    "quote.lede": "Share a few details and we'll prepare an email request for you to review.",
+    "quote.close": "Close quote form",
+    "quote.interest": "Starting point",
+    "quote.name": "Name",
+    "quote.namePlaceholder": "Your name",
+    "quote.email": "Work email",
+    "quote.company": "Company (optional)",
+    "quote.companyPlaceholder": "Your company",
+    "quote.service": "What do you need?",
+    "quote.serviceTurnkey": "Turnkey PCB assembly",
+    "quote.servicePcb": "PCB fabrication",
+    "quote.serviceSmt": "SMT assembly",
+    "quote.serviceBox": "Testing & box build",
+    "quote.serviceOther": "Not sure yet",
+    "quote.details": "Project details",
+    "quote.detailsPlaceholder": "Layer count, quantity, timeline, target market…",
+    "quote.fileNote": "Have Gerber or BOM files? Mention them here; we'll reply with the best way to send them.",
+    "quote.required": "Required fields",
+    "quote.cancel": "Cancel",
+    "quote.review": "Review request",
+    "quote.reviewTitle": "Your request is ready.",
+    "quote.reviewBody": "Check the summary, then open it in your email app or copy it into an email. Attach your Gerber or BOM files before sending.",
+    "quote.openMail": "Open email app",
+    "quote.copy": "Copy request",
+    "quote.edit": "Edit details",
+    "quote.privacy": "This website does not send your data. Your email app handles the message to sales@huaxingpcba.com.",
+    "quote.emailSubject": "PCB / PCBA quote request from",
+    "quote.summaryHeading": "REQUEST SUMMARY",
+    "quote.summaryService": "Service",
+    "quote.copied": "Copied to clipboard.",
+    "quote.copyFailed": "Copy failed. Select the summary above and copy it manually.",
+    "context.industrial": "Industrial control",
+    "context.iot": "IoT & communication",
+    "context.consumer": "Consumer & audio",
+    "errors.summary": "Please check the highlighted fields.",
+    "errors.name": "Enter your name.",
+    "errors.email": "Enter a valid work email.",
+    "errors.details": "Tell us a little about the project (at least 10 characters).",
+    "sc.metaTitle": "Three visual directions | HUAXING PCBA homepage concept",
+    "sc.metaDescription": "Compare three visual directions for the HUAXING PCBA export homepage: Precision Standard, Signal Dark, and Trade Ledger.",
+    "sc.topNote": "Homepage concept · Style review",
+    "sc.backHome": "Back to homepage",
+    "sc.eyebrow": "Visual directions",
+    "sc.title": "Three ways to show a factory you can trust.",
+    "sc.intro": "Pick a direction to preview the full homepage in that style. Every direction uses the same content and interactions; only the visual language changes.",
+    "sc.note": "Type stays deliberately simple in every direction: Arial Bold for headings and Arial Regular for copy. No webfont downloads.",
+    "sc.directionA": "Direction A",
+    "sc.directionB": "Direction B",
+    "sc.directionC": "Direction C",
+    "sc.badge": "Current preview",
+    "sc.preview": "Preview homepage",
+    "sc.keywordsLabel": "Mood",
+    "sc.paletteLabel": "Palette",
+    "sc.typeLabel": "Type",
+    "sc.sigLabel": "Visual signature",
+    "sc.whyLabel": "Why it fits",
+    "sc.primary": "Primary",
+    "sc.accent": "Accent",
+    "sc.background": "Background",
+    "sc.text": "Text",
+    "sc.a.name": "Precision Standard",
+    "sc.a.keywords": "Exact · Airy · Grounded · Reassuring",
+    "sc.a.sig": "Swiss-style grid, hairline rules, 10–12 px corners, and flat white panels. The blue board sits on a deep navy stage; copper details appear only where they help orientation. Motion stays quiet: short fades and link shifts.",
+    "sc.a.why": "Feels like a well-run factory: calm, exact, and easy for an overseas buyer to scan in seconds.",
+    "sc.a.typeHeading": "Arial Bold — tight, declarative headlines",
+    "sc.a.typeBody": "Arial Regular — airy, readable body copy",
+    "sc.a.alt": "Homepage preview in the Precision Standard direction",
+    "sc.b.name": "Signal Dark",
+    "sc.b.keywords": "Engineered · Bold · Luminous · Technical",
+    "sc.b.sig": "Dark, rounded bento panels with lime signal accents and a circuit-orbit backdrop. Oversized heavy headings, pill buttons, glowing board edges, and spec chips that feel like a live control interface.",
+    "sc.b.why": "Turns dense engineering capability into a confident technology brand for buyers comparing advanced suppliers.",
+    "sc.b.typeHeading": "Arial Bold — oversized, tightly tracked",
+    "sc.b.typeBody": "Arial Regular — restrained supporting copy",
+    "sc.b.alt": "Homepage preview in the Signal Dark direction",
+    "sc.c.name": "Trade Ledger",
+    "sc.c.keywords": "Warm · Editorial · Pragmatic · Global",
+    "sc.c.sig": "Warm paper tones, ink-green borders, 2–3 px corners, offset print shadows, dashed ledger rules, and an orange cargo-stamp accent. The hero becomes a shipping label with barcode details and a stamped AOI mark.",
+    "sc.c.why": "Makes a Shenzhen factory feel approachable and export-ready — like a partner who handles the paperwork as carefully as the boards.",
+    "sc.c.typeHeading": "Arial Bold — editorial scale, ink-like contrast",
+    "sc.c.typeBody": "Arial Regular — bookish, measured lines",
+    "sc.c.alt": "Homepage preview in the Trade Ledger direction",
+    "sc.compareTitle": "One content system. Three visual languages.",
+    "sc.compareBody": "All three previews share the same sections, copy, Spanish translation, quote flow, and responsive layout. Use a card's preview button to open that homepage, then return through “Style directions” in the footer.",
+    "sc.footerLeft": "HUAXING PCBA · Homepage concept",
+    "sc.footerRight": "Company facts and images are from the supplied HUAXING materials."
+  };
+
+  const ES = {
+    "meta.title": "HUAXING PCBA | Fabricación de PCB y ensamblaje SMT en Shenzhen",
+    "meta.description": "Fabricación de PCB, ensamblaje SMT y montaje final directo de fábrica desde Shenzhen. Conoce las capacidades de HUAXING PCBA y solicita una cotización.",
+    "a11y.skip": "Saltar al contenido principal",
+    "topbar.note": "Fabricación directa de PCB y PCBA desde Shenzhen",
+    "topbar.hours": "Equipo de ventas · lun–vie, UTC+8",
+    "nav.capabilities": "Capacidades",
+    "nav.industries": "Industrias",
+    "nav.quality": "Calidad",
+    "nav.company": "Empresa",
+    "nav.faq": "Preguntas",
+    "nav.quote": "Pedir cotización",
+    "nav.homeLabel": "ROENLYN — Inicio",
+    "nav.primaryLabel": "Navegación principal",
+    "nav.mobileLabel": "Navegación móvil",
+    "nav.langSwitch": "Cambiar a inglés",
+    "nav.openMenu": "Abrir menú",
+    "nav.closeMenu": "Cerrar menú",
+    "hero.eyebrow": "Fabricación de PCB · Ensamblaje SMT · Montaje final",
+    "hero.title1": "De la placa",
+    "hero.title2": "al producto",
+    "hero.title3": "final.",
+    "hero.body": "HUAXING fabrica PCB, procura componentes y ensambla electrónica bajo un mismo techo en Shenzhen, para que tu equipo pase del prototipo a la producción sin traspasos innecesarios.",
+    "hero.quote": "Solicita una cotización",
+    "hero.explore": "Ver capacidades",
+    "hero.proof1": "Precio directo de fábrica",
+    "hero.proof2": "Revisión DFM gratuita",
+    "hero.proof3": "IPC Clase 2/3",
+    "hero.boardAlt": "Placa de circuito impreso industrial azul con conectores y disipador",
+    "hero.panelKicker": "Todo en casa, de principio a fin",
+    "hero.stampLabel": "Cobertura AOI",
+    "hero.panelTitle": "Un socio. Cada etapa.",
+    "hero.spec1": "Fabricación",
+    "hero.spec2": "Ensamblaje",
+    "hero.spec3": "Pruebas",
+    "stats.aria": "La empresa en cifras",
+    "stats.facility": "Planta en Shenzhen",
+    "stats.smt": "Líneas SMT",
+    "stats.countries": "Países atendidos",
+    "stats.aoi": "Cobertura AOI en SMT",
+    "trust.label": "Sistemas de calidad:",
+    "cap.eyebrow": "Lo que hacemos",
+    "cap.title": "Tres capacidades. Un solo equipo responsable.",
+    "cap.intro": "Mantén desarrollo, compras y producción coordinados con un fabricante que se encarga de todo el proceso.",
+    "cap.01.title": "Fabricación de PCB",
+    "cap.01.body": "Placas rígidas, flexibles y rígido-flexibles: desde prototipos rápidos hasta producción recurrente.",
+    "cap.01.spec1": "De 2 a 32 capas",
+    "cap.01.spec2": "HDI, rígido-flexible y cobre grueso",
+    "cap.01.spec3": "Impedancia controlada a ±5%",
+    "cap.01.cta": "Cotiza tu PCB",
+    "cap.02.title": "Ensamblaje SMT",
+    "cap.02.body": "Colocación de paso fino con inspección en línea en cada paso crítico.",
+    "cap.02.spec1": "8 M de colocaciones por día",
+    "cap.02.spec2": "Pasivos 01005 hasta BGA de paso fino",
+    "cap.02.spec3": "Inspección AOI y rayos X",
+    "cap.02.cta": "Cotiza el ensamblaje",
+    "cap.03.title": "Pruebas y montaje final",
+    "cap.03.body": "Prueba, protege y embala tu producto para que llegue listo al siguiente paso.",
+    "cap.03.spec1": "Pruebas ICT y funcionales",
+    "cap.03.spec2": "Recubrimiento conformacional",
+    "cap.03.spec3": "Montaje de equipos y embalaje de exportación",
+    "cap.03.cta": "Hablemos de tu proyecto",
+    "ind.eyebrow": "Dónde fabricamos",
+    "ind.title": "Diseñado para los productos que llevarás al mercado.",
+    "ind.intro": "Placas distintas, exigencias distintas. Ajustamos materiales, proceso e inspección a cada proyecto.",
+    "ind.01.tag": "01 / Industrial",
+    "ind.01.title": "Control industrial",
+    "ind.01.lead": "Confiabilidad que resiste turno tras turno.",
+    "ind.01.body": "Controladores de movimiento, PLC y accionamientos de motor creados para el calor, la vibración y una larga vida útil.",
+    "ind.01.spec1": "Cobre grueso de hasta 12 oz",
+    "ind.01.spec2": "Rango de operación de −40 a +125 °C",
+    "ind.01.spec3": "Opciones de FR-4 alto Tg y poliimida",
+    "ind.01.cta": "Hablemos de tu placa industrial",
+    "ind.01.alt": "Placa PCI industrial verde con conector de borde dorado",
+    "ind.02.tag": "02 / IoT y comunicaciones",
+    "ind.02.title": "IoT y comunicaciones",
+    "ind.02.lead": "Tamaño compacto. Conexión sólida.",
+    "ind.02.body": "Módulos inalámbricos, gateways y nodos de sensores con el rendimiento RF que tu equipo de certificación espera.",
+    "ind.02.spec1": "Rígido-flexible de hasta 8 capas",
+    "ind.02.spec2": "Control de impedancia RF a ±5%",
+    "ind.02.spec3": "Apilamientos híbridos Rogers + FR-4",
+    "ind.02.cta": "Hablemos de tu placa IoT",
+    "ind.02.alt": "Placa de comunicación inalámbrica GSM y STM32 verde",
+    "ind.03.tag": "03 / Consumo y audio",
+    "ind.03.title": "Consumo y audio",
+    "ind.03.lead": "Del primer prototipo al volumen completo.",
+    "ind.03.body": "Ensamblajes HDI y de tecnología mixta para hogar inteligente, audio y productos de consumo conectados.",
+    "ind.03.spec1": "HDI any-layer con microvías de 75 µm",
+    "ind.03.spec2": "Pasivos 01005 y BGA de paso fino",
+    "ind.03.spec3": "Producción de alto volumen en 9 líneas SMT",
+    "ind.03.cta": "Hablemos de tu producto de consumo",
+    "ind.03.alt": "Placa roja de control para hogar inteligente con múltiples conectores",
+    "ind.more": "También apoyamos proyectos de automoción, medicina y energía. Pregúntanos por la documentación que necesita tu proyecto.",
+    "ind.moreCta": "Pregunta por tu industria",
+    "quality.eyebrow": "Calidad integrada",
+    "quality.title": "Revisado en cada paso. Trazable hasta el final.",
+    "quality.body": "La calidad no es solo una inspección final. Es una cadena de controles integrada a la línea, con registros que acompañan tu pedido.",
+    "quality.chip1": "100% AOI",
+    "quality.chip2": "SPI 3D",
+    "quality.chip3": "Inspección por rayos X",
+    "quality.chip4": "IPC Clase 2/3",
+    "quality.step1.title": "Inspección de entrada",
+    "quality.step1.body": "Verificamos dimensiones, códigos de fecha y soldabilidad de placas y componentes.",
+    "quality.step2.title": "Inspección de pasta de soldar",
+    "quality.step2.body": "SPI 3D mide el volumen y la alineación de la pasta antes del reflujo.",
+    "quality.step3.title": "AOI + rayos X",
+    "quality.step3.body": "Inspección óptica 3D en cada placa; rayos X para uniones ocultas de BGA y QFN.",
+    "quality.step4.title": "Pruebas eléctricas y funcionales",
+    "quality.step4.body": "ICT, puntas móviles y fixtures funcionales a medida validan el ensamblaje.",
+    "quality.step5.title": "Control final y embalaje",
+    "quality.step5.body": "Inspección visual, documentación y embalaje de exportación antes del envío.",
+    "company.eyebrow": "Directo desde Shenzhen",
+    "company.title": "Una fábrica real. Un contacto directo con tu equipo.",
+    "company.body": "HUAXING nació de gente de manufactura, no de intermediarios. Desde nuestra planta de 45,000 m² en Fuyong, Shenzhen, nuestros ingenieros revisan tus archivos, detectan problemas a tiempo y mantienen tu proyecto en marcha.",
+    "company.point1": "Revisión DFM gratuita antes de confirmar la producción",
+    "company.point2": "Acceso directo a ingenieros de proceso",
+    "company.point3": "Un mismo equipo del prototipo al volumen",
+    "company.cta": "Habla con nuestro equipo",
+    "company.altMain": "Línea de producción de montaje superficial dentro de la fábrica de HUAXING en Shenzhen",
+    "company.altLab": "Estación de inspección en la fábrica de HUAXING",
+    "company.capMain": "Línea SMT · Fuyong, Shenzhen",
+    "company.capLab": "Estación de inspección",
+    "company.badge1": "Planta de 45,000 m²",
+    "company.badge2": "Fuyong, Shenzhen",
+    "process.nav": "Cómo trabajamos",
+    "process.eyebrow": "Cómo trabajamos",
+    "process.title": "Un camino claro, de tus archivos al envío.",
+    "process.intro": "Sin cajas negras. Sabrás qué sigue, quién lo gestiona y qué necesitamos de ti.",
+    "process.01.title": "Comparte tu proyecto",
+    "process.01.body": "Envía Gerber, BOM y cantidades, o cuéntanos la idea si aún estás en etapa de prototipo.",
+    "process.02.title": "DFM y cotización",
+    "process.02.body": "Revisamos la fabricabilidad y enviamos una cotización clara, normalmente en 24 horas.",
+    "process.03.title": "Aprueba y producimos",
+    "process.03.body": "Confirmamos el apilamiento, los materiales y el calendario, y liberamos la producción a planta.",
+    "process.04.title": "Pruebas y envío",
+    "process.04.body": "Cada pedido sale con los registros de prueba, etiquetas y documentos de exportación acordados.",
+    "process.cta": "Inicia tu RFQ",
+    "faq.eyebrow": "Preguntas frecuentes",
+    "faq.title": "Respuestas antes de que preguntes.",
+    "faq.intro": "¿Todavía tienes dudas? Envíanos la pregunta junto con tus archivos; preferimos aclarar todo desde el inicio.",
+    "faq.contactCta": "Haz una pregunta",
+    "faq.q1": "¿Qué necesitas para cotizar?",
+    "faq.a1": "Archivos Gerber, una BOM para ensamblaje (Excel o CSV), datos de posición de componentes, cantidades y tu fecha de entrega objetivo. Si aún falta algo, envía lo que tengas y te orientamos.",
+    "faq.q2": "¿Trabajan prototipos y producción en volumen?",
+    "faq.a2": "Sí. Fabricamos desde placas individuales y prototipos de bajo volumen hasta producción recurrente en 9 líneas SMT.",
+    "faq.q3": "¿Qué tecnologías de PCB pueden fabricar?",
+    "faq.a3": "PCB rígidos, flexibles y rígido-flexibles, diseños HDI y de impedancia controlada, placas de alto número de capas y cobre grueso de hasta 12 oz.",
+    "faq.q4": "¿Cómo verifican la calidad?",
+    "faq.a4": "Cada placa pasa por SPI 3D, AOI y prueba eléctrica. Las uniones ocultas se revisan con rayos X cuando se requiere, y se pueden añadir pruebas funcionales a tu ensamblaje.",
+    "faq.q5": "¿A dónde envían?",
+    "faq.a5": "Exportamos a todo el mundo desde Shenzhen. Indica tu destino y fecha de entrega en tu RFQ para recomendarte la opción de envío adecuada.",
+    "faq.q6": "¿Pueden trabajar con un paquete incompleto?",
+    "faq.a6": "Con frecuencia, sí. Envía los archivos que tengas y dinos qué falta. Nuestros ingenieros confirmarán lo necesario antes de cotizar.",
+    "cta.eyebrow": "Inicia un proyecto",
+    "cta.title": "¿Listo para construir tu próxima placa?",
+    "cta.body": "Envía tus archivos o cuéntanos en qué trabajas. Te responderemos con comentarios DFM y una cotización clara en un día hábil.",
+    "cta.button": "Solicita una cotización",
+    "cta.or": "¿Prefieres correo?",
+    "footer.blurb": "Fabricación de PCB, ensamblaje SMT y montaje final desde Fuyong, Shenzhen, para compradores e ingenieros de todo el mundo.",
+    "footer.explore": "Explorar",
+    "footer.contact": "Contacto",
+    "footer.address": "Edificio A, Huaxing Industrial Park, calle Fuyong, distrito de Bao'an, Shenzhen, Guangdong 518103, China",
+    "footer.hours": "Horario (UTC+8): lun–vie 8:00–18:00 · sáb 9:00–17:00",
+    "footer.styleLink": "Direcciones de estilo",
+    "footer.copyright": "© 2026 HUAXING PCBA. Todos los derechos reservados.",
+    "footer.backTop": "Volver arriba",
+    "footer.emailUs": "Enviar correo a HUAXING PCBA",
+    "footer.callUs": "Llamar a HUAXING PCBA",
+    "quote.eyebrow": "RFQ",
+    "quote.title": "Solicita una cotización",
+    "quote.lede": "Comparte algunos datos y prepararemos una solicitud de correo para que la revises.",
+    "quote.close": "Cerrar formulario de cotización",
+    "quote.interest": "Punto de partida",
+    "quote.name": "Nombre",
+    "quote.namePlaceholder": "Tu nombre",
+    "quote.email": "Correo de trabajo",
+    "quote.company": "Empresa (opcional)",
+    "quote.companyPlaceholder": "Tu empresa",
+    "quote.service": "¿Qué necesitas?",
+    "quote.serviceTurnkey": "Ensamblaje integral de PCB",
+    "quote.servicePcb": "Fabricación de PCB",
+    "quote.serviceSmt": "Ensamblaje SMT",
+    "quote.serviceBox": "Pruebas y montaje completo",
+    "quote.serviceOther": "Aún no lo sé",
+    "quote.details": "Detalles del proyecto",
+    "quote.detailsPlaceholder": "Número de capas, cantidad, plazo, mercado destino…",
+    "quote.fileNote": "¿Tienes archivos Gerber o BOM? Menciónalos aquí; te indicaremos la mejor forma de enviarlos.",
+    "quote.required": "Campos obligatorios",
+    "quote.cancel": "Cancelar",
+    "quote.review": "Revisar solicitud",
+    "quote.reviewTitle": "Tu solicitud está lista.",
+    "quote.reviewBody": "Revisa el resumen y ábrelo en tu aplicación de correo o cópialo en un correo. Adjunta tus archivos Gerber o BOM antes de enviarlo.",
+    "quote.openMail": "Abrir app de correo",
+    "quote.copy": "Copiar solicitud",
+    "quote.edit": "Editar datos",
+    "quote.privacy": "Este sitio no envía tus datos. Tu aplicación de correo gestiona el mensaje a sales@huaxingpcba.com.",
+    "quote.emailSubject": "Solicitud de cotización de PCB / PCBA de",
+    "quote.summaryHeading": "RESUMEN DE LA SOLICITUD",
+    "quote.summaryService": "Servicio",
+    "quote.copied": "Copiado al portapapeles.",
+    "quote.copyFailed": "No se pudo copiar. Selecciona el resumen y cópialo manualmente.",
+    "context.industrial": "Control industrial",
+    "context.iot": "IoT y comunicaciones",
+    "context.consumer": "Consumo y audio",
+    "errors.summary": "Revisa los campos marcados.",
+    "errors.name": "Ingresa tu nombre.",
+    "errors.email": "Ingresa un correo de trabajo válido.",
+    "errors.details": "Cuéntanos un poco sobre el proyecto (mínimo 10 caracteres).",
+    "sc.metaTitle": "Tres direcciones visuales | Concepto de portada de HUAXING PCBA",
+    "sc.metaDescription": "Compara tres direcciones visuales para la portada de exportación de HUAXING PCBA: Precision Standard, Signal Dark y Trade Ledger.",
+    "sc.topNote": "Concepto de portada · Revisión de estilo",
+    "sc.backHome": "Volver a la portada",
+    "sc.eyebrow": "Direcciones visuales",
+    "sc.title": "Tres formas de mostrar una fábrica confiable.",
+    "sc.intro": "Elige una dirección para ver la portada completa en ese estilo. Todas usan el mismo contenido y las mismas interacciones; solo cambia el lenguaje visual.",
+    "sc.note": "La tipografía es deliberadamente sencilla en todas las direcciones: Arial Bold para títulos y Arial Regular para textos. Sin fuentes web.",
+    "sc.directionA": "Dirección A",
+    "sc.directionB": "Dirección B",
+    "sc.directionC": "Dirección C",
+    "sc.badge": "Vista actual",
+    "sc.preview": "Ver portada",
+    "sc.keywordsLabel": "Sensación",
+    "sc.paletteLabel": "Paleta",
+    "sc.typeLabel": "Tipografía",
+    "sc.sigLabel": "Sello visual",
+    "sc.whyLabel": "Por qué encaja",
+    "sc.primary": "Principal",
+    "sc.accent": "Acento",
+    "sc.background": "Fondo",
+    "sc.text": "Texto",
+    "sc.a.name": "Precision Standard",
+    "sc.a.keywords": "Exacto · Amplio · Sobrio · Confiable",
+    "sc.a.sig": "Cuadrícula de estilo suizo, filetes finos, esquinas de 10–12 px y paneles blancos planos. La placa azul se apoya en un escenario azul marino; los detalles cobrizos solo ayudan a orientar la mirada. El movimiento es discreto: fundidos breves y pequeños desplazamientos.",
+    "sc.a.why": "Se siente como una fábrica bien gestionada: serena, exacta y fácil de recorrer en segundos para un comprador internacional.",
+    "sc.a.typeHeading": "Arial Bold — titulares directos y compactos",
+    "sc.a.typeBody": "Arial Regular — texto claro y legible",
+    "sc.a.alt": "Vista previa de la portada en la dirección Precision Standard",
+    "sc.b.name": "Signal Dark",
+    "sc.b.keywords": "Ingeniería · Audaz · Luminoso · Técnico",
+    "sc.b.sig": "Paneles oscuros y redondeados tipo bento, acentos lima y un fondo de órbitas de circuito. Titulares grandes y contundentes, botones tipo píldora, bordes luminosos en las placas y fichas técnicas que parecen una interfaz de control en vivo.",
+    "sc.b.why": "Convierte una capacidad técnica densa en una marca tecnológica segura, para compradores que comparan proveedores avanzados.",
+    "sc.b.typeHeading": "Arial Bold — gran escala y tracking cerrado",
+    "sc.b.typeBody": "Arial Regular — texto de apoyo contenido",
+    "sc.b.alt": "Vista previa de la portada en la dirección Signal Dark",
+    "sc.c.name": "Trade Ledger",
+    "sc.c.keywords": "Cálido · Editorial · Práctico · Global",
+    "sc.c.sig": "Tonos papel cálidos, bordes verde tinta, esquinas de 2–3 px, sombras de impresión desplazadas, líneas de libro mayor discontinuas y un acento naranja de sello de carga. La portada se vuelve una etiqueta de envío con código de barras y un sello AOI.",
+    "sc.c.why": "Hace que una fábrica de Shenzhen se sienta cercana y lista para exportar, como un socio que cuida el papeleo tanto como las placas.",
+    "sc.c.typeHeading": "Arial Bold — escala editorial y contraste de tinta",
+    "sc.c.typeBody": "Arial Regular — líneas pausadas y legibles",
+    "sc.c.alt": "Vista previa de la portada en la dirección Trade Ledger",
+    "sc.compareTitle": "Un sistema de contenido. Tres lenguajes visuales.",
+    "sc.compareBody": "Las tres vistas comparten las mismas secciones, textos, traducción al español, flujo de cotización y diseño adaptable. Usa el botón de una tarjeta para abrir esa portada y vuelve desde “Direcciones de estilo” en el pie de página.",
+    "sc.footerLeft": "HUAXING PCBA · Concepto de portada",
+    "sc.footerRight": "Los datos e imágenes de la empresa provienen de los materiales proporcionados por HUAXING."
+  };
+
+  const I18N = { en: EN, es: ES };
+  const THEMES = ["precision", "signal", "paper"];
+  const THEME_COLORS = { precision: "#0c222d", signal: "#07100e", paper: "#1d352b" };
+  const SERVICE_KEYS = {
+    turnkey: "quote.serviceTurnkey",
+    pcb: "quote.servicePcb",
+    smt: "quote.serviceSmt",
+    box: "quote.serviceBox",
+    other: "quote.serviceOther"
+  };
+
+  const storage = {
+    get(key) {
+      try { return window.localStorage.getItem(key); } catch (error) { return null; }
+    },
+    set(key, value) {
+      try { window.localStorage.setItem(key, value); } catch (error) { /* storage is optional */ }
+    }
+  };
+
+  const params = new URLSearchParams(window.location.search);
+  const isCardsPage = document.body.dataset.page === "style-cards";
+  const fromQuery = (name) => params.get(name);
+  const pickLang = () => {
+    const q = fromQuery("lang");
+    if (q === "es" || q === "en") return q;
+    return storage.get("hx-lang") === "es" ? "es" : "en";
+  };
+  const pickTheme = () => {
+    const q = fromQuery("theme");
+    if (THEMES.includes(q)) return q;
+    const saved = storage.get("hx-theme");
+    return THEMES.includes(saved) ? saved : "precision";
+  };
+
+  let currentLang = pickLang();
+  let currentTheme = isCardsPage ? "precision" : pickTheme();
+  let previewTheme = pickTheme();
+  let menuOpen = false;
+
+  const t = (key) => {
+    if (!key) return "";
+    if (I18N[currentLang] && Object.prototype.hasOwnProperty.call(I18N[currentLang], key)) return I18N[currentLang][key];
+    if (Object.prototype.hasOwnProperty.call(I18N.en, key)) return I18N.en[key];
+    return key;
+  };
+
+  const root = document.documentElement;
+  const langToggle = document.getElementById("langToggle");
+  const masthead = document.querySelector(".masthead, .sc-masthead");
+  const menuToggle = document.getElementById("menuToggle");
+  const mobileNav = document.getElementById("mobileNav");
+
+  /* ------------------------------ Theme ------------------------------ */
+  function applyTheme(theme, persist) {
+    currentTheme = THEMES.includes(theme) ? theme : "precision";
+    if (isCardsPage) currentTheme = "precision";
+    root.dataset.theme = currentTheme;
+    if (persist) storage.set("hx-theme", theme);
+    const meta = document.getElementById("themeColor");
+    if (meta) meta.setAttribute("content", isCardsPage ? "#0c222d" : THEME_COLORS[currentTheme]);
+  }
+
+  function syncPageLinks() {
+    if (isCardsPage) {
+      document.querySelectorAll("a[data-preview-theme]").forEach((link) => {
+        const theme = link.dataset.previewTheme;
+        link.setAttribute("href", "index.html?theme=" + encodeURIComponent(theme) + "&lang=" + currentLang);
+      });
+      document.querySelectorAll("a[data-home-link]").forEach((link) => {
+        link.setAttribute("href", "index.html?theme=" + encodeURIComponent(previewTheme) + "&lang=" + currentLang);
+      });
+    } else {
+      const theme = currentTheme;
+      document.querySelectorAll("a[data-internal]").forEach((link) => {
+        const base = link.dataset.base || "style-cards.html";
+        link.setAttribute("href", base + "?theme=" + encodeURIComponent(theme) + "&lang=" + currentLang);
+      });
+    }
+  }
+
+  /* ----------------------------- Language ---------------------------- */
+  function applyTranslations() {
+    root.lang = currentLang;
+    document.querySelectorAll("[data-i18n]").forEach((node) => {
+      const key = node.dataset.i18n;
+      const value = t(key);
+      if (value !== undefined) node.textContent = value;
+    });
+    document.querySelectorAll("[data-i18n-attr]").forEach((node) => {
+      node.getAttribute("data-i18n-attr").split(";").forEach((pair) => {
+        const divider = pair.indexOf(":");
+        if (divider < 1) return;
+        const attr = pair.slice(0, divider).trim();
+        const key = pair.slice(divider + 1).trim();
+        const value = t(key);
+        if (value !== undefined) node.setAttribute(attr, value);
+      });
+    });
+    const metaDescription = document.getElementById("metaDescription");
+    if (metaDescription) metaDescription.setAttribute("content", isCardsPage ? t("sc.metaDescription") : t("meta.description"));
+    if (langToggle) {
+      const current = langToggle.querySelector(".lang-current");
+      const other = langToggle.querySelector(".lang-other");
+      if (current) current.textContent = currentLang.toUpperCase();
+      if (other) other.textContent = currentLang === "en" ? "ES" : "EN";
+    }
+    if (menuToggle) {
+      menuToggle.setAttribute("aria-label", t(menuOpen ? "nav.closeMenu" : "nav.openMenu"));
+    }
+    syncPageLinks();
+    refreshQuoteLanguage();
+  }
+
+  function setLang(lang) {
+    currentLang = lang === "es" ? "es" : "en";
+    storage.set("hx-lang", currentLang);
+    applyTranslations();
+  }
+
+  if (langToggle) {
+    langToggle.addEventListener("click", () => {
+      setLang(currentLang === "en" ? "es" : "en");
+    });
+  }
+
+  /* ------------------------------ Mobile ----------------------------- */
+  function setMenu(open) {
+    if (!menuToggle || !mobileNav) return;
+    menuOpen = Boolean(open);
+    menuToggle.setAttribute("aria-expanded", String(menuOpen));
+    menuToggle.setAttribute("aria-label", t(menuOpen ? "nav.closeMenu" : "nav.openMenu"));
+    mobileNav.hidden = !menuOpen;
+    root.classList.toggle("menu-open", menuOpen);
+  }
+
+  if (menuToggle && mobileNav) {
+    menuToggle.addEventListener("click", () => setMenu(!menuOpen));
+    mobileNav.addEventListener("click", (event) => {
+      if (event.target.closest("a, button")) setMenu(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuOpen) {
+        setMenu(false);
+        menuToggle.focus();
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (menuOpen && !event.target.closest(".masthead")) setMenu(false);
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 960 && menuOpen) setMenu(false);
+    });
+  }
+
+  /* ------------------------------ FAQ -------------------------------- */
+  const faqItems = Array.from(document.querySelectorAll(".faq-item"));
+  faqItems.forEach((item) => {
+    item.addEventListener("toggle", () => {
+      if (!item.open) return;
+      faqItems.forEach((other) => { if (other !== item && other.open) other.open = false; });
+    });
+  });
+
+  /* ------------------------------ Quote ------------------------------ */
+  const dialog = document.getElementById("quoteDialog");
+  const quoteFormView = document.getElementById("quoteFormView");
+  const quoteReviewView = document.getElementById("quoteReviewView");
+  const quoteForm = document.getElementById("quoteForm");
+  const quoteName = document.getElementById("quoteName");
+  const quoteEmail = document.getElementById("quoteEmail");
+  const quoteCompany = document.getElementById("quoteCompany");
+  const quoteService = document.getElementById("quoteService");
+  const quoteDetails = document.getElementById("quoteDetails");
+  const formError = document.getElementById("formError");
+  const quoteInterest = document.getElementById("quoteInterest");
+  const quoteInterestValue = document.getElementById("quoteInterestValue");
+  const rfqSummary = document.getElementById("rfqSummary");
+  const rfqMailLink = document.getElementById("rfqMailLink");
+  const rfqCopy = document.getElementById("rfqCopy");
+  const rfqEdit = document.getElementById("rfqEdit");
+  const copyStatus = document.getElementById("copyStatus");
+  const dialogClose = document.getElementById("dialogClose");
+  const quoteCancel = document.getElementById("quoteCancel");
+  const quoteState = { context: null, lastData: null, copyState: "idle", lastTrigger: null };
+  const formFields = quoteForm ? [
+    { el: quoteName, errorEl: document.getElementById("quoteNameError"), errorKey: "errors.name", test: (value) => value.trim().length >= 2 },
+    { el: quoteEmail, errorEl: document.getElementById("quoteEmailError"), errorKey: "errors.email", test: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim()) },
+    { el: quoteDetails, errorEl: document.getElementById("quoteDetailsError"), errorKey: "errors.details", test: (value) => value.trim().length >= 10 }
+  ] : [];
+
+  function setFieldError(field, message) {
+    if (!field || !field.errorEl) return;
+    if (message) {
+      field.el.setAttribute("aria-invalid", "true");
+      field.errorEl.textContent = message;
+      field.errorEl.hidden = false;
+    } else {
+      field.el.removeAttribute("aria-invalid");
+      field.errorEl.textContent = "";
+      field.errorEl.hidden = true;
+    }
+  }
+
+  function updateInterest() {
+    if (!quoteInterest || !quoteInterestValue) return;
+    if (quoteState.context) {
+      quoteInterestValue.textContent = t("context." + quoteState.context);
+      quoteInterest.hidden = false;
+    } else {
+      quoteInterest.hidden = true;
+    }
+  }
+
+  function showQuoteForm() {
+    if (!quoteFormView || !quoteReviewView) return;
+    quoteFormView.hidden = false;
+    quoteReviewView.hidden = true;
+    if (copyStatus) copyStatus.textContent = "";
+  }
+
+  function readQuoteData() {
+    return {
+      name: quoteName.value.trim(),
+      email: quoteEmail.value.trim(),
+      company: quoteCompany.value.trim(),
+      service: quoteService.value,
+      details: quoteDetails.value.trim(),
+      context: quoteState.context
+    };
+  }
+
+  function buildSummary(data) {
+    const lines = [t("quote.summaryHeading"), ""];
+    lines.push(t("quote.name") + ": " + data.name);
+    lines.push(t("quote.email") + ": " + data.email);
+    if (data.company) lines.push(t("quote.company").replace(" (optional)", "").replace(" (opcional)", "") + ": " + data.company);
+    lines.push(t("quote.summaryService") + ": " + t(SERVICE_KEYS[data.service] || "quote.serviceOther"));
+    if (data.context) lines.push(t("quote.interest") + ": " + t("context." + data.context));
+    lines.push("", t("quote.details") + ":", data.details);
+    return lines.join("\n");
+  }
+
+  function updateCopyStatus() {
+    if (!copyStatus) return;
+    copyStatus.classList.toggle("is-error", quoteState.copyState === "failed");
+    if (quoteState.copyState === "copied") copyStatus.textContent = t("quote.copied");
+    else if (quoteState.copyState === "failed") copyStatus.textContent = t("quote.copyFailed");
+    else copyStatus.textContent = "";
+  }
+
+  function renderQuoteReview() {
+    if (!rfqSummary || !rfqMailLink || !quoteState.lastData) return;
+    const data = quoteState.lastData;
+    const summary = buildSummary(data);
+    rfqSummary.textContent = summary;
+    const subject = t("quote.emailSubject") + " " + data.name + (data.company ? " — " + data.company : "");
+    rfqMailLink.setAttribute("href", "mailto:sales@huaxingpcba.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(summary));
+    quoteState.copyState = "idle";
+    updateCopyStatus();
+  }
+
+  function refreshQuoteLanguage() {
+    if (!dialog) return;
+    updateInterest();
+    if (formError && !formError.hidden) formError.textContent = t("errors.summary");
+    formFields.forEach((field) => {
+      if (field.el && field.el.getAttribute("aria-invalid") === "true") setFieldError(field, t(field.errorKey));
+    });
+    if (!quoteReviewView || !quoteReviewView.hidden) {
+      if (quoteState.lastData) renderQuoteReview();
+    }
+    updateCopyStatus();
+  }
+
+  function openQuote(trigger) {
+    if (!dialog || !quoteFormView) return;
+    quoteState.lastTrigger = trigger || document.activeElement;
+    quoteState.context = trigger && trigger.dataset.context ? trigger.dataset.context : null;
+    const service = trigger && trigger.dataset.service ? trigger.dataset.service : "turnkey";
+    if (quoteService && Array.from(quoteService.options).some((option) => option.value === service)) quoteService.value = service;
+    formError.hidden = true;
+    formFields.forEach((field) => setFieldError(field, ""));
+    quoteState.copyState = "idle";
+    showQuoteForm();
+    updateInterest();
+    if (typeof dialog.showModal === "function") {
+      if (!dialog.open) dialog.showModal();
+    } else {
+      dialog.setAttribute("open", "");
+    }
+    root.classList.add("modal-open");
+    window.setTimeout(() => {
+      if (!quoteName) return;
+      if (!quoteName.value.trim()) quoteName.focus();
+      else if (quoteDetails && !quoteDetails.value.trim()) quoteDetails.focus();
+      else quoteName.focus();
+    }, 30);
+  }
+
+  function closeQuote() {
+    if (!dialog || !dialog.open) return;
+    if (typeof dialog.close === "function") dialog.close();
+    else dialog.removeAttribute("open");
+    root.classList.remove("modal-open");
+    if (quoteState.lastTrigger && document.contains(quoteState.lastTrigger)) quoteState.lastTrigger.focus();
+  }
+
+  if (dialog && quoteForm) {
+    document.addEventListener("click", (event) => {
+      const trigger = event.target.closest(".js-quote");
+      if (!trigger) return;
+      event.preventDefault();
+      openQuote(trigger);
+    });
+
+    if (dialogClose) dialogClose.addEventListener("click", closeQuote);
+    if (quoteCancel) quoteCancel.addEventListener("click", closeQuote);
+    dialog.addEventListener("close", () => {
+      root.classList.remove("modal-open");
+      if (quoteState.lastTrigger && document.contains(quoteState.lastTrigger)) {
+        quoteState.lastTrigger.focus();
+      }
+    });
+    dialog.addEventListener("cancel", () => {
+      root.classList.remove("modal-open");
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      const inside = event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom;
+      if (!inside) closeQuote();
+    });
+
+    quoteForm.addEventListener("input", (event) => {
+      const target = event.target;
+      const field = formFields.find((item) => item.el === target);
+      if (field) setFieldError(field, "");
+      if (target && target.getAttribute && target.getAttribute("aria-invalid") !== "true" && formError) {
+        const anyInvalid = formFields.some((item) => item.el && item.el.getAttribute("aria-invalid") === "true");
+        if (!anyInvalid) formError.hidden = true;
+      }
+    });
+
+    quoteForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      let firstInvalid = null;
+      formFields.forEach((field) => {
+        const valid = field.test(field.el.value);
+        setFieldError(field, valid ? "" : t(field.errorKey));
+        if (!valid && !firstInvalid) firstInvalid = field.el;
+      });
+      if (firstInvalid) {
+        formError.textContent = t("errors.summary");
+        formError.hidden = false;
+        firstInvalid.focus();
+        return;
+      }
+      formError.hidden = true;
+      quoteState.lastData = readQuoteData();
+      renderQuoteReview();
+      quoteFormView.hidden = true;
+      quoteReviewView.hidden = false;
+      quoteReviewView.scrollTop = 0;
+      if (rfqSummary) rfqSummary.focus();
+    });
+
+    if (rfqEdit) {
+      rfqEdit.addEventListener("click", () => {
+        showQuoteForm();
+        if (quoteDetails) quoteDetails.focus();
+      });
+    }
+
+    if (rfqCopy) {
+      rfqCopy.addEventListener("click", async () => {
+        const text = rfqSummary ? rfqSummary.textContent : "";
+        let ok = false;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+            ok = true;
+          }
+        } catch (error) { ok = false; }
+        if (!ok) {
+          const helper = document.createElement("textarea");
+          helper.value = text;
+          helper.setAttribute("readonly", "");
+          helper.style.position = "fixed";
+          helper.style.left = "-9999px";
+          helper.style.top = "0";
+          document.body.appendChild(helper);
+          helper.select();
+          try { ok = document.execCommand("copy"); } catch (error) { ok = false; }
+          helper.remove();
+        }
+        quoteState.copyState = ok ? "copied" : "failed";
+        updateCopyStatus();
+        rfqCopy.focus();
+      });
+    }
+  }
+
+  /* --------------------------- Style cards --------------------------- */
+  if (isCardsPage) {
+    previewTheme = THEMES.includes(fromQuery("theme")) ? fromQuery("theme") : previewTheme;
+    document.querySelectorAll("[data-style-card]").forEach((card) => {
+      card.classList.toggle("is-current", card.dataset.styleCard === previewTheme);
+    });
+    document.querySelectorAll("a[data-preview-theme]").forEach((link) => {
+      link.addEventListener("click", () => {
+        storage.set("hx-theme", link.dataset.previewTheme);
+      });
+    });
+  }
+
+  /* ------------------------------- Init ------------------------------ */
+  if (isCardsPage) storage.set("hx-theme", previewTheme);
+  if (!isCardsPage && THEMES.includes(fromQuery("theme"))) storage.set("hx-theme", fromQuery("theme"));
+  applyTheme(isCardsPage ? "precision" : currentTheme, false);
+  refreshQuoteLanguage();
+  applyTranslations();
+  setMenu(false);
+})();

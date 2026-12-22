@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en" data-theme="precision">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">HUAXING PCBA | PCB Fabrication &amp; SMT Assembly in Shenzhen</title>
+  <meta name="description" id="metaDescription" content="Factory-direct PCB fabrication, SMT assembly, and box build from Shenzhen. Explore HUAXING PCBA capabilities and request a quote.">
+  <meta name="theme-color" id="themeColor" content="#0D222D">
+  <meta property="og:title" content="HUAXING PCBA — From bare board to finished product">
+  <meta property="og:description" content="PCB fabrication, component sourcing, SMT assembly, and testing under one roof in Shenzhen.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search);
+        var t = q.get("theme");
+        if (t === "precision" || t === "signal" || t === "paper") {
+          document.documentElement.dataset.theme = t;
+        } else {
+          var s = localStorage.getItem("hx-theme");
+          if (s === "precision" || s === "signal" || s === "paper") document.documentElement.dataset.theme = s;
+        }
+        var l = q.get("lang") || localStorage.getItem("hx-lang");
+        if (l === "en" || l === "es") document.documentElement.lang = l;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Icon sprite: one consistent, hand-drawn line family. -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 6.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.7 3.2 14.3 0 18M12 3c-3.2 3.7-3.2 14.3 0 18"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-3.5-3.5M20 16H5l3.5 3.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 3.5h3.5l1.8 4.5-2.4 1.8a14.3 14.3 0 0 0 6.1 6.1l1.8-2.4 4.5 1.8v3.5c0 1-.8 1.7-1.8 1.7C10.2 21 3 13.8 3 5.3c0-1 .9-1.8 2.2-1.8Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10.2c0 5-8 11.8-8 11.8s-8-6.8-8-11.8a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.2" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.3l3.3 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+  </svg>
+
+  <header class="masthead" id="top">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="topbar.note">Factory-direct PCB &amp; PCBA manufacturing from Shenzhen</span></p>
+        <div class="topbar-meta">
+          <a href="mailto:sales@huaxingpcba.com">sales@huaxingpcba.com</a>
+          <span aria-hidden="true">·</span>
+          <span data-i18n="topbar.hours">Sales desk · Mon–Fri, UTC+8</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-shell">
+      <div class="container nav-row">
+        <a class="brand" href="#top" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="350" height="100" alt="">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
+          <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+          <a href="#industries" data-i18n="nav.industries">Industries</a>
+          <a href="#quality" data-i18n="nav.quality">Quality</a>
+          <a href="#company" data-i18n="nav.company">Company</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Spanish" title="Switch to Spanish" data-i18n-attr="aria-label:nav.langSwitch;title:nav.langSwitch">
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-globe"></use></svg>
+            <span class="lang-current">EN</span>
+            <span class="lang-slash" aria-hidden="true">/</span>
+            <span class="lang-other">ES</span>
+            <svg class="icon icon--xs lang-swap" aria-hidden="true"><use href="#i-swap"></use></svg>
+          </button>
+          <button class="btn btn--primary btn--nav js-quote" type="button" data-service="turnkey" data-i18n="nav.quote">Get a quote</button>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" data-i18n-attr="aria-label:nav.mobileLabel" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="#industries" data-i18n="nav.industries">Industries</a>
+        <a href="#quality" data-i18n="nav.quality">Quality</a>
+        <a href="#company" data-i18n="nav.company">Company</a>
+        <a href="#process" data-i18n="process.nav">How we work</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="nav.quote">Get a quote</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        <a class="mobile-email" href="mailto:sales@huaxingpcba.com"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-mail"></use></svg>sales@huaxingpcba.com</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="hero.eyebrow">PCB fabrication · SMT assembly · Box build</span></p>
+          <h1 id="heroTitle">
+            <span class="h1-line" data-i18n="hero.title1">From bare board</span>
+            <span class="h1-line"><span data-i18n="hero.title2">to finished</span> <span class="h1-accent" data-i18n="hero.title3">product.</span></span>
+          </h1>
+          <p class="hero-lede" data-i18n="hero.body">HUAXING manufactures PCBs, sources components, and assembles electronics under one roof in Shenzhen — so your team can move from prototype to production without the handoffs.</p>
+          <div class="hero-actions">
+            <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey">
+              <span data-i18n="hero.quote">Request a quote</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+            <a class="btn btn--outline btn--lg" href="#capabilities">
+              <span data-i18n="hero.explore">Explore capabilities</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </a>
+          </div>
+          <ul class="hero-proof" role="list">
+            <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="hero.proof1">Factory-direct pricing</span></li>
+            <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="hero.proof2">Free DFM review</span></li>
+            <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="hero.proof3">IPC Class 2/3</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-panel">
+            <div class="hero-grid-lines" aria-hidden="true"></div>
+            <div class="hero-orbit" aria-hidden="true"></div>
+            <div class="hero-panel-top">
+              <span class="panel-kicker" data-i18n="hero.panelKicker">In-house, end to end</span>
+              <span class="panel-code">HX / 01</span>
+            </div>
+            <div class="hero-stamp" aria-hidden="true">
+              <span class="stamp-number">100%</span>
+              <span class="stamp-label" data-i18n="hero.stampLabel">AOI coverage</span>
+            </div>
+            <div class="hero-board-wrap">
+              <img class="hero-board" src="assets/board-blue.webp" width="1718" height="968" alt="Blue industrial control circuit board with connectors and heatsink" data-i18n-attr="alt:hero.boardAlt" fetchpriority="high" decoding="async">
+            </div>
+            <div class="hero-spec">
+              <p class="hero-spec-title" data-i18n="hero.panelTitle">One partner. Every step.</p>
+              <ul class="hero-spec-list" role="list">
+                <li><span aria-hidden="true">01</span><span data-i18n="hero.spec1">Fabrication</span></li>
+                <li><span aria-hidden="true">02</span><span data-i18n="hero.spec2">Assembly</span></li>
+                <li><span aria-hidden="true">03</span><span data-i18n="hero.spec3">Testing</span></li>
+              </ul>
+            </div>
+            <div class="hero-barcode" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF / STATS -->
+    <section class="proof-strip" aria-label="Company at a glance" data-i18n-attr="aria-label:stats.aria">
+      <div class="container">
+        <div class="proof-rail" data-reveal>
+          <ul class="stat-grid" role="list">
+            <li class="stat"><strong>45,000 m²</strong><span data-i18n="stats.facility">Shenzhen facility</span></li>
+            <li class="stat"><strong>9</strong><span data-i18n="stats.smt">SMT lines</span></li>
+            <li class="stat"><strong>60+</strong><span data-i18n="stats.countries">Countries served</span></li>
+            <li class="stat"><strong>100%</strong><span data-i18n="stats.aoi">AOI coverage on SMT</span></li>
+          </ul>
+          <div class="trust-line">
+            <span class="trust-label" data-i18n="trust.label">Quality systems:</span>
+            <span>ISO 9001:2015</span><span>IATF 16949</span><span>UL 796</span><span>IPC Class 2/3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="section capabilities" id="capabilities" aria-labelledby="capTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cap.eyebrow">What we do</span></p>
+            <h2 id="capTitle" data-i18n="cap.title">Three capabilities. One accountable team.</h2>
+          </div>
+          <p class="section-intro" data-i18n="cap.intro">Keep development, purchasing, and production in sync with a manufacturing partner that handles the whole build.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+            </div>
+            <h3 data-i18n="cap.01.title">PCB Fabrication</h3>
+            <p class="service-body" data-i18n="cap.01.body">Rigid, flex, and rigid-flex boards — from quick-turn prototypes to repeat production.</p>
+            <ul class="spec-list" role="list">
+              <li data-i18n="cap.01.spec1">2–32 layers</li>
+              <li data-i18n="cap.01.spec2">HDI, rigid-flex &amp; heavy copper</li>
+              <li data-i18n="cap.01.spec3">Controlled impedance to ±5%</li>
+            </ul>
+            <button class="text-link js-quote" type="button" data-service="pcb">
+              <span data-i18n="cap.01.cta">Get a PCB quote</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg></span>
+            </div>
+            <h3 data-i18n="cap.02.title">SMT Assembly</h3>
+            <p class="service-body" data-i18n="cap.02.body">Fine-pitch placement with in-line inspection at every critical step.</p>
+            <ul class="spec-list" role="list">
+              <li data-i18n="cap.02.spec1">8M placements per day</li>
+              <li data-i18n="cap.02.spec2">01005 passives to fine-pitch BGA</li>
+              <li data-i18n="cap.02.spec3">AOI and X-ray inspection</li>
+            </ul>
+            <button class="text-link js-quote" type="button" data-service="smt">
+              <span data-i18n="cap.02.cta">Get an assembly quote</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg></span>
+            </div>
+            <h3 data-i18n="cap.03.title">Testing &amp; Box Build</h3>
+            <p class="service-body" data-i18n="cap.03.body">Test, protect, and package your product so it arrives ready for the next step.</p>
+            <ul class="spec-list" role="list">
+              <li data-i18n="cap.03.spec1">ICT and functional testing</li>
+              <li data-i18n="cap.03.spec2">Conformal coating</li>
+              <li data-i18n="cap.03.spec3">Box build and export packing</li>
+            </ul>
+            <button class="text-link js-quote" type="button" data-service="box">
+              <span data-i18n="cap.03.cta">Talk about your build</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section class="section industries" id="industries" aria-labelledby="indTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.eyebrow">Where we build</span></p>
+            <h2 id="indTitle" data-i18n="ind.title">Engineered for the products you're shipping next.</h2>
+          </div>
+          <p class="section-intro" data-i18n="ind.intro">Different boards. Different demands. We tune materials, process, and inspection to the job.</p>
+        </div>
+
+        <div class="industry-grid">
+          <article class="industry-card" data-reveal>
+            <div class="industry-media industry-media--industrial">
+              <span class="industry-tag" data-i18n="ind.01.tag">01 / Industrial</span>
+              <img src="assets/board-industrial.webp" width="1608" height="1196" decoding="async" alt="Green industrial PCI circuit board with gold edge connector" data-i18n-attr="alt:ind.01.alt">
+            </div>
+            <div class="industry-body">
+              <h3 data-i18n="ind.01.title">Industrial Control</h3>
+              <p class="industry-lead" data-i18n="ind.01.lead">Reliability that holds up shift after shift.</p>
+              <p data-i18n="ind.01.body">Motion controllers, PLCs, and motor drives built for heat, vibration, and long service life.</p>
+              <ul class="spec-list" role="list">
+                <li data-i18n="ind.01.spec1">Heavy copper up to 12 oz</li>
+                <li data-i18n="ind.01.spec2">−40 to +125°C operating range</li>
+                <li data-i18n="ind.01.spec3">High-Tg FR-4 and polyimide options</li>
+              </ul>
+              <button class="text-link js-quote" type="button" data-service="turnkey" data-context="industrial">
+                <span data-i18n="ind.01.cta">Discuss an industrial board</span>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="industry-card" data-reveal>
+            <div class="industry-media industry-media--iot">
+              <span class="industry-tag" data-i18n="ind.02.tag">02 / IoT &amp; Communication</span>
+              <img src="assets/board-iot.webp" width="1599" height="887" decoding="async" alt="Green GSM and STM32 wireless communication circuit board" data-i18n-attr="alt:ind.02.alt">
+            </div>
+            <div class="industry-body">
+              <h3 data-i18n="ind.02.title">IoT &amp; Communication</h3>
+              <p class="industry-lead" data-i18n="ind.02.lead">Small form factor. Strong connection.</p>
+              <p data-i18n="ind.02.body">Wireless modules, gateways, and sensor nodes with the RF performance your certification team expects.</p>
+              <ul class="spec-list" role="list">
+                <li data-i18n="ind.02.spec1">Rigid-flex up to 8 layers</li>
+                <li data-i18n="ind.02.spec2">RF impedance control to ±5%</li>
+                <li data-i18n="ind.02.spec3">Rogers + FR-4 hybrid stack-ups</li>
+              </ul>
+              <button class="text-link js-quote" type="button" data-service="turnkey" data-context="iot">
+                <span data-i18n="ind.02.cta">Discuss an IoT board</span>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="industry-card" data-reveal>
+            <div class="industry-media industry-media--consumer">
+              <span class="industry-tag" data-i18n="ind.03.tag">03 / Consumer &amp; Audio</span>
+              <img src="assets/board-red.webp" width="1684" height="1070" decoding="async" alt="Red smart-home control circuit board with multiple connectors" data-i18n-attr="alt:ind.03.alt">
+            </div>
+            <div class="industry-body">
+              <h3 data-i18n="ind.03.title">Consumer &amp; Audio</h3>
+              <p class="industry-lead" data-i18n="ind.03.lead">From first build to full volume.</p>
+              <p data-i18n="ind.03.body">HDI and mixed-technology assemblies for smart-home, audio, and connected consumer products.</p>
+              <ul class="spec-list" role="list">
+                <li data-i18n="ind.03.spec1">Any-layer HDI with 75 µm microvias</li>
+                <li data-i18n="ind.03.spec2">01005 passives and fine-pitch BGA</li>
+                <li data-i18n="ind.03.spec3">High-volume production on 9 SMT lines</li>
+              </ul>
+              <button class="text-link js-quote" type="button" data-service="turnkey" data-context="consumer">
+                <span data-i18n="ind.03.cta">Discuss a consumer build</span>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="industry-more" data-reveal>
+          <span data-i18n="ind.more">Also supporting automotive, medical, and energy programs. Ask us about the documentation your project needs.</span>
+          <button class="inline-link js-quote" type="button" data-service="other">
+            <span data-i18n="ind.moreCta">Ask about your industry</span>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </p>
+      </div>
+    </section>
+
+    <!-- QUALITY -->
+    <section class="quality" id="quality" aria-labelledby="qualityTitle">
+      <div class="quality-pattern" aria-hidden="true"></div>
+      <div class="container quality-grid">
+        <div class="quality-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="quality.eyebrow">Quality, built in</span></p>
+          <h2 id="qualityTitle" data-i18n="quality.title">Checked at every step. Traceable to the last.</h2>
+          <p class="quality-lede" data-i18n="quality.body">Quality isn't a final inspection here. It's a chain of checks built into the line, with records that travel with your order.</p>
+          <ul class="quality-chips" role="list">
+            <li data-i18n="quality.chip1">100% AOI</li>
+            <li data-i18n="quality.chip2">3D SPI</li>
+            <li data-i18n="quality.chip3">X-ray inspection</li>
+            <li data-i18n="quality.chip4">IPC Class 2/3</li>
+          </ul>
+        </div>
+
+        <ol class="quality-steps" data-reveal>
+          <li class="quality-step">
+            <span class="step-num">01</span>
+            <div>
+              <h3 data-i18n="quality.step1.title">Incoming inspection</h3>
+              <p data-i18n="quality.step1.body">Boards and components are checked for dimensions, date codes, and solderability.</p>
+            </div>
+          </li>
+          <li class="quality-step">
+            <span class="step-num">02</span>
+            <div>
+              <h3 data-i18n="quality.step2.title">Solder paste inspection</h3>
+              <p data-i18n="quality.step2.body">3D SPI measures paste volume and alignment before reflow.</p>
+            </div>
+          </li>
+          <li class="quality-step">
+            <span class="step-num">03</span>
+            <div>
+              <h3 data-i18n="quality.step3.title">AOI + X-ray</h3>
+              <p data-i18n="quality.step3.body">3D optical inspection on every board; X-ray for hidden BGA and QFN joints.</p>
+            </div>
+          </li>
+          <li class="quality-step">
+            <span class="step-num">04</span>
+            <div>
+              <h3 data-i18n="quality.step4.title">Electrical &amp; functional test</h3>
+              <p data-i18n="quality.step4.body">ICT, flying probe, and custom functional fixtures validate the build.</p>
+            </div>
+          </li>
+          <li class="quality-step">
+            <span class="step-num">05</span>
+            <div>
+              <h3 data-i18n="quality.step5.title">Final QC &amp; packing</h3>
+              <p data-i18n="quality.step5.body">Visual inspection, documentation, and export packing before dispatch.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- COMPANY -->
+    <section class="section company" id="company" aria-labelledby="companyTitle">
+      <div class="container company-grid">
+        <div class="company-media" data-reveal>
+          <figure class="photo photo--main">
+            <img src="assets/factory-line.webp" width="1600" height="1067" decoding="async" alt="Surface-mount production line inside the HUAXING factory in Shenzhen" data-i18n-attr="alt:company.altMain">
+            <figcaption><svg class="icon icon--xs" aria-hidden="true"><use href="#i-factory"></use></svg><span data-i18n="company.capMain">SMT line · Fuyong, Shenzhen</span></figcaption>
+          </figure>
+          <figure class="photo photo--inset">
+            <img src="assets/factory-lab.webp" width="1200" height="783" decoding="async" alt="Inspection workstation at the HUAXING factory" data-i18n-attr="alt:company.altLab">
+            <figcaption><span data-i18n="company.capLab">Inspection workstation</span></figcaption>
+          </figure>
+          <div class="company-badge">
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>
+            <span><strong data-i18n="company.badge1">45,000 m² facility</strong><small data-i18n="company.badge2">Fuyong, Shenzhen</small></span>
+          </div>
+        </div>
+
+        <div class="company-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="company.eyebrow">Direct from Shenzhen</span></p>
+          <h2 id="companyTitle" data-i18n="company.title">A real factory. A direct line to your team.</h2>
+          <p class="company-lede" data-i18n="company.body">HUAXING was built by manufacturing people, not traders. From our 45,000 m² facility in Fuyong, Shenzhen, our engineers review your files, flag issues early, and keep your project moving.</p>
+          <ul class="check-list" role="list">
+            <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="company.point1">Free DFM review before you commit to production</span></li>
+            <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="company.point2">Direct access to process engineers</span></li>
+            <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="company.point3">One team from prototype through volume</span></li>
+          </ul>
+          <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey">
+            <span data-i18n="company.cta">Talk to our team</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process" aria-labelledby="processTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="process.eyebrow">How we work</span></p>
+            <h2 id="processTitle" data-i18n="process.title">A clear path from files to freight.</h2>
+          </div>
+          <p class="section-intro" data-i18n="process.intro">No black boxes. You'll know what happens next, who owns it, and what we need from you.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step" data-reveal>
+            <span class="process-num">01</span>
+            <h3 data-i18n="process.01.title">Share your brief</h3>
+            <p data-i18n="process.01.body">Send Gerber, BOM, and quantities — or describe the idea if you're still at prototype stage.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-num">02</span>
+            <h3 data-i18n="process.02.title">DFM &amp; quote</h3>
+            <p data-i18n="process.02.body">We review manufacturability and return a clear quotation, typically within 24 hours.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-num">03</span>
+            <h3 data-i18n="process.03.title">Approve &amp; build</h3>
+            <p data-i18n="process.03.body">We confirm your stack-up, materials, and schedule, then release the build to the floor.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-num">04</span>
+            <h3 data-i18n="process.04.title">Test &amp; ship</h3>
+            <p data-i18n="process.04.body">Each order leaves with the agreed test records, labels, and export paperwork.</p>
+          </li>
+        </ol>
+
+        <div class="process-cta" data-reveal>
+          <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey">
+            <span data-i18n="process.cta">Start your RFQ</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faqTitle">
+      <div class="container faq-grid">
+        <div class="faq-side" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="faq.eyebrow">FAQ</span></p>
+          <h2 id="faqTitle" data-i18n="faq.title">Answers before you ask.</h2>
+          <p class="faq-intro" data-i18n="faq.intro">Still unsure about something? Send us the question with your files — we'd rather clarify early.</p>
+          <button class="text-link js-quote" type="button" data-service="other">
+            <span data-i18n="faq.contactCta">Ask a question</span>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" open>
+            <summary><span data-i18n="faq.q1">What do you need for a quote?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p data-i18n="faq.a1">Gerber files, a BOM for assembly (Excel or CSV), pick-and-place data, quantities, and your target delivery date. If something isn't ready yet, send what you have and we'll guide you.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="faq.q2">Do you support prototypes and volume production?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p data-i18n="faq.a2">Yes. We build from single boards and low-volume prototypes through repeat production on 9 SMT lines.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="faq.q3">Which PCB technologies can you manufacture?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p data-i18n="faq.a3">Rigid, flex, and rigid-flex PCBs, HDI and controlled-impedance designs, high-layer-count boards, and heavy copper up to 12 oz.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="faq.q4">How is quality verified?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p data-i18n="faq.a4">Every board goes through 3D SPI, AOI, and electrical test. Hidden joints are checked with X-ray where required, and functional testing can be added to your build.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="faq.q5">Where do you ship?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p data-i18n="faq.a5">We export worldwide from Shenzhen. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="faq.q6">Can you work from a partial package?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p data-i18n="faq.a6">Often, yes. Send the files you have and tell us what's missing. Our engineers will confirm what is needed before quoting.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band" id="contact" aria-labelledby="ctaTitle">
+      <div class="cta-trace" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <div class="cta-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cta.eyebrow">Start a project</span></p>
+          <h2 id="ctaTitle" data-i18n="cta.title">Ready to build your next board?</h2>
+          <p data-i18n="cta.body">Send your files or tell us what you're working on. We'll reply with DFM feedback and a clear quotation within one business day.</p>
+        </div>
+        <div class="cta-actions" data-reveal>
+          <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey">
+            <span data-i18n="cta.button">Request a quote</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+          <p class="cta-alt"><span data-i18n="cta.or">Prefer email?</span> <a href="mailto:sales@huaxingpcba.com">sales@huaxingpcba.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+          <img src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+        </a>
+        <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build from Fuyong, Shenzhen — serving buyers and engineers worldwide.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Explore" data-i18n-attr="aria-label:footer.explore">
+        <h3 data-i18n="footer.explore">Explore</h3>
+        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="#industries" data-i18n="nav.industries">Industries</a>
+        <a href="#quality" data-i18n="nav.quality">Quality</a>
+        <a href="#process" data-i18n="process.nav">How we work</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="style-cards.html" class="footer-style-link" data-internal data-base="style-cards.html" data-i18n="footer.styleLink">Style directions</a>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h3 data-i18n="footer.contact">Contact</h3>
+        <p class="footer-contact-line"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-mail"></use></svg><a href="mailto:sales@huaxingpcba.com" data-i18n-attr="aria-label:footer.emailUs">sales@huaxingpcba.com</a></p>
+        <p class="footer-contact-line"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+8675527830826" data-i18n-attr="aria-label:footer.callUs">+86-755-2783-0826</a></p>
+        <p class="footer-contact-line footer-address"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="footer.address">Building A, Huaxing Industrial Park, Fuyong Street, Bao'an District, Shenzhen, Guangdong 518103, China</span></p>
+        <p class="footer-contact-line footer-hours"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="footer.hours">Office hours (UTC+8): Mon–Fri 8:00–18:00 · Sat 9:00–17:00</span></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 HUAXING PCBA. All rights reserved.</p>
+      <a href="#top" class="back-top"><span data-i18n="footer.backTop">Back to top</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <!-- QUOTE DIALOG -->
+  <dialog class="quote-dialog" id="quoteDialog" aria-labelledby="quoteTitle">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="quote.eyebrow">RFQ</span></p>
+          <h2 id="quoteTitle" data-i18n="quote.title">Request a quote</h2>
+        </div>
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="Close quote form" data-i18n-attr="aria-label:quote.close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="dialog-step" id="quoteFormView">
+        <p class="dialog-lede" data-i18n="quote.lede">Share a few details and we'll prepare an email request for you to review.</p>
+        <p class="quote-interest" id="quoteInterest" hidden><span data-i18n="quote.interest">Starting point</span><strong id="quoteInterestValue"></strong></p>
+        <form id="quoteForm" novalidate>
+          <div class="form-error" id="formError" role="alert" hidden></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="quoteName"><span data-i18n="quote.name">Name</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="quoteName" name="name" type="text" autocomplete="name" required aria-describedby="quoteNameError" placeholder="Your name" data-i18n-attr="placeholder:quote.namePlaceholder">
+              <p class="field-error" id="quoteNameError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="quoteEmail"><span data-i18n="quote.email">Work email</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="quoteEmail" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="quoteEmailError" placeholder="you@company.com">
+              <p class="field-error" id="quoteEmailError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="quoteCompany" data-i18n="quote.company">Company (optional)</label>
+              <input id="quoteCompany" name="company" type="text" autocomplete="organization" placeholder="Your company" data-i18n-attr="placeholder:quote.companyPlaceholder">
+            </div>
+            <div class="field">
+              <label for="quoteService"><span data-i18n="quote.service">What do you need?</span> <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="quoteService" name="service" required>
+                  <option value="turnkey" data-i18n="quote.serviceTurnkey">Turnkey PCB assembly</option>
+                  <option value="pcb" data-i18n="quote.servicePcb">PCB fabrication</option>
+                  <option value="smt" data-i18n="quote.serviceSmt">SMT assembly</option>
+                  <option value="box" data-i18n="quote.serviceBox">Testing &amp; box build</option>
+                  <option value="other" data-i18n="quote.serviceOther">Not sure yet</option>
+                </select>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+          </div>
+          <div class="field field--full">
+            <label for="quoteDetails"><span data-i18n="quote.details">Project details</span> <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="quoteDetails" name="details" rows="4" required aria-describedby="quoteDetailsError quoteFileNote" placeholder="Layer count, quantity, timeline, target market…" data-i18n-attr="placeholder:quote.detailsPlaceholder"></textarea>
+            <p class="field-error" id="quoteDetailsError" hidden></p>
+            <p class="file-note" id="quoteFileNote"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="quote.fileNote">Have Gerber or BOM files? Mention them here; we'll reply with the best way to send them.</span></p>
+          </div>
+          <p class="req-note"><span aria-hidden="true">*</span> <span data-i18n="quote.required">Required fields</span></p>
+          <div class="dialog-actions">
+            <button class="btn btn--outline" id="quoteCancel" type="button" data-i18n="quote.cancel">Cancel</button>
+            <button class="btn btn--primary" type="submit"><span data-i18n="quote.review">Review request</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+        </form>
+      </div>
+
+      <div class="dialog-step" id="quoteReviewView" hidden>
+        <div class="review-check" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></div>
+        <h3 data-i18n="quote.reviewTitle">Your request is ready.</h3>
+        <p class="dialog-lede" data-i18n="quote.reviewBody">Check the summary, then open it in your email app or copy it into an email. Attach your Gerber or BOM files before sending.</p>
+        <pre class="rfq-summary" id="rfqSummary" tabindex="0" aria-label="Request summary"></pre>
+        <div class="review-actions">
+          <a class="btn btn--primary" id="rfqMailLink" href="mailto:sales@huaxingpcba.com"><span data-i18n="quote.openMail">Open email app</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+          <button class="btn btn--outline" id="rfqCopy" type="button"><span data-i18n="quote.copy">Copy request</span></button>
+          <button class="btn btn--text" id="rfqEdit" type="button" data-i18n="quote.edit">Edit details</button>
+        </div>
+        <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+        <p class="privacy-note" data-i18n="quote.privacy">This website does not send your data. Your email app handles the message to sales@huaxingpcba.com.</p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

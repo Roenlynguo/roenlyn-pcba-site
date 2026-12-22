@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" data-theme="precision">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="sc.metaTitle">Three visual directions | HUAXING PCBA homepage concept</title>
+  <meta name="description" id="metaDescription" content="Three distinct visual directions for the HUAXING PCBA export homepage.">
+  <meta name="theme-color" id="themeColor" content="#0c222d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search);
+        var l = q.get("lang") || localStorage.getItem("hx-lang");
+        if (l === "en" || l === "es") document.documentElement.lang = l;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="sc-page" data-page="style-cards">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 6.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.7 3.2 14.3 0 18M12 3c-3.2 3.7-3.2 14.3 0 18"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-3.5-3.5M20 16H5l3.5 3.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.2"/></symbol>
+  </svg>
+
+  <header class="sc-masthead">
+    <div class="container sc-nav">
+      <a class="brand" href="index.html" data-home-link aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+        <img class="logo" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
+      </a>
+      <div class="sc-nav-right">
+        <a class="sc-back" href="index.html" data-home-link>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          <span data-i18n="sc.backHome">Back to homepage</span>
+        </a>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Spanish" title="Switch to Spanish" data-i18n-attr="aria-label:nav.langSwitch;title:nav.langSwitch">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-globe"></use></svg>
+          <span class="lang-current">EN</span>
+          <span class="lang-slash" aria-hidden="true">/</span>
+          <span class="lang-other">ES</span>
+          <svg class="icon icon--xs lang-swap" aria-hidden="true"><use href="#i-swap"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="sc-main" id="main">
+    <div class="container">
+      <div class="sc-hero">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="sc.topNote">Homepage concept · Style review</span></p>
+          <h1 data-i18n="sc.title">Three ways to show a factory you can trust.</h1>
+        </div>
+        <div class="sc-hero-side">
+          <p data-i18n="sc.intro">Pick a direction to preview the full homepage in that style. Every direction uses the same content and interactions; only the visual language changes.</p>
+          <p class="sc-note"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="sc.note">Type stays deliberately simple in every direction: Arial Bold for headings and Arial Regular for copy. No webfont downloads.</span></p>
+        </div>
+      </div>
+
+      <div class="sc-grid">
+        <!-- DIRECTION A -->
+        <article class="style-card" data-style-card="precision">
+          <div class="style-card-top">
+            <span data-i18n="sc.directionA">Direction A</span>
+            <span class="sc-badge" data-i18n="sc.badge">Current preview</span>
+          </div>
+          <a class="style-preview" href="index.html?theme=precision" data-preview-theme="precision" aria-label="Preview homepage" data-i18n-attr="aria-label:sc.preview">
+            <img src="assets/style-precision.webp" width="1280" height="824" decoding="async" alt="Homepage preview in the Precision Standard direction" data-i18n-attr="alt:sc.a.alt">
+          </a>
+          <div class="style-body">
+            <h2 data-i18n="sc.a.name">Precision Standard</h2>
+            <p class="style-keywords" data-i18n="sc.a.keywords">Exact · Airy · Grounded · Reassuring</p>
+
+            <p class="style-label" data-i18n="sc.paletteLabel">Palette</p>
+            <div class="swatches">
+              <div class="swatch"><span class="swatch-chip" style="background:#0c2531"></span><span class="swatch-name" data-i18n="sc.primary">Primary</span><span class="swatch-hex">#0C2531</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#1c6b54"></span><span class="swatch-name" data-i18n="sc.accent">Accent</span><span class="swatch-hex">#1C6B54</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#f5f4ef"></span><span class="swatch-name" data-i18n="sc.background">Background</span><span class="swatch-hex">#F5F4EF</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#10212b"></span><span class="swatch-name" data-i18n="sc.text">Text</span><span class="swatch-hex">#10212B</span></div>
+            </div>
+
+            <p class="style-label" data-i18n="sc.typeLabel">Type</p>
+            <div class="style-type">
+              <span data-i18n="sc.a.typeHeading">Arial Bold — tight, declarative headlines</span>
+              <span data-i18n="sc.a.typeBody">Arial Regular — airy, readable body copy</span>
+            </div>
+
+            <p class="style-label" data-i18n="sc.sigLabel">Visual signature</p>
+            <p class="style-desc" data-i18n="sc.a.sig">Swiss-style grid, hairline rules, 10–12 px corners, and flat white panels. The blue board sits on a deep navy stage; copper details appear only where they help orientation. Motion stays quiet: short fades and link shifts.</p>
+
+            <p class="style-why"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg><span><strong data-i18n="sc.whyLabel">Why it fits</strong> <span data-i18n="sc.a.why">Feels like a well-run factory: calm, exact, and easy for an overseas buyer to scan in seconds.</span></span></p>
+            <div class="style-actions">
+              <a class="btn btn--primary" href="index.html?theme=precision" data-preview-theme="precision">
+                <span data-i18n="sc.preview">Preview homepage</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DIRECTION B -->
+        <article class="style-card" data-style-card="signal">
+          <div class="style-card-top">
+            <span data-i18n="sc.directionB">Direction B</span>
+            <span class="sc-badge" data-i18n="sc.badge">Current preview</span>
+          </div>
+          <a class="style-preview" href="index.html?theme=signal" data-preview-theme="signal" aria-label="Preview homepage" data-i18n-attr="aria-label:sc.preview">
+            <img src="assets/style-signal.webp" width="1280" height="824" decoding="async" alt="Homepage preview in the Signal Dark direction" data-i18n-attr="alt:sc.b.alt">
+          </a>
+          <div class="style-body">
+            <h2 data-i18n="sc.b.name">Signal Dark</h2>
+            <p class="style-keywords" data-i18n="sc.b.keywords">Engineered · Bold · Luminous · Technical</p>
+
+            <p class="style-label" data-i18n="sc.paletteLabel">Palette</p>
+            <div class="swatches">
+              <div class="swatch"><span class="swatch-chip" style="background:#102a22"></span><span class="swatch-name" data-i18n="sc.primary">Primary</span><span class="swatch-hex">#102A22</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#c8f15a"></span><span class="swatch-name" data-i18n="sc.accent">Accent</span><span class="swatch-hex">#C8F15A</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#07110f"></span><span class="swatch-name" data-i18n="sc.background">Background</span><span class="swatch-hex">#07110F</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#f1f6f0"></span><span class="swatch-name" data-i18n="sc.text">Text</span><span class="swatch-hex">#F1F6F0</span></div>
+            </div>
+
+            <p class="style-label" data-i18n="sc.typeLabel">Type</p>
+            <div class="style-type">
+              <span data-i18n="sc.b.typeHeading">Arial Bold — oversized, tightly tracked</span>
+              <span data-i18n="sc.b.typeBody">Arial Regular — restrained supporting copy</span>
+            </div>
+
+            <p class="style-label" data-i18n="sc.sigLabel">Visual signature</p>
+            <p class="style-desc" data-i18n="sc.b.sig">Dark, rounded bento panels with lime signal accents and a circuit-orbit backdrop. Oversized heavy headings, pill buttons, glowing board edges, and spec chips that feel like a live control interface.</p>
+
+            <p class="style-why"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg><span><strong data-i18n="sc.whyLabel">Why it fits</strong> <span data-i18n="sc.b.why">Turns dense engineering capability into a confident technology brand for buyers comparing advanced suppliers.</span></span></p>
+            <div class="style-actions">
+              <a class="btn btn--primary" href="index.html?theme=signal" data-preview-theme="signal">
+                <span data-i18n="sc.preview">Preview homepage</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DIRECTION C -->
+        <article class="style-card" data-style-card="paper">
+          <div class="style-card-top">
+            <span data-i18n="sc.directionC">Direction C</span>
+            <span class="sc-badge" data-i18n="sc.badge">Current preview</span>
+          </div>
+          <a class="style-preview" href="index.html?theme=paper" data-preview-theme="paper" aria-label="Preview homepage" data-i18n-attr="aria-label:sc.preview">
+            <img src="assets/style-paper.webp" width="1280" height="824" decoding="async" alt="Homepage preview in the Trade Ledger direction" data-i18n-attr="alt:sc.c.alt">
+          </a>
+          <div class="style-body">
+            <h2 data-i18n="sc.c.name">Trade Ledger</h2>
+            <p class="style-keywords" data-i18n="sc.c.keywords">Warm · Editorial · Pragmatic · Global</p>
+
+            <p class="style-label" data-i18n="sc.paletteLabel">Palette</p>
+            <div class="swatches">
+              <div class="swatch"><span class="swatch-chip" style="background:#1d352b"></span><span class="swatch-name" data-i18n="sc.primary">Primary</span><span class="swatch-hex">#1D352B</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#bf451d"></span><span class="swatch-name" data-i18n="sc.accent">Accent</span><span class="swatch-hex">#BF451D</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#f2ebdd"></span><span class="swatch-name" data-i18n="sc.background">Background</span><span class="swatch-hex">#F2EBDD</span></div>
+              <div class="swatch"><span class="swatch-chip" style="background:#1b2620"></span><span class="swatch-name" data-i18n="sc.text">Text</span><span class="swatch-hex">#1B2620</span></div>
+            </div>
+
+            <p class="style-label" data-i18n="sc.typeLabel">Type</p>
+            <div class="style-type">
+              <span data-i18n="sc.c.typeHeading">Arial Bold — editorial scale, ink-like contrast</span>
+              <span data-i18n="sc.c.typeBody">Arial Regular — bookish, measured lines</span>
+            </div>
+
+            <p class="style-label" data-i18n="sc.sigLabel">Visual signature</p>
+            <p class="style-desc" data-i18n="sc.c.sig">Warm paper tones, ink-green borders, 2–3 px corners, offset print shadows, dashed ledger rules, and an orange cargo-stamp accent. The hero becomes a shipping label with barcode details and a stamped AOI mark.</p>
+
+            <p class="style-why"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"></use></svg><span><strong data-i18n="sc.whyLabel">Why it fits</strong> <span data-i18n="sc.c.why">Makes a Shenzhen factory feel approachable and export-ready — like a partner who handles the paperwork as carefully as the boards.</span></span></p>
+            <div class="style-actions">
+              <a class="btn btn--primary" href="index.html?theme=paper" data-preview-theme="paper">
+                <span data-i18n="sc.preview">Preview homepage</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="sc-footer-note">
+        <p><strong data-i18n="sc.compareTitle">One content system. Three visual languages.</strong><span data-i18n="sc.compareBody">All three previews share the same sections, copy, Spanish translation, quote flow, and responsive layout. Use a card's preview button to open that homepage, then return through “Style directions” in the footer.</span></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sc-foot">
+    <div class="container">
+      <span data-i18n="sc.footerLeft">HUAXING PCBA · Homepage concept</span>
+      <span data-i18n="sc.footerRight">Company facts and images are from the supplied HUAXING materials.</span>
+    </div>
+  </footer>
+</body>
+</html>
