@@ -2,11 +2,20 @@
   "use strict";
 
   const EN = {
-    "meta.title": "HUAXING PCBA | PCB Fabrication & SMT Assembly in Shenzhen",
-    "meta.description": "Factory-direct PCB fabrication, SMT assembly, and box build from Shenzhen. Explore HUAXING PCBA capabilities and request a quote.",
+    "meta.title": "ROENLYN | PCB Fabrication & SMT Assembly",
+    "meta.description": "Explore ROENLYN PCB fabrication, SMT assembly, and box build capabilities, then request a quote.",
+    "meta.capabilities.title": "Capabilities | ROENLYN",
+    "meta.capabilities.description": "Explore ROENLYN PCB fabrication, SMT assembly, and testing & box build capabilities, then request a quote.",
+    "meta.industries.title": "Industries | ROENLYN",
+    "meta.industries.description": "ROENLYN builds PCB and PCBA solutions for industrial control, IoT and communication, and consumer and audio products.",
+    "meta.quality.title": "Quality | ROENLYN",
+    "meta.quality.description": "From incoming inspection to final QC, explore the quality checks ROENLYN builds into every PCB and PCBA order.",
+    "meta.company.title": "Company | ROENLYN",
+    "meta.company.description": "Inside ROENLYN: our facility, team, and approach to PCB fabrication, component sourcing, and SMT assembly.",
+    "meta.faq.title": "FAQ | ROENLYN",
+    "meta.faq.description": "Answers to common questions about ROENLYN PCB fabrication, SMT assembly, quoting, quality, and shipping.",
     "a11y.skip": "Skip to main content",
-    "topbar.note": "Factory-direct PCB & PCBA manufacturing from Shenzhen",
-    "topbar.hours": "Sales desk · Mon–Fri, UTC+8",
+    "topbar.note": "ROENLYN · From bare board to finished product",
     "nav.capabilities": "Capabilities",
     "nav.industries": "Industries",
     "nav.quality": "Quality",
@@ -23,7 +32,7 @@
     "hero.title1": "From bare board",
     "hero.title2": "to finished",
     "hero.title3": "product.",
-    "hero.body": "HUAXING manufactures PCBs, sources components, and assembles electronics under one roof in Shenzhen — so your team can move from prototype to production without the handoffs.",
+    "hero.body": "ROENLYN manufactures PCBs, sources components, and assembles electronics under one roof — so your team can move from prototype to production without the handoffs.",
     "hero.quote": "Request a quote",
     "hero.explore": "Explore capabilities",
     "hero.proof1": "Factory-direct pricing",
@@ -37,7 +46,7 @@
     "hero.spec2": "Assembly",
     "hero.spec3": "Testing",
     "stats.aria": "Company at a glance",
-    "stats.facility": "Shenzhen facility",
+    "stats.facility": "Production facility",
     "stats.smt": "SMT lines",
     "stats.countries": "Countries served",
     "stats.aoi": "AOI coverage on SMT",
@@ -112,19 +121,19 @@
     "quality.step4.body": "ICT, flying probe, and custom functional fixtures validate the build.",
     "quality.step5.title": "Final QC & packing",
     "quality.step5.body": "Visual inspection, documentation, and export packing before dispatch.",
-    "company.eyebrow": "Direct from Shenzhen",
+    "company.eyebrow": "Inside the factory",
     "company.title": "A real factory. A direct line to your team.",
-    "company.body": "HUAXING was built by manufacturing people, not traders. From our 45,000 m² facility in Fuyong, Shenzhen, our engineers review your files, flag issues early, and keep your project moving.",
+    "company.body": "ROENLYN was built by manufacturing people, not traders. From our 45,000 m² facility, our engineers review your files, flag issues early, and keep your project moving.",
     "company.point1": "Free DFM review before you commit to production",
     "company.point2": "Direct access to process engineers",
     "company.point3": "One team from prototype through volume",
     "company.cta": "Talk to our team",
-    "company.altMain": "Surface-mount production line inside the HUAXING factory in Shenzhen",
-    "company.altLab": "Inspection workstation at the HUAXING factory",
-    "company.capMain": "SMT line · Fuyong, Shenzhen",
+    "company.altMain": "Surface-mount production line inside the ROENLYN factory",
+    "company.altLab": "Inspection workstation at the ROENLYN factory",
+    "company.capMain": "SMT line · production floor",
     "company.capLab": "Inspection workstation",
     "company.badge1": "45,000 m² facility",
-    "company.badge2": "Fuyong, Shenzhen",
+    "company.badge2": "Production floor",
     "process.nav": "How we work",
     "process.eyebrow": "How we work",
     "process.title": "A clear path from files to freight.",
@@ -151,27 +160,21 @@
     "faq.q4": "How is quality verified?",
     "faq.a4": "Every board goes through 3D SPI, AOI, and electrical test. Hidden joints are checked with X-ray where required, and functional testing can be added to your build.",
     "faq.q5": "Where do you ship?",
-    "faq.a5": "We export worldwide from Shenzhen. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.",
+    "faq.a5": "We export worldwide. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.",
     "faq.q6": "Can you work from a partial package?",
     "faq.a6": "Often, yes. Send the files you have and tell us what's missing. Our engineers will confirm what is needed before quoting.",
     "cta.eyebrow": "Start a project",
     "cta.title": "Ready to build your next board?",
     "cta.body": "Send your files or tell us what you're working on. We'll reply with DFM feedback and a clear quotation within one business day.",
     "cta.button": "Request a quote",
-    "cta.or": "Prefer email?",
-    "footer.blurb": "PCB fabrication, SMT assembly, and box build from Fuyong, Shenzhen — serving buyers and engineers worldwide.",
+    "footer.blurb": "PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.",
     "footer.explore": "Explore",
-    "footer.contact": "Contact",
-    "footer.address": "Building A, Huaxing Industrial Park, Fuyong Street, Bao'an District, Shenzhen, Guangdong 518103, China",
-    "footer.hours": "Office hours (UTC+8): Mon–Fri 8:00–18:00 · Sat 9:00–17:00",
     "footer.styleLink": "Style directions",
-    "footer.copyright": "© 2026 HUAXING PCBA. All rights reserved.",
+    "footer.copyright": "© 2026 ROENLYN. All rights reserved.",
     "footer.backTop": "Back to top",
-    "footer.emailUs": "Email HUAXING PCBA",
-    "footer.callUs": "Call HUAXING PCBA",
     "quote.eyebrow": "RFQ",
     "quote.title": "Request a quote",
-    "quote.lede": "Share a few details and we'll prepare an email request for you to review.",
+    "quote.lede": "Share a few details and we'll prepare a request summary for you to review.",
     "quote.close": "Close quote form",
     "quote.interest": "Starting point",
     "quote.name": "Name",
@@ -192,11 +195,10 @@
     "quote.cancel": "Cancel",
     "quote.review": "Review request",
     "quote.reviewTitle": "Your request is ready.",
-    "quote.reviewBody": "Check the summary, then open it in your email app or copy it into an email. Attach your Gerber or BOM files before sending.",
-    "quote.openMail": "Open email app",
+    "quote.reviewBody": "Check the summary, then copy it to send with your files. Keep your Gerber or BOM files ready to attach.",
     "quote.copy": "Copy request",
     "quote.edit": "Edit details",
-    "quote.privacy": "This website does not send your data. Your email app handles the message to sales@huaxingpcba.com.",
+    "quote.privacy": "This website does not send your data. Your request stays in this browser until you copy it.",
     "quote.emailSubject": "PCB / PCBA quote request from",
     "quote.summaryHeading": "REQUEST SUMMARY",
     "quote.summaryService": "Service",
@@ -209,8 +211,8 @@
     "errors.name": "Enter your name.",
     "errors.email": "Enter a valid work email.",
     "errors.details": "Tell us a little about the project (at least 10 characters).",
-    "sc.metaTitle": "Three visual directions | HUAXING PCBA homepage concept",
-    "sc.metaDescription": "Compare three visual directions for the HUAXING PCBA export homepage: Precision Standard, Signal Dark, and Trade Ledger.",
+    "sc.metaTitle": "Three visual directions | ROENLYN homepage concept",
+    "sc.metaDescription": "Compare three visual directions for the ROENLYN export homepage: Precision Standard, Signal Dark, and Trade Ledger.",
     "sc.topNote": "Homepage concept · Style review",
     "sc.backHome": "Back to homepage",
     "sc.eyebrow": "Visual directions",
@@ -248,22 +250,31 @@
     "sc.c.name": "Trade Ledger",
     "sc.c.keywords": "Warm · Editorial · Pragmatic · Global",
     "sc.c.sig": "Warm paper tones, ink-green borders, 2–3 px corners, offset print shadows, dashed ledger rules, and an orange cargo-stamp accent. The hero becomes a shipping label with barcode details and a stamped AOI mark.",
-    "sc.c.why": "Makes a Shenzhen factory feel approachable and export-ready — like a partner who handles the paperwork as carefully as the boards.",
+    "sc.c.why": "Makes a PCB factory feel approachable and export-ready — like a partner who handles the paperwork as carefully as the boards.",
     "sc.c.typeHeading": "Arial Bold — editorial scale, ink-like contrast",
     "sc.c.typeBody": "Arial Regular — bookish, measured lines",
     "sc.c.alt": "Homepage preview in the Trade Ledger direction",
     "sc.compareTitle": "One content system. Three visual languages.",
     "sc.compareBody": "All three previews share the same sections, copy, Spanish translation, quote flow, and responsive layout. Use a card's preview button to open that homepage, then return through “Style directions” in the footer.",
-    "sc.footerLeft": "HUAXING PCBA · Homepage concept",
-    "sc.footerRight": "Company facts and images are from the supplied HUAXING materials."
+    "sc.footerLeft": "ROENLYN · Homepage concept",
+    "sc.footerRight": "Company facts and images are provided by the site owner."
   };
 
   const ES = {
-    "meta.title": "HUAXING PCBA | Fabricación de PCB y ensamblaje SMT en Shenzhen",
-    "meta.description": "Fabricación de PCB, ensamblaje SMT y montaje final directo de fábrica desde Shenzhen. Conoce las capacidades de HUAXING PCBA y solicita una cotización.",
+    "meta.title": "ROENLYN | Fabricación de PCB y ensamblaje SMT",
+    "meta.description": "Descubre las capacidades de fabricación de PCB, ensamblaje SMT y montaje final de ROENLYN y solicita una cotización.",
+    "meta.capabilities.title": "Capacidades | ROENLYN",
+    "meta.capabilities.description": "Descubre las capacidades de fabricación de PCB, ensamblaje SMT, pruebas y montaje final de ROENLYN y solicita una cotización.",
+    "meta.industries.title": "Industrias | ROENLYN",
+    "meta.industries.description": "ROENLYN fabrica soluciones de PCB y PCBA para control industrial, IoT y comunicación, y productos de consumo y audio.",
+    "meta.quality.title": "Calidad | ROENLYN",
+    "meta.quality.description": "Desde la inspección de entrada hasta el control de calidad final, descubre los controles que ROENLYN integra en cada pedido de PCB y PCBA.",
+    "meta.company.title": "Empresa | ROENLYN",
+    "meta.company.description": "Conoce ROENLYN: nuestras instalaciones, el equipo y nuestro enfoque de fabricación de PCB, procura de componentes y ensamblaje SMT.",
+    "meta.faq.title": "Preguntas frecuentes | ROENLYN",
+    "meta.faq.description": "Respuestas a preguntas frecuentes sobre fabricación de PCB, ensamblaje SMT, cotizaciones, calidad y envíos de ROENLYN.",
     "a11y.skip": "Saltar al contenido principal",
-    "topbar.note": "Fabricación directa de PCB y PCBA desde Shenzhen",
-    "topbar.hours": "Equipo de ventas · lun–vie, UTC+8",
+    "topbar.note": "ROENLYN · De la placa desnuda al producto terminado",
     "nav.capabilities": "Capacidades",
     "nav.industries": "Industrias",
     "nav.quality": "Calidad",
@@ -280,7 +291,7 @@
     "hero.title1": "De la placa",
     "hero.title2": "al producto",
     "hero.title3": "final.",
-    "hero.body": "HUAXING fabrica PCB, procura componentes y ensambla electrónica bajo un mismo techo en Shenzhen, para que tu equipo pase del prototipo a la producción sin traspasos innecesarios.",
+    "hero.body": "ROENLYN fabrica PCB, procura componentes y ensambla electrónica bajo un mismo techo, para que tu equipo pase del prototipo a la producción sin traspasos innecesarios.",
     "hero.quote": "Solicita una cotización",
     "hero.explore": "Ver capacidades",
     "hero.proof1": "Precio directo de fábrica",
@@ -294,7 +305,7 @@
     "hero.spec2": "Ensamblaje",
     "hero.spec3": "Pruebas",
     "stats.aria": "La empresa en cifras",
-    "stats.facility": "Planta en Shenzhen",
+    "stats.facility": "Planta de producción",
     "stats.smt": "Líneas SMT",
     "stats.countries": "Países atendidos",
     "stats.aoi": "Cobertura AOI en SMT",
@@ -369,19 +380,19 @@
     "quality.step4.body": "ICT, puntas móviles y fixtures funcionales a medida validan el ensamblaje.",
     "quality.step5.title": "Control final y embalaje",
     "quality.step5.body": "Inspección visual, documentación y embalaje de exportación antes del envío.",
-    "company.eyebrow": "Directo desde Shenzhen",
+    "company.eyebrow": "Dentro de la fábrica",
     "company.title": "Una fábrica real. Un contacto directo con tu equipo.",
-    "company.body": "HUAXING nació de gente de manufactura, no de intermediarios. Desde nuestra planta de 45,000 m² en Fuyong, Shenzhen, nuestros ingenieros revisan tus archivos, detectan problemas a tiempo y mantienen tu proyecto en marcha.",
+    "company.body": "ROENLYN nació de gente de manufactura, no de intermediarios. Desde nuestra planta de 45,000 m², nuestros ingenieros revisan tus archivos, detectan problemas a tiempo y mantienen tu proyecto en marcha.",
     "company.point1": "Revisión DFM gratuita antes de confirmar la producción",
     "company.point2": "Acceso directo a ingenieros de proceso",
     "company.point3": "Un mismo equipo del prototipo al volumen",
     "company.cta": "Habla con nuestro equipo",
-    "company.altMain": "Línea de producción de montaje superficial dentro de la fábrica de HUAXING en Shenzhen",
-    "company.altLab": "Estación de inspección en la fábrica de HUAXING",
-    "company.capMain": "Línea SMT · Fuyong, Shenzhen",
+    "company.altMain": "Línea de producción de montaje superficial dentro de la fábrica de ROENLYN",
+    "company.altLab": "Estación de inspección en la fábrica de ROENLYN",
+    "company.capMain": "Línea SMT · piso de producción",
     "company.capLab": "Estación de inspección",
     "company.badge1": "Planta de 45,000 m²",
-    "company.badge2": "Fuyong, Shenzhen",
+    "company.badge2": "Piso de producción",
     "process.nav": "Cómo trabajamos",
     "process.eyebrow": "Cómo trabajamos",
     "process.title": "Un camino claro, de tus archivos al envío.",
@@ -408,27 +419,21 @@
     "faq.q4": "¿Cómo verifican la calidad?",
     "faq.a4": "Cada placa pasa por SPI 3D, AOI y prueba eléctrica. Las uniones ocultas se revisan con rayos X cuando se requiere, y se pueden añadir pruebas funcionales a tu ensamblaje.",
     "faq.q5": "¿A dónde envían?",
-    "faq.a5": "Exportamos a todo el mundo desde Shenzhen. Indica tu destino y fecha de entrega en tu RFQ para recomendarte la opción de envío adecuada.",
+    "faq.a5": "Exportamos a todo el mundo. Indica tu destino y fecha de entrega en tu RFQ para recomendarte la opción de envío adecuada.",
     "faq.q6": "¿Pueden trabajar con un paquete incompleto?",
     "faq.a6": "Con frecuencia, sí. Envía los archivos que tengas y dinos qué falta. Nuestros ingenieros confirmarán lo necesario antes de cotizar.",
     "cta.eyebrow": "Inicia un proyecto",
     "cta.title": "¿Listo para construir tu próxima placa?",
     "cta.body": "Envía tus archivos o cuéntanos en qué trabajas. Te responderemos con comentarios DFM y una cotización clara en un día hábil.",
     "cta.button": "Solicita una cotización",
-    "cta.or": "¿Prefieres correo?",
-    "footer.blurb": "Fabricación de PCB, ensamblaje SMT y montaje final desde Fuyong, Shenzhen, para compradores e ingenieros de todo el mundo.",
+    "footer.blurb": "Fabricación de PCB, ensamblaje SMT y montaje final para compradores e ingenieros de todo el mundo.",
     "footer.explore": "Explorar",
-    "footer.contact": "Contacto",
-    "footer.address": "Edificio A, Huaxing Industrial Park, calle Fuyong, distrito de Bao'an, Shenzhen, Guangdong 518103, China",
-    "footer.hours": "Horario (UTC+8): lun–vie 8:00–18:00 · sáb 9:00–17:00",
     "footer.styleLink": "Direcciones de estilo",
-    "footer.copyright": "© 2026 HUAXING PCBA. Todos los derechos reservados.",
+    "footer.copyright": "© 2026 ROENLYN. Todos los derechos reservados.",
     "footer.backTop": "Volver arriba",
-    "footer.emailUs": "Enviar correo a HUAXING PCBA",
-    "footer.callUs": "Llamar a HUAXING PCBA",
     "quote.eyebrow": "RFQ",
     "quote.title": "Solicita una cotización",
-    "quote.lede": "Comparte algunos datos y prepararemos una solicitud de correo para que la revises.",
+    "quote.lede": "Comparte algunos datos y prepararemos un resumen de tu solicitud para que lo revises.",
     "quote.close": "Cerrar formulario de cotización",
     "quote.interest": "Punto de partida",
     "quote.name": "Nombre",
@@ -449,11 +454,10 @@
     "quote.cancel": "Cancelar",
     "quote.review": "Revisar solicitud",
     "quote.reviewTitle": "Tu solicitud está lista.",
-    "quote.reviewBody": "Revisa el resumen y ábrelo en tu aplicación de correo o cópialo en un correo. Adjunta tus archivos Gerber o BOM antes de enviarlo.",
-    "quote.openMail": "Abrir app de correo",
+    "quote.reviewBody": "Revisa el resumen y cópialo para enviarlo junto con tus archivos. Ten listos tus archivos Gerber o BOM para adjuntarlos.",
     "quote.copy": "Copiar solicitud",
     "quote.edit": "Editar datos",
-    "quote.privacy": "Este sitio no envía tus datos. Tu aplicación de correo gestiona el mensaje a sales@huaxingpcba.com.",
+    "quote.privacy": "Este sitio no envía tus datos. Tu solicitud permanece en este navegador hasta que la copies.",
     "quote.emailSubject": "Solicitud de cotización de PCB / PCBA de",
     "quote.summaryHeading": "RESUMEN DE LA SOLICITUD",
     "quote.summaryService": "Servicio",
@@ -466,8 +470,8 @@
     "errors.name": "Ingresa tu nombre.",
     "errors.email": "Ingresa un correo de trabajo válido.",
     "errors.details": "Cuéntanos un poco sobre el proyecto (mínimo 10 caracteres).",
-    "sc.metaTitle": "Tres direcciones visuales | Concepto de portada de HUAXING PCBA",
-    "sc.metaDescription": "Compara tres direcciones visuales para la portada de exportación de HUAXING PCBA: Precision Standard, Signal Dark y Trade Ledger.",
+    "sc.metaTitle": "Tres direcciones visuales | Concepto de portada de ROENLYN",
+    "sc.metaDescription": "Compara tres direcciones visuales para la portada de exportación de ROENLYN: Precision Standard, Signal Dark y Trade Ledger.",
     "sc.topNote": "Concepto de portada · Revisión de estilo",
     "sc.backHome": "Volver a la portada",
     "sc.eyebrow": "Direcciones visuales",
@@ -505,14 +509,14 @@
     "sc.c.name": "Trade Ledger",
     "sc.c.keywords": "Cálido · Editorial · Práctico · Global",
     "sc.c.sig": "Tonos papel cálidos, bordes verde tinta, esquinas de 2–3 px, sombras de impresión desplazadas, líneas de libro mayor discontinuas y un acento naranja de sello de carga. La portada se vuelve una etiqueta de envío con código de barras y un sello AOI.",
-    "sc.c.why": "Hace que una fábrica de Shenzhen se sienta cercana y lista para exportar, como un socio que cuida el papeleo tanto como las placas.",
+    "sc.c.why": "Hace que una fábrica de PCB se sienta cercana y lista para exportar, como un socio que cuida el papeleo tanto como las placas.",
     "sc.c.typeHeading": "Arial Bold — escala editorial y contraste de tinta",
     "sc.c.typeBody": "Arial Regular — líneas pausadas y legibles",
     "sc.c.alt": "Vista previa de la portada en la dirección Trade Ledger",
     "sc.compareTitle": "Un sistema de contenido. Tres lenguajes visuales.",
     "sc.compareBody": "Las tres vistas comparten las mismas secciones, textos, traducción al español, flujo de cotización y diseño adaptable. Usa el botón de una tarjeta para abrir esa portada y vuelve desde “Direcciones de estilo” en el pie de página.",
-    "sc.footerLeft": "HUAXING PCBA · Concepto de portada",
-    "sc.footerRight": "Los datos e imágenes de la empresa provienen de los materiales proporcionados por HUAXING."
+    "sc.footerLeft": "ROENLYN · Concepto de portada",
+    "sc.footerRight": "Los datos e imágenes de la empresa son facilitados por el propietario del sitio."
   };
 
   const I18N = { en: EN, es: ES };
@@ -541,12 +545,12 @@
   const pickLang = () => {
     const q = fromQuery("lang");
     if (q === "es" || q === "en") return q;
-    return storage.get("hx-lang") === "es" ? "es" : "en";
+    return storage.get("roenlyn-lang") === "es" ? "es" : "en";
   };
   const pickTheme = () => {
     const q = fromQuery("theme");
     if (THEMES.includes(q)) return q;
-    const saved = storage.get("hx-theme");
+    const saved = storage.get("roenlyn-theme");
     return THEMES.includes(saved) ? saved : "precision";
   };
 
@@ -573,7 +577,7 @@
     currentTheme = THEMES.includes(theme) ? theme : "precision";
     if (isCardsPage) currentTheme = "precision";
     root.dataset.theme = currentTheme;
-    if (persist) storage.set("hx-theme", theme);
+    if (persist) storage.set("roenlyn-theme", theme);
     const meta = document.getElementById("themeColor");
     if (meta) meta.setAttribute("content", isCardsPage ? "#0c222d" : THEME_COLORS[currentTheme]);
   }
@@ -589,9 +593,13 @@
       });
     } else {
       const theme = currentTheme;
+      const query = "?theme=" + encodeURIComponent(theme) + "&lang=" + currentLang;
       document.querySelectorAll("a[data-internal]").forEach((link) => {
         const base = link.dataset.base || "style-cards.html";
-        link.setAttribute("href", base + "?theme=" + encodeURIComponent(theme) + "&lang=" + currentLang);
+        const hashAt = base.indexOf("#");
+        const path = hashAt === -1 ? base : base.slice(0, hashAt);
+        const hash = hashAt === -1 ? "" : base.slice(hashAt);
+        link.setAttribute("href", path + query + hash);
       });
     }
   }
@@ -615,7 +623,10 @@
       });
     });
     const metaDescription = document.getElementById("metaDescription");
-    if (metaDescription) metaDescription.setAttribute("content", isCardsPage ? t("sc.metaDescription") : t("meta.description"));
+    if (metaDescription) {
+      const metaKey = isCardsPage ? "sc.metaDescription" : (document.body.dataset.metaKey || "meta.description");
+      metaDescription.setAttribute("content", t(metaKey));
+    }
     if (langToggle) {
       const current = langToggle.querySelector(".lang-current");
       const other = langToggle.querySelector(".lang-other");
@@ -631,7 +642,7 @@
 
   function setLang(lang) {
     currentLang = lang === "es" ? "es" : "en";
-    storage.set("hx-lang", currentLang);
+    storage.set("roenlyn-lang", currentLang);
     applyTranslations();
   }
 
@@ -693,7 +704,6 @@
   const quoteInterest = document.getElementById("quoteInterest");
   const quoteInterestValue = document.getElementById("quoteInterestValue");
   const rfqSummary = document.getElementById("rfqSummary");
-  const rfqMailLink = document.getElementById("rfqMailLink");
   const rfqCopy = document.getElementById("rfqCopy");
   const rfqEdit = document.getElementById("rfqEdit");
   const copyStatus = document.getElementById("copyStatus");
@@ -767,12 +777,10 @@
   }
 
   function renderQuoteReview() {
-    if (!rfqSummary || !rfqMailLink || !quoteState.lastData) return;
+    if (!rfqSummary || !quoteState.lastData) return;
     const data = quoteState.lastData;
     const summary = buildSummary(data);
     rfqSummary.textContent = summary;
-    const subject = t("quote.emailSubject") + " " + data.name + (data.company ? " — " + data.company : "");
-    rfqMailLink.setAttribute("href", "mailto:sales@huaxingpcba.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(summary));
     quoteState.copyState = "idle";
     updateCopyStatus();
   }
@@ -926,14 +934,15 @@
     });
     document.querySelectorAll("a[data-preview-theme]").forEach((link) => {
       link.addEventListener("click", () => {
-        storage.set("hx-theme", link.dataset.previewTheme);
+        storage.set("roenlyn-theme", link.dataset.previewTheme);
       });
     });
   }
 
   /* ------------------------------- Init ------------------------------ */
-  if (isCardsPage) storage.set("hx-theme", previewTheme);
-  if (!isCardsPage && THEMES.includes(fromQuery("theme"))) storage.set("hx-theme", fromQuery("theme"));
+  if (isCardsPage) storage.set("roenlyn-theme", previewTheme);
+  if (!isCardsPage && THEMES.includes(fromQuery("theme"))) storage.set("roenlyn-theme", fromQuery("theme"));
+  if (fromQuery("lang") === "en" || fromQuery("lang") === "es") storage.set("roenlyn-lang", fromQuery("lang"));
   applyTheme(isCardsPage ? "precision" : currentTheme, false);
   refreshQuoteLanguage();
   applyTranslations();

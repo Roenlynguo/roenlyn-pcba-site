@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.title">HUAXING PCBA | PCB Fabrication &amp; SMT Assembly in Shenzhen</title>
-  <meta name="description" id="metaDescription" content="Factory-direct PCB fabrication, SMT assembly, and box build from Shenzhen. Explore HUAXING PCBA capabilities and request a quote.">
+  <title data-i18n="meta.title">ROENLYN | PCB Fabrication &amp; SMT Assembly</title>
+  <meta name="description" id="metaDescription" content="Explore ROENLYN PCB fabrication, SMT assembly, and box build capabilities, then request a quote.">
   <meta name="theme-color" id="themeColor" content="#0D222D">
-  <meta property="og:title" content="HUAXING PCBA — From bare board to finished product">
-  <meta property="og:description" content="PCB fabrication, component sourcing, SMT assembly, and testing under one roof in Shenzhen.">
+  <meta property="og:title" content="ROENLYN — From bare board to finished product">
+  <meta property="og:description" content="PCB fabrication, component sourcing, SMT assembly, and testing under one roof.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>
@@ -18,18 +18,18 @@
         if (t === "precision" || t === "signal" || t === "paper") {
           document.documentElement.dataset.theme = t;
         } else {
-          var s = localStorage.getItem("hx-theme");
+          var s = localStorage.getItem("roenlyn-theme");
           if (s === "precision" || s === "signal" || s === "paper") document.documentElement.dataset.theme = s;
         }
-        var l = q.get("lang") || localStorage.getItem("hx-lang");
+        var l = q.get("lang") || localStorage.getItem("roenlyn-lang");
         if (l === "en" || l === "es") document.documentElement.lang = l;
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="app.js?v=2" defer></script>
 </head>
-<body>
+<body data-page="home">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
 
   <!-- Icon sprite: one consistent, hand-drawn line family. -->
@@ -55,27 +55,22 @@
   <header class="masthead" id="top">
     <div class="topbar">
       <div class="container topbar-inner">
-        <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="topbar.note">Factory-direct PCB &amp; PCBA manufacturing from Shenzhen</span></p>
-        <div class="topbar-meta">
-          <a href="mailto:sales@huaxingpcba.com">sales@huaxingpcba.com</a>
-          <span aria-hidden="true">·</span>
-          <span data-i18n="topbar.hours">Sales desk · Mon–Fri, UTC+8</span>
-        </div>
+        <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="topbar.note">ROENLYN · From bare board to finished product</span></p>
       </div>
     </div>
     <div class="nav-shell">
       <div class="container nav-row">
-        <a class="brand" href="#top" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+        <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
           <img class="logo logo--light" src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
           <img class="logo logo--dark" src="assets/logo-dark.svg" width="350" height="100" alt="">
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
-          <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
-          <a href="#industries" data-i18n="nav.industries">Industries</a>
-          <a href="#quality" data-i18n="nav.quality">Quality</a>
-          <a href="#company" data-i18n="nav.company">Company</a>
-          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+          <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+          <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+          <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+          <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         </nav>
 
         <div class="nav-actions">
@@ -96,14 +91,13 @@
 
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" data-i18n-attr="aria-label:nav.mobileLabel" hidden>
       <div class="container mobile-nav-inner">
-        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
-        <a href="#industries" data-i18n="nav.industries">Industries</a>
-        <a href="#quality" data-i18n="nav.quality">Quality</a>
-        <a href="#company" data-i18n="nav.company">Company</a>
-        <a href="#process" data-i18n="process.nav">How we work</a>
-        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+        <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+        <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+        <a href="index.html#process" data-internal data-base="index.html#process" data-i18n="process.nav">How we work</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="nav.quote">Get a quote</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
-        <a class="mobile-email" href="mailto:sales@huaxingpcba.com"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-mail"></use></svg>sales@huaxingpcba.com</a>
       </div>
     </nav>
   </header>
@@ -119,13 +113,13 @@
             <span class="h1-line" data-i18n="hero.title1">From bare board</span>
             <span class="h1-line"><span data-i18n="hero.title2">to finished</span> <span class="h1-accent" data-i18n="hero.title3">product.</span></span>
           </h1>
-          <p class="hero-lede" data-i18n="hero.body">HUAXING manufactures PCBs, sources components, and assembles electronics under one roof in Shenzhen — so your team can move from prototype to production without the handoffs.</p>
+          <p class="hero-lede" data-i18n="hero.body">ROENLYN manufactures PCBs, sources components, and assembles electronics under one roof — so your team can move from prototype to production without the handoffs.</p>
           <div class="hero-actions">
             <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey">
               <span data-i18n="hero.quote">Request a quote</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </button>
-            <a class="btn btn--outline btn--lg" href="#capabilities">
+            <a class="btn btn--outline btn--lg" href="capabilities.html" data-internal data-base="capabilities.html">
               <span data-i18n="hero.explore">Explore capabilities</span>
               <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
             </a>
@@ -143,7 +137,7 @@
             <div class="hero-orbit" aria-hidden="true"></div>
             <div class="hero-panel-top">
               <span class="panel-kicker" data-i18n="hero.panelKicker">In-house, end to end</span>
-              <span class="panel-code">HX / 01</span>
+              <span class="panel-code">RL / 01</span>
             </div>
             <div class="hero-stamp" aria-hidden="true">
               <span class="stamp-number">100%</span>
@@ -171,7 +165,7 @@
       <div class="container">
         <div class="proof-rail" data-reveal>
           <ul class="stat-grid" role="list">
-            <li class="stat"><strong>45,000 m²</strong><span data-i18n="stats.facility">Shenzhen facility</span></li>
+            <li class="stat"><strong>45,000 m²</strong><span data-i18n="stats.facility">Production facility</span></li>
             <li class="stat"><strong>9</strong><span data-i18n="stats.smt">SMT lines</span></li>
             <li class="stat"><strong>60+</strong><span data-i18n="stats.countries">Countries served</span></li>
             <li class="stat"><strong>100%</strong><span data-i18n="stats.aoi">AOI coverage on SMT</span></li>
@@ -400,23 +394,23 @@
       <div class="container company-grid">
         <div class="company-media" data-reveal>
           <figure class="photo photo--main">
-            <img src="assets/factory-line.webp" width="1600" height="1067" decoding="async" alt="Surface-mount production line inside the HUAXING factory in Shenzhen" data-i18n-attr="alt:company.altMain">
-            <figcaption><svg class="icon icon--xs" aria-hidden="true"><use href="#i-factory"></use></svg><span data-i18n="company.capMain">SMT line · Fuyong, Shenzhen</span></figcaption>
+            <img src="assets/factory-line.webp" width="1600" height="1067" decoding="async" alt="Surface-mount production line inside the ROENLYN factory" data-i18n-attr="alt:company.altMain">
+            <figcaption><svg class="icon icon--xs" aria-hidden="true"><use href="#i-factory"></use></svg><span data-i18n="company.capMain">SMT line · production floor</span></figcaption>
           </figure>
           <figure class="photo photo--inset">
-            <img src="assets/factory-lab.webp" width="1200" height="783" decoding="async" alt="Inspection workstation at the HUAXING factory" data-i18n-attr="alt:company.altLab">
+            <img src="assets/factory-lab.webp" width="1200" height="783" decoding="async" alt="Inspection workstation at the ROENLYN factory" data-i18n-attr="alt:company.altLab">
             <figcaption><span data-i18n="company.capLab">Inspection workstation</span></figcaption>
           </figure>
           <div class="company-badge">
             <svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg>
-            <span><strong data-i18n="company.badge1">45,000 m² facility</strong><small data-i18n="company.badge2">Fuyong, Shenzhen</small></span>
+            <span><strong data-i18n="company.badge1">45,000 m² facility</strong><small data-i18n="company.badge2">Production floor</small></span>
           </div>
         </div>
 
         <div class="company-copy" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="company.eyebrow">Direct from Shenzhen</span></p>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="company.eyebrow">Inside the factory</span></p>
           <h2 id="companyTitle" data-i18n="company.title">A real factory. A direct line to your team.</h2>
-          <p class="company-lede" data-i18n="company.body">HUAXING was built by manufacturing people, not traders. From our 45,000 m² facility in Fuyong, Shenzhen, our engineers review your files, flag issues early, and keep your project moving.</p>
+          <p class="company-lede" data-i18n="company.body">ROENLYN was built by manufacturing people, not traders. From our 45,000 m² facility, our engineers review your files, flag issues early, and keep your project moving.</p>
           <ul class="check-list" role="list">
             <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="company.point1">Free DFM review before you commit to production</span></li>
             <li><span class="check-dot" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-check"></use></svg></span><span data-i18n="company.point2">Direct access to process engineers</span></li>
@@ -505,7 +499,7 @@
           </details>
           <details class="faq-item">
             <summary><span data-i18n="faq.q5">Where do you ship?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p data-i18n="faq.a5">We export worldwide from Shenzhen. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.</p></div>
+            <div class="faq-answer"><p data-i18n="faq.a5">We export worldwide. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.</p></div>
           </details>
           <details class="faq-item">
             <summary><span data-i18n="faq.q6">Can you work from a partial package?</span><span class="faq-plus" aria-hidden="true"></span></summary>
@@ -529,7 +523,6 @@
             <span data-i18n="cta.button">Request a quote</span>
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
           </button>
-          <p class="cta-alt"><span data-i18n="cta.or">Prefer email?</span> <a href="mailto:sales@huaxingpcba.com">sales@huaxingpcba.com</a></p>
         </div>
       </div>
     </section>
@@ -538,32 +531,25 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <a href="#top" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+        <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
           <img src="assets/logo-light.svg" width="350" height="100" alt="ROENLYN">
         </a>
-        <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build from Fuyong, Shenzhen — serving buyers and engineers worldwide.</p>
+        <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
       </div>
 
       <nav class="footer-col" aria-label="Explore" data-i18n-attr="aria-label:footer.explore">
         <h3 data-i18n="footer.explore">Explore</h3>
-        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
-        <a href="#industries" data-i18n="nav.industries">Industries</a>
-        <a href="#quality" data-i18n="nav.quality">Quality</a>
-        <a href="#process" data-i18n="process.nav">How we work</a>
-        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+        <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+        <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+        <a href="index.html#process" data-internal data-base="index.html#process" data-i18n="process.nav">How we work</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         <a href="style-cards.html" class="footer-style-link" data-internal data-base="style-cards.html" data-i18n="footer.styleLink">Style directions</a>
       </nav>
-
-      <div class="footer-col footer-contact">
-        <h3 data-i18n="footer.contact">Contact</h3>
-        <p class="footer-contact-line"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-mail"></use></svg><a href="mailto:sales@huaxingpcba.com" data-i18n-attr="aria-label:footer.emailUs">sales@huaxingpcba.com</a></p>
-        <p class="footer-contact-line"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+8675527830826" data-i18n-attr="aria-label:footer.callUs">+86-755-2783-0826</a></p>
-        <p class="footer-contact-line footer-address"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="footer.address">Building A, Huaxing Industrial Park, Fuyong Street, Bao'an District, Shenzhen, Guangdong 518103, China</span></p>
-        <p class="footer-contact-line footer-hours"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="footer.hours">Office hours (UTC+8): Mon–Fri 8:00–18:00 · Sat 9:00–17:00</span></p>
-      </div>
     </div>
     <div class="container footer-bottom">
-      <p data-i18n="footer.copyright">© 2026 HUAXING PCBA. All rights reserved.</p>
+      <p data-i18n="footer.copyright">© 2026 ROENLYN. All rights reserved.</p>
       <a href="#top" class="back-top"><span data-i18n="footer.backTop">Back to top</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
     </div>
   </footer>
@@ -582,7 +568,7 @@
       </div>
 
       <div class="dialog-step" id="quoteFormView">
-        <p class="dialog-lede" data-i18n="quote.lede">Share a few details and we'll prepare an email request for you to review.</p>
+        <p class="dialog-lede" data-i18n="quote.lede">Share a few details and we'll prepare a request summary for you to review.</p>
         <p class="quote-interest" id="quoteInterest" hidden><span data-i18n="quote.interest">Starting point</span><strong id="quoteInterestValue"></strong></p>
         <form id="quoteForm" novalidate>
           <div class="form-error" id="formError" role="alert" hidden></div>
@@ -632,15 +618,14 @@
       <div class="dialog-step" id="quoteReviewView" hidden>
         <div class="review-check" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></div>
         <h3 data-i18n="quote.reviewTitle">Your request is ready.</h3>
-        <p class="dialog-lede" data-i18n="quote.reviewBody">Check the summary, then open it in your email app or copy it into an email. Attach your Gerber or BOM files before sending.</p>
+        <p class="dialog-lede" data-i18n="quote.reviewBody">Check the summary, then copy it to send with your files. Keep your Gerber or BOM files ready to attach.</p>
         <pre class="rfq-summary" id="rfqSummary" tabindex="0" aria-label="Request summary"></pre>
         <div class="review-actions">
-          <a class="btn btn--primary" id="rfqMailLink" href="mailto:sales@huaxingpcba.com"><span data-i18n="quote.openMail">Open email app</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
           <button class="btn btn--outline" id="rfqCopy" type="button"><span data-i18n="quote.copy">Copy request</span></button>
           <button class="btn btn--text" id="rfqEdit" type="button" data-i18n="quote.edit">Edit details</button>
         </div>
         <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
-        <p class="privacy-note" data-i18n="quote.privacy">This website does not send your data. Your email app handles the message to sales@huaxingpcba.com.</p>
+        <p class="privacy-note" data-i18n="quote.privacy">This website does not send your data. Your request stays in this browser until you copy it.</p>
       </div>
     </div>
   </dialog>
