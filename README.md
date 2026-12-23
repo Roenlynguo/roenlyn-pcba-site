@@ -4,6 +4,7 @@
 
 - 在线地址：<https://roenlynguo.github.io/roenlyn-pcba-site/>
 - 仓库：<https://github.com/Roenlynguo/roenlyn-pcba-site>
+- 询盘收件邮箱：`2039846245@qq.com`（询价弹窗通过 FormSubmit AJAX 接口发送）
 
 ## 品牌 Logo
 
@@ -30,7 +31,7 @@
 ## 内容规模
 
 - 站内可见文字约 17,100 字符（首页）/ 11,800（Capabilities）/ 11,200（Industries）/ 11,200（Quality）/ 8,000（Company）/ 12,000（FAQ），相比上一版每个内页约翻倍。
-- EN / ES 各 **520 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
+- EN / ES 各 **517 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
 - 能力：6 项服务卡、12 组 Fab / Assembly 技术参数、3 种生产阶段。
 - 行业：3 个主行业深度卡 + 8 个行业简报 + 4 个工程难题与解法。
 - 质量：4 个质量数字、6 个检测环节、6 项标准、4 类可追溯记录。
@@ -41,7 +42,13 @@
 
 - 页面品牌统一为 **ROENLYN**；顶部标语 `ROENLYN · From bare board to finished product`。
 - 原第三方的品牌名、邮箱、电话、地址、工作时间、深圳/福永位置描述及相关 alt 文本均已移除；全站无 `mailto:` / `tel:` 链接。
-- 当前按「先用 ROENLYN，联系方式先隐藏」处理：页脚不显示 Contact 栏；询价弹窗保留填写、校验、生成摘要和 **Copy request** 复制，没有邮件发送按钮（收件邮箱尚未提供）。
+- 页脚不显示 Contact 栏，顶部不显示销售时间；全站询盘统一走同一个询价弹窗。
+- **询盘接入**：六个业务页的 `Get a quote / Request a quote` 等 `js-quote` 入口打开同一弹窗。填写并点击 **Send inquiry**（ES：**Enviar consulta**）后，前端校验姓名、邮箱与项目详情，再以 `POST` + JSON 调用 `https://formsubmit.co/ajax/2039846245@qq.com`，把询盘发到 `2039846245@qq.com`。
+- 邮件字段：`name`、`email`、`company`、`service`（当前语言的服务名）、`message`（项目详情）、`page_url`、`interest`（入口行业上下文，如有）、`_subject`、`_replyto`、`_template=table`、`_captcha=false`。
+- 交互状态：发送中按钮显示 **Sending… / Enviando…** 并禁用发送、取消、关闭按钮，超时 20 秒；成功切换为 “Thank you — your inquiry has been received.”（ES：`Gracias — hemos recibido tu consulta.`）并清空表单；失败在表单顶部显示提示、保留已填内容并给出直接邮箱兜底。
+- 反垃圾：表单含隐藏的 `_honey` 蜜罐；有值时前端直接丢弃、不调用接口。
+- **首次使用需激活 FormSubmit**：收件邮箱会收到一封含 `Activate Form` 链接的邮件，点一次即可；激活前接口返回 `success:"false"`，页面显示发送失败提示。激活后每次提交都会向该 QQ 邮箱发出新询盘邮件。
+- 表单底部已加入 EN / ES 告知：表单数据会经由 FormSubmit 以电子邮件送达团队。
 - 产能数据、认证口径、工厂照片等沿用工作区提供的素材包，正式对外发布前请由企业方核对真实性与授权。
 
 ## 文件结构与素材
@@ -55,7 +62,7 @@ company.html            Company 深度页
 faq.html                FAQ 深度页
 style-cards.html        三张风格卡 + 预览入口
 styles.css              全部样式、三套主题与新内容组件（约 90 KB）
-app.js                  EN/ES 字典（各 520 键）、主题/语言同步、弹窗、校验、菜单
+app.js                  EN/ES 字典（各 517 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
 assets/                 产品板卡、工厂照片、Logo（新增 logo-mark.svg）、风格预览图
 previews/               最新预览截图（三主题首页、五个内页、风格卡页面、移动端、Logo 展示）
 README.md
@@ -63,14 +70,16 @@ README.md
 
 ## 已做检查
 
-使用 Chrome 158 Headless + CDP 实测：
+使用 Playwright 驱动 Chrome 158 Headless 实测（2026-12-23）：
 
 - 1440px 桌面、1024px 平板、390×844 移动端：所有页面无横向溢出，新增多列卡片、参数面板、数字带均自适应。
 - 逐页点击 5 个导航链接，路径、标题、当前导航高亮均正确；主题与语言参数随链接传递。
 - 首页 Go deeper 卡片、页脚 `How we work` 锚点、品牌 Logo 回首页均可用。
-- EN ↔ ES 切换后新内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则、FAQ 16 题）均翻译；520 个字典键数量一致，页面引用无缺失键。
-- 询价弹窗：必填校验、生成摘要、Copy request、Edit details、关闭均正常；无第三方联系方式。
-- 静态校验：无重复 ID、无缺失 i18n key、无断裂本地链接、源码与页面中无第三方品牌或联系方式残留。
+- EN ↔ ES 切换后新内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则、FAQ 16 题）均翻译；EN/ES 各 517 个字典键数量一致、一一对应。
+- 询价弹窗（模拟接口响应）：空提交与非法邮箱校验；合法提交只向 FormSubmit 端点发出一次 `POST`，JSON 载荷字段、服务名、入口上下文、页面 URL、`_subject`、`_replyto` 均正确；发送中按钮禁用并显示 Sending…；成功切换致谢视图、清空表单、不跳页；失败与未激活响应显示提示、恢复按钮、保留输入；蜜罐有值时不发请求；Esc 在发送中不会误关弹窗；关闭后重开恢复干净表单。
+- EN / ES：英文与西语的服务名、按钮、成功与失败文案同步；390×844 移动端无横向溢出。
+- 六个业务页均有同一弹窗结构、`_honey` 与 `quoteSuccessView`，加载与开关无 JS 报错；`style-cards.html` 正常加载。
+- 静态校验：无重复 ID、无缺失 i18n key、无残留的旧 “Copy request / does not send” 文案；全站无 `mailto:` / `tel:` 链接。
 
 ## 后续修改提示
 

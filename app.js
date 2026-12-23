@@ -174,7 +174,7 @@
     "footer.backTop": "Back to top",
     "quote.eyebrow": "RFQ",
     "quote.title": "Request a quote",
-    "quote.lede": "Share a few details and we'll prepare a request summary for you to review.",
+    "quote.lede": "Share a few details and we'll send your request straight to our team.",
     "quote.close": "Close quote form",
     "quote.interest": "Starting point",
     "quote.name": "Name",
@@ -193,17 +193,14 @@
     "quote.fileNote": "Have Gerber or BOM files? Mention them here; we'll reply with the best way to send them.",
     "quote.required": "Required fields",
     "quote.cancel": "Cancel",
-    "quote.review": "Review request",
-    "quote.reviewTitle": "Your request is ready.",
-    "quote.reviewBody": "Check the summary, then copy it to send with your files. Keep your Gerber or BOM files ready to attach.",
-    "quote.copy": "Copy request",
-    "quote.edit": "Edit details",
-    "quote.privacy": "This website does not send your data. Your request stays in this browser until you copy it.",
+    "quote.send": "Send inquiry",
+    "quote.sending": "Sending…",
+    "quote.sentTitle": "Thank you — your inquiry has been received.",
+    "quote.sentBody": "Your request has been sent to our team. We'll reply to your email address.",
+    "quote.done": "Done",
+    "quote.privacy": "Your details are sent by email through FormSubmit so our team can reply.",
+    "quote.sendError": "We couldn't send your inquiry. Please check your connection and try again, or email 2039846245@qq.com directly.",
     "quote.emailSubject": "PCB / PCBA quote request from",
-    "quote.summaryHeading": "REQUEST SUMMARY",
-    "quote.summaryService": "Service",
-    "quote.copied": "Copied to clipboard.",
-    "quote.copyFailed": "Copy failed. Select the summary above and copy it manually.",
     "context.industrial": "Industrial control",
     "context.iot": "IoT & communication",
     "context.consumer": "Consumer & audio",
@@ -697,7 +694,7 @@
     "footer.backTop": "Volver arriba",
     "quote.eyebrow": "RFQ",
     "quote.title": "Solicita una cotización",
-    "quote.lede": "Comparte algunos datos y prepararemos un resumen de tu solicitud para que lo revises.",
+    "quote.lede": "Comparte algunos datos y enviaremos tu solicitud directamente a nuestro equipo.",
     "quote.close": "Cerrar formulario de cotización",
     "quote.interest": "Punto de partida",
     "quote.name": "Nombre",
@@ -716,17 +713,14 @@
     "quote.fileNote": "¿Tienes archivos Gerber o BOM? Menciónalos aquí; te indicaremos la mejor forma de enviarlos.",
     "quote.required": "Campos obligatorios",
     "quote.cancel": "Cancelar",
-    "quote.review": "Revisar solicitud",
-    "quote.reviewTitle": "Tu solicitud está lista.",
-    "quote.reviewBody": "Revisa el resumen y cópialo para enviarlo junto con tus archivos. Ten listos tus archivos Gerber o BOM para adjuntarlos.",
-    "quote.copy": "Copiar solicitud",
-    "quote.edit": "Editar datos",
-    "quote.privacy": "Este sitio no envía tus datos. Tu solicitud permanece en este navegador hasta que la copies.",
+    "quote.send": "Enviar consulta",
+    "quote.sending": "Enviando…",
+    "quote.sentTitle": "Gracias — hemos recibido tu consulta.",
+    "quote.sentBody": "Tu solicitud se ha enviado a nuestro equipo. Te responderemos a tu correo electrónico.",
+    "quote.done": "Listo",
+    "quote.privacy": "Tus datos se envían por correo electrónico mediante FormSubmit para que nuestro equipo pueda responderte.",
+    "quote.sendError": "No pudimos enviar tu consulta. Comprueba tu conexión e inténtalo de nuevo, o escribe directamente a 2039846245@qq.com.",
     "quote.emailSubject": "Solicitud de cotización de PCB / PCBA de",
-    "quote.summaryHeading": "RESUMEN DE LA SOLICITUD",
-    "quote.summaryService": "Servicio",
-    "quote.copied": "Copiado al portapapeles.",
-    "quote.copyFailed": "No se pudo copiar. Selecciona el resumen y cópialo manualmente.",
     "context.industrial": "Control industrial",
     "context.iot": "IoT y comunicaciones",
     "context.consumer": "Consumo y audio",
@@ -1221,7 +1215,9 @@
   /* ------------------------------ Quote ------------------------------ */
   const dialog = document.getElementById("quoteDialog");
   const quoteFormView = document.getElementById("quoteFormView");
-  const quoteReviewView = document.getElementById("quoteReviewView");
+  const dialogShell = dialog ? dialog.querySelector(".dialog-shell") : null;
+  const quoteSuccessView = document.getElementById("quoteSuccessView");
+  const quoteSuccessTitle = document.getElementById("quoteSuccessTitle");
   const quoteForm = document.getElementById("quoteForm");
   const quoteName = document.getElementById("quoteName");
   const quoteEmail = document.getElementById("quoteEmail");
@@ -1231,13 +1227,14 @@
   const formError = document.getElementById("formError");
   const quoteInterest = document.getElementById("quoteInterest");
   const quoteInterestValue = document.getElementById("quoteInterestValue");
-  const rfqSummary = document.getElementById("rfqSummary");
-  const rfqCopy = document.getElementById("rfqCopy");
-  const rfqEdit = document.getElementById("rfqEdit");
-  const copyStatus = document.getElementById("copyStatus");
+  const quoteSubmit = document.getElementById("quoteSubmit");
+  const quoteDone = document.getElementById("quoteDone");
   const dialogClose = document.getElementById("dialogClose");
   const quoteCancel = document.getElementById("quoteCancel");
-  const quoteState = { context: null, lastData: null, copyState: "idle", lastTrigger: null };
+  const quoteHoney = quoteForm ? quoteForm.elements.namedItem("_honey") : null;
+  const QUOTE_ENDPOINT = "https://formsubmit.co/ajax/2039846245@qq.com";
+  const QUOTE_TIMEOUT_MS = 20000;
+  const quoteState = { context: null, sending: false, errorKey: null, lastTrigger: null };
   const formFields = quoteForm ? [
     { el: quoteName, errorEl: document.getElementById("quoteNameError"), errorKey: "errors.name", test: (value) => value.trim().length >= 2 },
     { el: quoteEmail, errorEl: document.getElementById("quoteEmailError"), errorKey: "errors.email", test: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim()) },
@@ -1268,10 +1265,17 @@
   }
 
   function showQuoteForm() {
-    if (!quoteFormView || !quoteReviewView) return;
+    if (!quoteFormView || !quoteSuccessView) return;
     quoteFormView.hidden = false;
-    quoteReviewView.hidden = true;
-    if (copyStatus) copyStatus.textContent = "";
+    quoteSuccessView.hidden = true;
+  }
+
+  function showQuoteSuccess() {
+    if (!quoteFormView || !quoteSuccessView) return;
+    quoteFormView.hidden = true;
+    quoteSuccessView.hidden = false;
+    if (dialogShell) dialogShell.scrollTop = 0;
+    if (quoteSuccessTitle) quoteSuccessTitle.focus();
   }
 
   function readQuoteData() {
@@ -1285,56 +1289,85 @@
     };
   }
 
-  function buildSummary(data) {
-    const lines = [t("quote.summaryHeading"), ""];
-    lines.push(t("quote.name") + ": " + data.name);
-    lines.push(t("quote.email") + ": " + data.email);
-    if (data.company) lines.push(t("quote.company").replace(" (optional)", "").replace(" (opcional)", "") + ": " + data.company);
-    lines.push(t("quote.summaryService") + ": " + t(SERVICE_KEYS[data.service] || "quote.serviceOther"));
-    if (data.context) lines.push(t("quote.interest") + ": " + t("context." + data.context));
-    lines.push("", t("quote.details") + ":", data.details);
-    return lines.join("\n");
+  function buildQuotePayload(data) {
+    const payload = {
+      name: data.name,
+      email: data.email,
+      company: data.company || "",
+      service: t(SERVICE_KEYS[data.service] || "quote.serviceOther"),
+      message: data.details,
+      page_url: window.location.href,
+      _subject: t("quote.emailSubject") + " " + data.name,
+      _replyto: data.email,
+      _template: "table",
+      _captcha: "false"
+    };
+    if (data.context) payload.interest = t("context." + data.context);
+    return payload;
   }
 
-  function updateCopyStatus() {
-    if (!copyStatus) return;
-    copyStatus.classList.toggle("is-error", quoteState.copyState === "failed");
-    if (quoteState.copyState === "copied") copyStatus.textContent = t("quote.copied");
-    else if (quoteState.copyState === "failed") copyStatus.textContent = t("quote.copyFailed");
-    else copyStatus.textContent = "";
+  async function sendQuote(data) {
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), QUOTE_TIMEOUT_MS);
+    try {
+      const response = await fetch(QUOTE_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(buildQuotePayload(data)),
+        credentials: "omit",
+        signal: controller.signal
+      });
+      let result = null;
+      try { result = await response.json(); } catch (error) { result = null; }
+      const accepted = result && (result.success === true || result.success === "true");
+      if (!response.ok || !accepted) {
+        throw new Error((result && result.message) || ("Request failed (" + response.status + ")"));
+      }
+    } finally {
+      window.clearTimeout(timer);
+    }
   }
 
-  function renderQuoteReview() {
-    if (!rfqSummary || !quoteState.lastData) return;
-    const data = quoteState.lastData;
-    const summary = buildSummary(data);
-    rfqSummary.textContent = summary;
-    quoteState.copyState = "idle";
-    updateCopyStatus();
+  function updateQuoteSubmitLabel() {
+    if (!quoteSubmit) return;
+    const label = quoteSubmit.querySelector("[data-i18n]");
+    if (!label) return;
+    const key = quoteState.sending ? "quote.sending" : "quote.send";
+    label.dataset.i18n = key;
+    label.textContent = t(key);
+  }
+
+  function setQuoteSending(sending) {
+    quoteState.sending = Boolean(sending);
+    if (quoteSubmit) {
+      quoteSubmit.disabled = quoteState.sending;
+      quoteSubmit.setAttribute("aria-busy", String(quoteState.sending));
+    }
+    if (quoteCancel) quoteCancel.disabled = quoteState.sending;
+    if (dialogClose) dialogClose.disabled = quoteState.sending;
+    if (quoteForm) quoteForm.setAttribute("aria-busy", String(quoteState.sending));
+    updateQuoteSubmitLabel();
   }
 
   function refreshQuoteLanguage() {
     if (!dialog) return;
     updateInterest();
-    if (formError && !formError.hidden) formError.textContent = t("errors.summary");
+    updateQuoteSubmitLabel();
+    if (formError && !formError.hidden) formError.textContent = t(quoteState.errorKey || "errors.summary");
     formFields.forEach((field) => {
       if (field.el && field.el.getAttribute("aria-invalid") === "true") setFieldError(field, t(field.errorKey));
     });
-    if (!quoteReviewView || !quoteReviewView.hidden) {
-      if (quoteState.lastData) renderQuoteReview();
-    }
-    updateCopyStatus();
   }
 
   function openQuote(trigger) {
-    if (!dialog || !quoteFormView) return;
+    if (!dialog || !quoteFormView || quoteState.sending) return;
     quoteState.lastTrigger = trigger || document.activeElement;
     quoteState.context = trigger && trigger.dataset.context ? trigger.dataset.context : null;
     const service = trigger && trigger.dataset.service ? trigger.dataset.service : "turnkey";
     if (quoteService && Array.from(quoteService.options).some((option) => option.value === service)) quoteService.value = service;
     formError.hidden = true;
+    quoteState.errorKey = null;
     formFields.forEach((field) => setFieldError(field, ""));
-    quoteState.copyState = "idle";
     showQuoteForm();
     updateInterest();
     if (typeof dialog.showModal === "function") {
@@ -1352,7 +1385,7 @@
   }
 
   function closeQuote() {
-    if (!dialog || !dialog.open) return;
+    if (!dialog || !dialog.open || quoteState.sending) return;
     if (typeof dialog.close === "function") dialog.close();
     else dialog.removeAttribute("open");
     root.classList.remove("modal-open");
@@ -1375,7 +1408,11 @@
         quoteState.lastTrigger.focus();
       }
     });
-    dialog.addEventListener("cancel", () => {
+    dialog.addEventListener("cancel", (event) => {
+      if (quoteState.sending) {
+        event.preventDefault();
+        return;
+      }
       root.classList.remove("modal-open");
     });
     dialog.addEventListener("click", (event) => {
@@ -1391,12 +1428,16 @@
       if (field) setFieldError(field, "");
       if (target && target.getAttribute && target.getAttribute("aria-invalid") !== "true" && formError) {
         const anyInvalid = formFields.some((item) => item.el && item.el.getAttribute("aria-invalid") === "true");
-        if (!anyInvalid) formError.hidden = true;
+        if (!anyInvalid) {
+          formError.hidden = true;
+          quoteState.errorKey = null;
+        }
       }
     });
 
-    quoteForm.addEventListener("submit", (event) => {
+    quoteForm.addEventListener("submit", async (event) => {
       event.preventDefault();
+      if (quoteState.sending) return;
       let firstInvalid = null;
       formFields.forEach((field) => {
         const valid = field.test(field.el.value);
@@ -1404,54 +1445,40 @@
         if (!valid && !firstInvalid) firstInvalid = field.el;
       });
       if (firstInvalid) {
+        quoteState.errorKey = "errors.summary";
         formError.textContent = t("errors.summary");
         formError.hidden = false;
         firstInvalid.focus();
         return;
       }
+      if (quoteHoney && quoteHoney.value) {
+        quoteForm.reset();
+        quoteState.context = null;
+        updateInterest();
+        showQuoteSuccess();
+        return;
+      }
+      const data = readQuoteData();
+      quoteState.errorKey = null;
       formError.hidden = true;
-      quoteState.lastData = readQuoteData();
-      renderQuoteReview();
-      quoteFormView.hidden = true;
-      quoteReviewView.hidden = false;
-      quoteReviewView.scrollTop = 0;
-      if (rfqSummary) rfqSummary.focus();
+      setQuoteSending(true);
+      try {
+        await sendQuote(data);
+        quoteForm.reset();
+        quoteState.context = null;
+        setQuoteSending(false);
+        updateInterest();
+        showQuoteSuccess();
+      } catch (error) {
+        setQuoteSending(false);
+        quoteState.errorKey = "quote.sendError";
+        formError.textContent = t(quoteState.errorKey);
+        formError.hidden = false;
+        if (window.console && console.warn) console.warn("Inquiry could not be sent:", error && error.message ? error.message : error);
+      }
     });
 
-    if (rfqEdit) {
-      rfqEdit.addEventListener("click", () => {
-        showQuoteForm();
-        if (quoteDetails) quoteDetails.focus();
-      });
-    }
-
-    if (rfqCopy) {
-      rfqCopy.addEventListener("click", async () => {
-        const text = rfqSummary ? rfqSummary.textContent : "";
-        let ok = false;
-        try {
-          if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(text);
-            ok = true;
-          }
-        } catch (error) { ok = false; }
-        if (!ok) {
-          const helper = document.createElement("textarea");
-          helper.value = text;
-          helper.setAttribute("readonly", "");
-          helper.style.position = "fixed";
-          helper.style.left = "-9999px";
-          helper.style.top = "0";
-          document.body.appendChild(helper);
-          helper.select();
-          try { ok = document.execCommand("copy"); } catch (error) { ok = false; }
-          helper.remove();
-        }
-        quoteState.copyState = ok ? "copied" : "failed";
-        updateCopyStatus();
-        rfqCopy.focus();
-      });
-    }
+    if (quoteDone) quoteDone.addEventListener("click", closeQuote);
   }
 
   /* --------------------------- Style cards --------------------------- */
