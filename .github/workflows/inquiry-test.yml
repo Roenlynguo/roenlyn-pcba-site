@@ -1,0 +1,24 @@
+name: One-time inquiry system test
+on:
+  push:
+    paths:
+      - .github/workflows/inquiry-test.yml
+  workflow_dispatch:
+jobs:
+  send-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send TEST-01 for sxd25-郭椿娥 to class inquiry system
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          payload = {"source":"sxd25-郭椿娥","name":"TEST-01","email":"2039846245@qq.com","company":"ROENLYN","message":"TEST from sxd25-郭椿娥","site_url":"https://roenlynguo.github.io","page":"/roenlyn-pcba-site/","_honey":""}
+          req = urllib.request.Request("https://inquiry-proxy.cpu152650311.workers.dev/inquiry", data=json.dumps(payload, ensure_ascii=False).encode("utf-8"), headers={"Content-Type":"application/json","Accept":"application/json","Origin":"https://roenlynguo.github.io"}, method="POST")
+          try:
+              with urllib.request.urlopen(req, timeout=40) as r:
+                  print("STATUS", r.status)
+                  print(r.read().decode("utf-8", "replace"))
+          except Exception as e:
+              print("REQUEST ERROR", repr(e))
+              raise
+          PY
