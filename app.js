@@ -198,7 +198,7 @@
     "quote.sentTitle": "Thank you — your inquiry has been received.",
     "quote.sentBody": "Your request has been sent to our team. We'll reply to your email address.",
     "quote.done": "Done",
-    "quote.privacy": "Your details are sent by email through FormSubmit so our team can reply.",
+    "quote.privacy": "Your details are sent to our team by email through FormSubmit and recorded in the class inquiry system so we can reply.",
     "quote.sendError": "We couldn't send your inquiry. Please check your connection and try again, or email 2039846245@qq.com directly.",
     "quote.emailSubject": "PCB / PCBA quote request from",
     "context.industrial": "Industrial control",
@@ -718,7 +718,7 @@
     "quote.sentTitle": "Gracias — hemos recibido tu consulta.",
     "quote.sentBody": "Tu solicitud se ha enviado a nuestro equipo. Te responderemos a tu correo electrónico.",
     "quote.done": "Listo",
-    "quote.privacy": "Tus datos se envían por correo electrónico mediante FormSubmit para que nuestro equipo pueda responderte.",
+    "quote.privacy": "Tus datos se envían a nuestro equipo por correo electrónico mediante FormSubmit y se registran en el sistema de consultas de la clase para que podamos responderte.",
     "quote.sendError": "No pudimos enviar tu consulta. Comprueba tu conexión e inténtalo de nuevo, o escribe directamente a 2039846245@qq.com.",
     "quote.emailSubject": "Solicitud de cotización de PCB / PCBA de",
     "context.industrial": "Control industrial",
@@ -1233,6 +1233,8 @@
   const quoteCancel = document.getElementById("quoteCancel");
   const quoteHoney = quoteForm ? quoteForm.elements.namedItem("_honey") : null;
   const QUOTE_ENDPOINT = "https://formsubmit.co/ajax/2039846245@qq.com";
+  const CLASS_ENDPOINT = "https://inquiry-proxy.cpu152650311.workers.dev/inquiry";
+  const SITE_ID = "sxd25-郭椿娥";
   const QUOTE_TIMEOUT_MS = 20000;
   const quoteState = { context: null, sending: false, errorKey: null, lastTrigger: null };
   const formFields = quoteForm ? [
@@ -1306,23 +1308,52 @@
     return payload;
   }
 
+  function buildClassPayload(data) {
+    return {
+      source: SITE_ID,
+      name: data.name,
+      email: data.email,
+      company: data.company || "",
+      message: data.details,
+      site_url: window.location.origin,
+      page: window.location.pathname,
+      _honey: quoteHoney ? quoteHoney.value : ""
+    };
+  }
+
+  async function postJson(url, payload, signal) {
+    const response = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload),
+      credentials: "omit",
+      signal
+    });
+    let result = null;
+    try { result = await response.json(); } catch (error) { result = null; }
+    const accepted = result && (result.success === true || result.success === "true");
+    if (!response.ok || !accepted) {
+      throw new Error((result && result.message) || ("Request failed (" + response.status + ")"));
+    }
+    return result;
+  }
+
   async function sendQuote(data) {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), QUOTE_TIMEOUT_MS);
     try {
-      const response = await fetch(QUOTE_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(buildQuotePayload(data)),
-        credentials: "omit",
-        signal: controller.signal
-      });
-      let result = null;
-      try { result = await response.json(); } catch (error) { result = null; }
-      const accepted = result && (result.success === true || result.success === "true");
-      if (!response.ok || !accepted) {
-        throw new Error((result && result.message) || ("Request failed (" + response.status + ")"));
+      const results = await Promise.allSettled([
+        postJson(QUOTE_ENDPOINT, buildQuotePayload(data), controller.signal),
+        postJson(CLASS_ENDPOINT, buildClassPayload(data), controller.signal)
+      ]);
+      const emailOk = results[0].status === "fulfilled";
+      const classOk = results[1].status === "fulfilled";
+      if (!emailOk && window.console) console.warn("Email delivery failed:", results[0].reason && results[0].reason.message ? results[0].reason.message : results[0].reason);
+      if (!classOk && window.console) console.warn("Class inquiry system delivery failed:", results[1].reason && results[1].reason.message ? results[1].reason.message : results[1].reason);
+      if (!emailOk && !classOk) {
+        throw new Error("Both email and class inquiry delivery failed");
       }
+      return { emailOk, classOk };
     } finally {
       window.clearTimeout(timer);
     }
