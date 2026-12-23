@@ -1234,7 +1234,7 @@
   const quoteHoney = quoteForm ? quoteForm.elements.namedItem("_honey") : null;
   const QUOTE_ENDPOINT = "https://formsubmit.co/ajax/2039846245@qq.com";
   const CLASS_ENDPOINT = "https://inquiry-proxy.cpu152650311.workers.dev/inquiry";
-  const SITE_ID = "sxd25-郭椿娥";
+  const SITE_ID = "郭椿娥";
   const QUOTE_TIMEOUT_MS = 20000;
   const quoteState = { context: null, sending: false, errorKey: null, lastTrigger: null };
   const formFields = quoteForm ? [

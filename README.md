@@ -4,7 +4,7 @@
 
 - 在线地址：<https://roenlynguo.github.io/roenlyn-pcba-site/>
 - 仓库：<https://github.com/Roenlynguo/roenlyn-pcba-site>
-- 询盘收件邮箱：`2039846245@qq.com`；站点编号 `SITE_ID = sxd25-郭椿娥`
+- 询盘收件邮箱：`2039846245@qq.com`；站点编号 `SITE_ID = 郭椿娥`
 
 ## 品牌 Logo
 
@@ -43,9 +43,9 @@
 - 页面品牌统一为 **ROENLYN**；顶部标语 `ROENLYN · From bare board to finished product`。
 - 原第三方的品牌名、邮箱、电话、地址、工作时间、深圳/福永位置描述及相关 alt 文本均已移除；全站无 `mailto:` / `tel:` 链接。
 - 页脚不显示 Contact 栏，顶部不显示销售时间；全站询盘统一走同一个询价弹窗。
-- **询盘接入（两处同时提交）**：六个业务页的 `Get a quote / Request a quote` 等 `js-quote` 入口打开同一弹窗。填写并点击 **Send inquiry**（ES：**Enviar consulta**）后，前端校验姓名、邮箱与项目详情，再并行以 `POST` + JSON 提交两处：① FormSubmit `https://formsubmit.co/ajax/2039846245@qq.com` 发邮件到 `2039846245@qq.com`；② 班级统一询盘系统 `https://inquiry-proxy.cpu152650311.workers.dev/inquiry`，`source` 固定为 `sxd25-郭椿娥`。任一处成功则显示成功；两处都失败才提示失败（控制台会分别记录失败原因）。
+- **询盘接入（两处同时提交）**：六个业务页的 `Get a quote / Request a quote` 等 `js-quote` 入口打开同一弹窗。填写并点击 **Send inquiry**（ES：**Enviar consulta**）后，前端校验姓名、邮箱与项目详情，再并行以 `POST` + JSON 提交两处：① FormSubmit `https://formsubmit.co/ajax/2039846245@qq.com` 发邮件到 `2039846245@qq.com`；② 班级统一询盘系统 `https://inquiry-proxy.cpu152650311.workers.dev/inquiry`，`source` 固定为 `郭椿娥`。任一处成功则显示成功；两处都失败才提示失败（控制台会分别记录失败原因）。
 - 邮件字段：`name`、`email`、`company`、`service`（当前语言的服务名）、`message`（项目详情）、`page_url`、`interest`（入口行业上下文，如有）、`_subject`、`_replyto`、`_template=table`、`_captcha=false`。
-- 班级系统字段：`source`（`sxd25-郭椿娥`）、`name`、`email`、`company`、`message`、`site_url`（`location.origin`）、`page`（`location.pathname`）、`_honey`。
+- 班级系统字段：`source`（`郭椿娥`）、`name`、`email`、`company`、`message`、`site_url`（`location.origin`）、`page`（`location.pathname`）、`_honey`。
 - 交互状态：发送中按钮显示 **Sending… / Enviando…** 并禁用发送、取消、关闭按钮，超时 20 秒；成功切换为 “Thank you — your inquiry has been received.”（ES：`Gracias — hemos recibido tu consulta.`）并清空表单；失败在表单顶部显示提示、保留已填内容并给出直接邮箱兜底。
 - 反垃圾：表单含隐藏的 `_honey` 蜜罐；有值时前端直接丢弃、不调用接口。
 - **首次使用需激活 FormSubmit**：收件邮箱会收到一封含 `Activate Form` 链接的邮件，点一次即可；激活前接口返回 `success:"false"`，页面显示发送失败提示。激活后每次提交都会向该 QQ 邮箱发出新询盘邮件。
@@ -77,7 +77,7 @@ README.md
 - 逐页点击 5 个导航链接，路径、标题、当前导航高亮均正确；主题与语言参数随链接传递。
 - 首页 Go deeper 卡片、页脚 `How we work` 锚点、品牌 Logo 回首页均可用。
 - EN ↔ ES 切换后新内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则、FAQ 16 题）均翻译；EN/ES 各 517 个字典键数量一致、一一对应。
-- 询价弹窗：空提交与非法邮箱校验；合法提交同时向 FormSubmit 与班级系统各发一次 `POST`，两个载荷的字段、`source=sxd25-郭椿娥` 均正确；发送中按钮禁用并显示 Sending…；任一成功切换致谢视图、清空表单、不跳页；两处都失败时显示提示、恢复按钮、保留输入；蜜罐有值时不发请求；Esc 在发送中不会误关弹窗；关闭后重开恢复干净表单。
+- 询价弹窗：空提交与非法邮箱校验；合法提交同时向 FormSubmit 与班级系统各发一次 `POST`，两个载荷的字段、`source=郭椿娥` 均正确；发送中按钮禁用并显示 Sending…；任一成功切换致谢视图、清空表单、不跳页；两处都失败时显示提示、恢复按钮、保留输入；蜜罐有值时不发请求；Esc 在发送中不会误关弹窗；关闭后重开恢复干净表单。
 - EN / ES：英文与西语的服务名、按钮、成功与失败文案同步；390×844 移动端无横向溢出。
 - 六个业务页均有同一弹窗结构、`_honey` 与 `quoteSuccessView`，加载与开关无 JS 报错；`style-cards.html` 正常加载。
 - 静态校验：无重复 ID、无缺失 i18n key、无残留的旧 “Copy request / does not send” 文案；全站无 `mailto:` / `tel:` 链接。
