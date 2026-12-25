@@ -28,9 +28,9 @@
   </script>
   <link rel="stylesheet" href="styles.css?v=5">
   <link rel="stylesheet" href="kb-pages.css?v=1">
-  <link rel="stylesheet" href="kb-directory.css?v=1">
-  <script src="app.js?v=8" defer></script>
-  <script src="order-search.js?v=1" defer></script>
+  <link rel="stylesheet" href="kb-directory.css?v=2">
+  <script src="app.js?v=9" defer></script>
+  <script src="order-search.js?v=2" defer></script>
 
 </head>
 <body data-page="how-it-works" data-meta-key="order.metaDesc">
@@ -122,17 +122,26 @@
         <div class="how-hero-copy">
           <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="how.eyebrow">From inquiry to shipment</span></p>
           <h1 id="howPageTitle" data-i18n="how.title">How It Works</h1>
-          <p class="how-hero-lede" data-i18n="order.lede">Five clear stages from your first message to freight. Search the guide, open the stage you need, and see exactly what happens next, who owns it, and what we need from you.</p>
           <div class="order-search-wrap">
             <label class="order-search-label" for="orderSearch" data-i18n="order.searchLabel">Search the order guide</label>
             <form class="order-search" id="orderSearchForm" role="search" action="how-it-works.html#guides" method="get">
               <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
-              <input id="orderSearch" name="q" type="search" placeholder="Try “Gerber”, “BOM”, “DFM”, “shipping”…" autocomplete="off" spellcheck="false" aria-label="Search the order guide" data-i18n-attr="placeholder:order.searchPlaceholder;aria-label:order.searchLabel" aria-controls="orderSearchResults" aria-expanded="false">
+              <input id="orderSearch" name="q" type="search" placeholder="Try Gerber, BOM, shipping…" autocomplete="off" spellcheck="false" aria-label="Search the order guide" data-i18n-attr="placeholder:order.searchPlaceholder;aria-label:order.searchLabel" aria-controls="orderSearchResults" aria-expanded="false">
               <button class="order-search-btn" type="submit"><span data-i18n="order.searchButton">Search</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
             </form>
-            <p class="order-search-hint" data-i18n="order.searchHint">Search all five stages and 20 focused sections — for example: Gerber, BOM, DFM, prototype, coating, freight.</p>
+            <div class="order-search-suggest">
+              <span class="order-search-suggest-label" data-i18n="order.popular">Popular searches</span>
+              <button class="order-search-chip" type="button" data-i18n="order.chip1">Gerber</button>
+              <button class="order-search-chip" type="button" data-i18n="order.chip2">BOM</button>
+              <button class="order-search-chip" type="button" data-i18n="order.chip3">DFM</button>
+              <button class="order-search-chip" type="button" data-i18n="order.chip4">Prototype</button>
+              <button class="order-search-chip" type="button" data-i18n="order.chip5">Coating</button>
+              <button class="order-search-chip" type="button" data-i18n="order.chip6">Shipping</button>
+            </div>
+            <p class="order-search-hint" data-i18n="order.searchHint">Search every stage and all 20 focused sections. Start with a file name, process or question.</p>
             <div class="order-search-results" id="orderSearchResults" role="region" aria-label="Search results" data-i18n-attr="aria-label:order.searchResultsLabel" hidden></div>
           </div>
+          <p class="how-hero-lede" data-i18n="order.lede">Five clear stages from your first message to freight. Search the guide, open the stage you need, and see exactly what happens next, who owns it, and what we need from you.</p>
         </div>
         <div class="how-hero-stats" role="list">
           <div class="how-hero-stat" role="listitem"><strong>05</strong><span data-i18n="order.stat1">order stages</span></div>

@@ -172,3 +172,72 @@
   .order-search-btn .icon { width: 20px; height: 20px; }
   .faq-topic-meta { flex-wrap: wrap; gap: 8px; }
 }
+
+/* ==========================================================================
+   Order hub: make the search engine the unmistakable first action
+   ========================================================================== */
+.how-hero--hub .how-hero-lede { margin-top: 28px; }
+.how-hero--hub .order-search-wrap {
+  max-width: 862px;
+  margin: 30px 0 0;
+  padding: 22px 24px 20px;
+  background: linear-gradient(135deg, #fdf9ee 0%, #f2f5ed 100%);
+  border: 1px solid rgba(255, 255, 255, .72);
+  border-radius: 24px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .36), 0 0 0 1px rgba(224, 173, 102, .45);
+  color: #10212b;
+}
+.how-hero--hub .order-search-label {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 12px;
+  color: #0d5145;
+  font-size: .82rem; font-weight: 800; line-height: 1.4; letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.how-hero--hub .order-search-label::before {
+  content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%;
+  background: #1c9b7d; box-shadow: 0 0 0 4px rgba(28, 155, 125, .16);
+}
+.how-hero--hub .order-search {
+  gap: 13px;
+  padding: 8px 8px 8px 18px;
+  background: #ffffff;
+  border: 2px solid #1c6b54;
+  border-radius: 16px;
+  box-shadow: inset 0 1px 0 rgba(16, 33, 43, .04), 0 8px 20px rgba(6, 32, 40, .08);
+}
+.how-hero--hub .order-search:focus-within {
+  border-color: #0b5645;
+  box-shadow: 0 0 0 4px rgba(28, 107, 84, .16), inset 0 1px 0 rgba(16, 33, 43, .04);
+}
+.how-hero--hub .order-search > .icon { width: 28px; height: 28px; color: #1c6b54; }
+.how-hero--hub .order-search input { height: 62px; color: #10212b; font-size: 1.14rem; font-weight: 500; }
+.how-hero--hub .order-search input::placeholder { color: #5f7476; opacity: 1; }
+.how-hero--hub .order-search input::-webkit-search-cancel-button { filter: none; opacity: .5; }
+.how-hero--hub .order-search-btn {
+  height: 62px; padding: 0 28px; border-radius: 12px;
+  background: #10212b; color: #ffffff; font-size: .98rem;
+  box-shadow: 0 10px 20px rgba(16, 33, 43, .18), inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+.how-hero--hub .order-search-btn:hover { filter: none; background: #1a3742; }
+.how-hero--hub .order-search-btn .icon { color: #f0bb71; }
+.how-hero--hub .order-search-suggest { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 13px; }
+.how-hero--hub .order-search-suggest-label { margin-right: 3px; color: #4d6163; font-size: .7rem; font-weight: 700; line-height: 1.4; letter-spacing: .11em; text-transform: uppercase; }
+.how-hero--hub .order-search-chip { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 13px; border: 1px solid #b7c6bd; border-radius: 999px; background: #ffffff; color: #153a35; font: inherit; font-size: .78rem; font-weight: 700; line-height: 1.2; cursor: pointer; }
+.how-hero--hub .order-search-chip:hover { background: #e5f0ea; border-color: #1c6b54; color: #0d5145; }
+.how-hero--hub .order-search-hint { margin: 13px 1px 0; color: #4d6465; font-size: .8rem; line-height: 1.6; }
+.how-hero--hub .order-search-results { top: calc(100% - 2px); background: #071b24; border-color: #b9894c; }
+@media (max-width: 760px) {
+  .how-hero--hub .how-hero-lede { margin-top: 24px; }
+  .how-hero--hub .order-search-wrap { margin-top: 26px; padding: 18px 16px 16px; border-radius: 19px; }
+  .how-hero--hub .order-search { gap: 10px; padding: 7px 7px 7px 13px; }
+  .how-hero--hub .order-search > .icon { width: 23px; height: 23px; }
+  .how-hero--hub .order-search input { height: 52px; font-size: 1rem; }
+  .how-hero--hub .order-search-btn { height: 52px; padding: 0 20px; }
+  .how-hero--hub .order-search-chip { min-height: 36px; }
+}
+@media (max-width: 420px) {
+  .how-hero--hub .order-search-btn { width: 54px; height: 52px; padding: 0; }
+  .how-hero--hub .order-search-btn span { display: none; }
+  .how-hero--hub .order-search-btn .icon { width: 21px; height: 21px; }
+}

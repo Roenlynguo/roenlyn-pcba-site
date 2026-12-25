@@ -82,6 +82,14 @@ window.RN_ORDER_INDEX = {"en":[{"kind":"guide","cat":"Start Your Inquiry","title
     input.setAttribute("aria-expanded", "true");
   }
   input.addEventListener("input", render);
+  var chips = document.querySelectorAll(".order-search-chip");
+  Array.prototype.forEach.call(chips, function (chip) {
+    chip.addEventListener("click", function () {
+      input.value = chip.textContent.trim();
+      render();
+      input.focus();
+    });
+  });
   input.addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
       if (input.value) { input.value = ""; clear(); } else { input.blur(); }

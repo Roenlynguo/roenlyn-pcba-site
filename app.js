@@ -626,9 +626,9 @@
     "order.metaDesc": "Search the ROENLYN ordering guide: five clear stages from inquiry and files to quotation, production, shipping and support.",
     "order.lede": "Five clear stages from your first message to freight. Search the guide, open the stage you need, and see exactly what happens next, who owns it, and what we need from you.",
     "order.searchLabel": "Search the order guide",
-    "order.searchPlaceholder": "Try “Gerber”, “BOM”, “DFM”, “shipping”…",
+    "order.searchPlaceholder": "Try Gerber, BOM, shipping…",
     "order.searchButton": "Search",
-    "order.searchHint": "Search all five stages and 20 focused sections — for example: Gerber, BOM, DFM, prototype, coating, freight.",
+    "order.searchHint": "Search every stage and all 20 focused sections. Start with a file name, process or question.",
     "order.searchNoResults": "No match yet. Try Gerber, BOM, DFM, prototype, coating or shipping.",
     "order.searchResultsLabel": "Search results",
     "order.searchTry": "Suggested searches",
@@ -1023,7 +1023,14 @@
     "og.shipping-and-support.s4.detail": "Report any shortage, transit damage or specification concern with your order number, photos, affected quantity and a description of the issue. Do not modify or rework questionable boards before contacting us unless safety requires it. We will compare the report with build records and agree root-cause review, replacement or return handling in writing.",
     "og.shipping-and-support.s4.p1": "Keep original packaging and photos",
     "og.shipping-and-support.s4.p2": "Quote order number and affected serials or lots",
-    "og.shipping-and-support.s4.p3": "Agree the remedy in writing before returning parts"
+    "og.shipping-and-support.s4.p3": "Agree the remedy in writing before returning parts",
+    "order.popular": "Popular searches",
+    "order.chip1": "Gerber",
+    "order.chip2": "BOM",
+    "order.chip3": "DFM",
+    "order.chip4": "Prototype",
+    "order.chip5": "Coating",
+    "order.chip6": "Shipping"
   };
 
   const ES = {
@@ -1651,9 +1658,9 @@
     "order.metaDesc": "Busca en la guía de pedidos de ROENLYN: cinco etapas claras desde la consulta y los archivos hasta la cotización, producción, envío y soporte.",
     "order.lede": "Cinco etapas claras desde tu primer mensaje hasta el flete. Busca en la guía, abre la etapa que necesitas y descubre qué ocurre después, quién se encarga y qué necesitamos de ti.",
     "order.searchLabel": "Busca en la guía de pedidos",
-    "order.searchPlaceholder": "Prueba «Gerber», «BOM», «DFM», «envío»…",
+    "order.searchPlaceholder": "Prueba Gerber, BOM o envío…",
     "order.searchButton": "Buscar",
-    "order.searchHint": "Busca en las cinco etapas y 20 secciones detalladas; por ejemplo: Gerber, BOM, DFM, prototipo, recubrimiento, flete.",
+    "order.searchHint": "Busca en todas las etapas y en las 20 secciones detalladas. Empieza por un archivo, un proceso o una pregunta.",
     "order.searchNoResults": "Sin resultados. Prueba Gerber, BOM, DFM, prototipo, recubrimiento o envío.",
     "order.searchResultsLabel": "Resultados de búsqueda",
     "order.searchTry": "Búsquedas sugeridas",
@@ -2048,7 +2055,14 @@
     "og.shipping-and-support.s4.detail": "Informa cualquier faltante, daño de transporte o duda de especificación con tu número de pedido, fotos, cantidad afectada y una descripción del problema. No modifiques ni retrabajes placas cuestionables antes de contactarnos, salvo que la seguridad lo exija. Compararemos el informe con los registros de fabricación y acordaremos por escrito análisis de causa raíz, reemplazo o devolución.",
     "og.shipping-and-support.s4.p1": "Conserva el embalaje original y las fotos",
     "og.shipping-and-support.s4.p2": "Indica pedido y series o lotes afectados",
-    "og.shipping-and-support.s4.p3": "Acuerda por escrito la solución antes de devolver piezas"
+    "og.shipping-and-support.s4.p3": "Acuerda por escrito la solución antes de devolver piezas",
+    "order.popular": "Búsquedas frecuentes",
+    "order.chip1": "Gerber",
+    "order.chip2": "BOM",
+    "order.chip3": "DFM",
+    "order.chip4": "Prototipo",
+    "order.chip5": "Recubrimiento",
+    "order.chip6": "Envío"
   };
 
   const I18N = { en: EN, es: ES };
