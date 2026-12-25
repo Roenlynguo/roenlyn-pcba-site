@@ -261,3 +261,32 @@
 @media (max-width: 560px) {
   .kb-back { min-height: 46px; margin-bottom: 18px; padding: 0 18px 0 14px; font-size: .75rem; gap: 8px; }
 }
+
+/* ---------- FAQ child pages: make BACK impossible to miss ---------- */
+.kb-back.kb-back--faq {
+  min-height: 58px; padding: 0 30px 0 22px; gap: 12px;
+  border: 2px solid #e4ad5c; border-radius: 16px;
+  background: #fffdf5; color: #0a3c31;
+  font-size: .9rem; letter-spacing: .11em;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .38), 0 0 0 5px rgba(224, 173, 102, .2), inset 0 1px 0 #ffffff;
+}
+.kb-back.kb-back--faq:hover {
+  background: #fff3da; filter: none;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, .42), 0 0 0 5px rgba(224, 173, 102, .3), inset 0 1px 0 #ffffff;
+}
+.kb-back.kb-back--faq .kb-back-icon { width: 22px; height: 22px; color: #0a6b55; }
+.kb-back.kb-back--faq .kb-back-sep { color: #0a3c31; opacity: .45; }
+.kb-back.kb-back--faq .kb-back-context { color: #0a3c31; opacity: 1; font-weight: 800; }
+.kb-back.kb-back--float {
+  position: fixed; right: 24px; bottom: 24px; z-index: 90;
+  margin: 0; min-height: 52px; padding: 0 24px 0 17px;
+  border-radius: 999px; font-size: .8rem;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .45), 0 0 0 4px rgba(224, 173, 102, .3), inset 0 1px 0 #ffffff;
+}
+.kb-back.kb-back--float:hover {
+  box-shadow: 0 20px 44px rgba(0, 0, 0, .5), 0 0 0 4px rgba(224, 173, 102, .42), inset 0 1px 0 #ffffff;
+}
+@media (max-width: 560px) {
+  .kb-back.kb-back--faq { min-height: 54px; padding: 0 24px 0 18px; font-size: .82rem; border-radius: 14px; }
+  .kb-back.kb-back--float { right: 14px; bottom: 16px; min-height: 48px; padding: 0 18px 0 14px; font-size: .72rem; letter-spacing: .085em; gap: 8px; }
+}
