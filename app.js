@@ -1030,7 +1030,8 @@
     "order.chip3": "DFM",
     "order.chip4": "Prototype",
     "order.chip5": "Coating",
-    "order.chip6": "Shipping"
+    "order.chip6": "Shipping",
+    "kb.back": "Back"
   };
 
   const ES = {
@@ -2062,7 +2063,8 @@
     "order.chip3": "DFM",
     "order.chip4": "Prototipo",
     "order.chip5": "Recubrimiento",
-    "order.chip6": "Envío"
+    "order.chip6": "Envío",
+    "kb.back": "Volver"
   };
 
   const I18N = { en: EN, es: ES };

@@ -34,7 +34,7 @@
 ## 内容规模
 
 - 站内可见文字约 17,100 字符（首页）/ 11,800（Capabilities）/ 11,200（Industries）/ 11,200（Quality）/ 8,000（Company）/ 12,000（FAQ），相比上一版每个内页约翻倍。
-- EN / ES 各 **1022 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
+- EN / ES 各 **1030 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
 - 能力：6 项服务卡、12 组 Fab / Assembly 技术参数、3 种生产阶段。
 - 行业：3 个主行业深度卡 + 8 个行业简报 + 4 个工程难题与解法。
 - 质量：4 个质量数字、6 个检测环节、6 项标准、4 类可追溯记录。
@@ -73,7 +73,7 @@ styles.css              全站样式、三套主题与原有内容组件（约 9
 kb-pages.css            FAQ / How It Works 共享的深色 Hero、FAQ 问答卡、侧栏基础样式
 kb-directory.css        目录卡、FAQ 子页、指南子页、搜索框与结果面板的专用样式
 order-search.js         下单指南本地搜索：内置 25 条中英索引（5 阶段 + 20 小节），实时筛选并跳转到对应独立页/小节
-app.js                  EN/ES 字典（各 1022 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
+app.js                  EN/ES 字典（各 1030 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
 assets/                 产品板卡、工厂照片、Logo（新增 logo-mark.svg）、风格预览图
 previews/               最新预览截图（三主题首页、五个内页、风格卡页面、移动端、Logo 展示）
 README.md
@@ -83,10 +83,10 @@ README.md
 
 使用 Playwright 驱动 Chrome 158 Headless 实测（2026-12-23）：
 
-- 1440px 桌面、1024px 平板、390×844 移动端：所有页面无横向溢出，新增多列卡片、参数面板、数字带均自适应。
+- 1440px 桌面、1030px 平板、390×844 移动端：所有页面无横向溢出，新增多列卡片、参数面板、数字带均自适应。
 - 逐页点击 5 个导航链接，路径、标题、当前导航高亮均正确；主题与语言参数随链接传递。
 - 首页 Go deeper 卡片、页脚 `How we work` 锚点、品牌 Logo 回首页均可用。
-- EN ↔ ES 切换后原内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则）与知识库新增内容均翻译；EN/ES 各 1022 个字典键数量一致、一一对应。
+- EN ↔ ES 切换后原内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则）与知识库新增内容均翻译；EN/ES 各 1030 个字典键数量一致、一一对应。
 - 询价弹窗：空提交与非法邮箱校验；合法提交同时向 FormSubmit 与班级系统各发一次 `POST`，两个载荷的字段、`source=郭椿娥` 均正确；发送中按钮禁用并显示 Sending…；任一成功切换致谢视图、清空表单、不跳页；两处都失败时显示提示、恢复按钮、保留输入；蜜罐有值时不发请求；Esc 在发送中不会误关弹窗；关闭后重开恢复干净表单。
 - EN / ES：英文与西语的服务名、按钮、成功与失败文案同步；390×844 移动端无横向溢出。
 - 六个业务页均有同一弹窗结构、`_honey` 与 `quoteSuccessView`，加载与开关无 JS 报错；`style-cards.html` 正常加载。
@@ -98,8 +98,9 @@ README.md
 - **10 个 FAQ 子页**：全部 HTTP 200，均 4 条问答 + 3 个快览要点 + 4 项 RFQ 清单；上一篇/下一篇跳相邻独立页；面包屑可回 `faq.html`；侧栏当前主题高亮；Spanish 切换后标题/问题/答案全部翻译。
 - **How It Works 目录页**：H1 `How It Works`，顶部搜索框始终可见；5 张阶段卡分别指向 `order-guide/<slug>.html`（带查询参数）。搜索实测：`gerber` 5 条、`BOM` 8 条、`shipping` 7 条、`prototype` 2 条、`dfm` 5 条、无结果词显示 no-match 文案；点击首个 `Gerber` 结果跳到 `order-guide/prepare-files.html?...&theme=precision&lang=en#gerber-drill` 并高亮目标小节；按 Enter 也可跳第一条结果。Spanish 搜索 `envío` 返回 8 条。
 - **5 个下单指南子页**：全部 HTTP 200；每页独立 Hero + 3 个 takeaway + 4 个细分小节（小节号 1.1–5.4，每节 lead + detail + 3 个检查点）；侧栏 5 阶段、上下篇、面包屑均为真实页面跳转。
-- `?theme=precision|signal|paper&lang=en|es` 三套主题、英/西双语正常；EN/ES 各 1022 个键完全一致、无缺失 key、无重复 ID、无断裂本地链接。
-- 390 / 768 / 1024 / 1280 / 1440 宽度目录页与子页均无横向溢出；额外实测 320 / 360 手机宽度无溢出；无 JS 报错；顶部 6 个导航项在 961–1440 宽度的英/西界面都不溢出。
+- `?theme=precision|signal|paper&lang=en|es` 三套主题、英/西双语正常；EN/ES 各 1030 个键完全一致、无缺失 key、无重复 ID、无断裂本地链接。
+- **子页 BACK 按钮**：10 个 FAQ 子页与 5 个指南子页的 Hero 左上角均有金色 `← BACK · ALL FAQS` / `← BACK · ORDER GUIDE` 按钮（ES：`← VOLVER · TODAS LAS PREGUNTAS` / `← VOLVER · GUÍA DE PEDIDOS`），点击分别回到 `faq.html` / `how-it-works.html` 并保留主题、语言参数；390 / 320 宽可见且不溢出。
+- 390 / 768 / 1030 / 1280 / 1440 宽度目录页与子页均无横向溢出；额外实测 320 / 360 手机宽度无溢出；无 JS 报错；顶部 6 个导航项在 961–1440 宽度的英/西界面都不溢出。
 
 ## 后续修改提示
 

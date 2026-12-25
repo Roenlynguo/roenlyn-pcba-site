@@ -241,3 +241,23 @@
   .how-hero--hub .order-search-btn span { display: none; }
   .how-hero--hub .order-search-btn .icon { width: 21px; height: 21px; }
 }
+
+
+/* ---------- Prominent BACK button on every FAQ / order-guide child page ---------- */
+.kb-back {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 48px; margin: 0 0 22px; padding: 0 22px 0 17px;
+  border: 1px solid rgba(255, 255, 255, .36); border-radius: 999px;
+  background: linear-gradient(135deg, #f3c17b 0%, #e2a555 55%, #d69345 100%);
+  color: #061820; font-family: inherit; font-size: .82rem; font-weight: 800;
+  line-height: 1; letter-spacing: .12em; text-transform: uppercase; text-decoration: none;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .3), inset 0 1px 0 rgba(255, 255, 255, .48);
+}
+.kb-back:hover { filter: brightness(1.06); box-shadow: 0 15px 32px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255, 255, 255, .55); }
+.kb-back:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
+.kb-back .kb-back-icon { flex: none; width: 18px; height: 18px; transform: rotate(180deg); }
+.kb-back .kb-back-sep { opacity: .5; letter-spacing: 0; }
+.kb-back .kb-back-context { letter-spacing: .055em; opacity: .86; }
+@media (max-width: 560px) {
+  .kb-back { min-height: 46px; margin-bottom: 18px; padding: 0 18px 0 14px; font-size: .75rem; gap: 8px; }
+}
