@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.faq.title">FAQ | ROENLYN</title>
-  <meta name="description" id="metaDescription" content="Answers to common questions about ROENLYN PCB fabrication, SMT assembly, quoting, quality, and shipping.">
+  <title data-i18n="meta.faq.title">Frequently Asked Questions | ROENLYN</title>
+  <meta name="description" id="metaDescription" content="Straight answers on PCB and PCBA pricing, lead times, prototyping, files, quality and shipping from the ROENLYN team.">
   <meta name="theme-color" id="themeColor" content="#0D222D">
-  <meta property="og:title" content="FAQ | ROENLYN">
-  <meta property="og:description" content="Answers to common questions about ROENLYN PCB fabrication, SMT assembly, quoting, quality, and shipping.">
+  <meta property="og:title" content="Frequently Asked Questions | ROENLYN">
+  <meta property="og:description" content="Straight answers on PCB and PCBA pricing, lead times, prototyping, files, quality and shipping from the ROENLYN team.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
@@ -26,8 +26,9 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script src="app.js?v=6" defer></script>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="kb-pages.css?v=1">
+  <script src="app.js?v=7" defer></script>
 </head>
 <body data-page="faq" data-meta-key="meta.faq.description">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -73,6 +74,7 @@
           <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
           <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
           <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+          <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
           <a class="is-active" aria-current="page" href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         </nav>
 
@@ -98,207 +100,150 @@
         <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
         <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
         <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
-        <a href="index.html#process" data-internal data-base="index.html#process" data-i18n="process.nav">How we work</a>
+        <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
         <a class="is-active" aria-current="page" href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         <button class="btn btn--primary btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="nav.quote">Get a quote</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
       </div>
     </nav>
   </header>
 
-  <main id="main">
-    <h1 class="sr-only" data-i18n="nav.faq">FAQ</h1>
-    <section class="section faq" id="faq" aria-labelledby="faqTitle">
-          <div class="container faq-grid">
-            <div class="faq-side" data-reveal>
-              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="faq.eyebrow">FAQ</span></p>
-              <h2 id="faqTitle" data-i18n="faq.title">Answers before you ask.</h2>
-              <p class="faq-intro" data-i18n="faq.intro">Still unsure about something? Send us the question with your files — we'd rather clarify early.</p>
-              <button class="text-link js-quote" type="button" data-service="other">
-                <span data-i18n="faq.contactCta">Ask a question</span>
-                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
-              </button>
-            </div>
-
-            <div class="faq-list" data-reveal>
-              <h3 class="faq-group-title" data-i18n="faq.g1">Quotes &amp; orders</h3>
-              <details class="faq-item" open>
-                <summary><span data-i18n="faq.q1">What do you need for a quote?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a1">Gerber files, a BOM for assembly (Excel or CSV), pick-and-place data, quantities, and your target delivery date. If something isn't ready yet, send what you have and we'll guide you.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q7">How quickly will I hear back after sending my request?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a7">We normally respond with DFM feedback and a quotation within one business day. Complex or incomplete packages may need one follow-up question before we can quote accurately.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q8">Can you source components for my BOM?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a8">Yes. Send your BOM and we will review availability, propose qualified alternates where needed and prepare a turnkey quotation that includes kitting.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q2">Do you support prototypes and volume production?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a2">Yes. We build from single boards and low-volume prototypes through repeat production on 9 SMT lines.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q9">What file formats do you accept?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a9">Gerber (RS-274X) or ODB++ for fabrication, Excellon drill files, a BOM in Excel or CSV, and pick-and-place data for assembly. If you only have a partial package, send what is available and we will tell you what is missing.</p></div>
-              </details>
-              <h3 class="faq-group-title" data-i18n="faq.g2">Fabrication &amp; assembly</h3>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q3">Which PCB technologies can you manufacture?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a3">Rigid, flex, and rigid-flex PCBs, HDI and controlled-impedance designs, high-layer-count boards, and heavy copper up to 12 oz.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q10">Which materials and surface finishes are available?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a10">Standard and high-Tg FR-4, polyimide, Rogers high-frequency laminates and metal-core boards are available. Common finishes include ENIG, HASL, OSP, immersion silver, immersion tin and hard gold for edge connectors.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q11">Can you build heavy-copper or controlled-impedance boards?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a11">Yes. Heavy copper is available up to 12 oz, and controlled-impedance designs can be verified to ±5%. Share your stack-up targets and we will confirm the construction before production.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q12">What is the smallest component you can place?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a12">Our SMT lines place passives down to 01005 and fine-pitch BGA, QFN, QFP and PoP packages. Tell us your densest placement and we will confirm the stencil and inspection plan.</p></div>
-              </details>
-              <h3 class="faq-group-title" data-i18n="faq.g3">Quality &amp; testing</h3>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q4">How is quality verified?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a4">Every board goes through 3D SPI, AOI, and electrical test. Hidden joints are checked with X-ray where required, and functional testing can be added to your build.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q13">Do you provide X-ray, in-circuit and functional testing?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a13">Yes. Digital X-ray is used for hidden BGA and QFN joints; flying probe and fixture-based ICT check opens, shorts and component values; custom fixtures can exercise the assembly under real operating conditions.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q14">Will I receive inspection or test records?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a14">Yes. Test results, inspection records, material declarations and a certificate of conformance can be supplied with your order. Tell us at RFQ stage which documents your quality team requires.</p></div>
-              </details>
-              <h3 class="faq-group-title" data-i18n="faq.g4">Shipping &amp; support</h3>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q5">Where do you ship?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a5">We export worldwide. Share your destination and delivery target with your RFQ so we can recommend the right shipping option.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q6">Can you work from a partial package?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a6">Often, yes. Send the files you have and tell us what's missing. Our engineers will confirm what is needed before quoting.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q15">What happens after I approve a quotation?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a15">We confirm the final stack-up, bill of materials, test plan and delivery schedule, then release the build to production. You receive status updates at the agreed checkpoints.</p></div>
-              </details>
-              <details class="faq-item">
-                <summary><span data-i18n="faq.q16">How are finished assemblies protected for shipment?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-                <div class="faq-answer"><p data-i18n="faq.a16">Boards are packed with the agreed protection — ESD-safe bags, moisture-barrier packing, trays or custom inserts — and labels, quantity and shipping documents are checked before dispatch.</p></div>
-              </details>
-            </div>
+    <main id="main">
+    <section class="faq-hero" aria-labelledby="faqPageTitle">
+      <span class="faq-hero-mark" aria-hidden="true">?</span>
+      <div class="container">
+        <div class="faq-hero-top">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="faqh.eyebrow">Support · Knowledge base</span></p>
+          <h1 id="faqPageTitle" data-i18n="faqh.title">Frequently Asked Questions</h1>
+        </div>
+        <div class="faq-hero-bottom">
+          <p class="faq-hero-lede" data-i18n="faqh.lede">The questions buyers and engineers ask us most — answered straight, from first quote to final shipment.</p>
+          <div class="faq-hero-facts" role="list">
+            <div class="faq-hero-fact" role="listitem"><strong>08</strong><span data-i18n="faqh.fact1">direct answers</span></div>
+            <div class="faq-hero-fact" role="listitem"><strong>01</strong><span data-i18n="faqh.fact2">accountable team</span></div>
+            <div class="faq-hero-fact" role="listitem"><strong>1</strong><span data-i18n="faqh.fact3">business day for a typical quote</span></div>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-    <section class="section rfqkit" id="rfq-kit" aria-labelledby="rfqkitTitle">
-          <div class="container">
-            <div class="section-head" data-reveal>
-              <div>
-                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="rfqkit.eyebrow">Make your RFQ count</span></p>
-                <h2 id="rfqkitTitle" data-i18n="rfqkit.title">Send these four things. Get a sharper answer.</h2>
-              </div>
-              <p class="section-intro" data-i18n="rfqkit.intro">You do not need a finished package to start the conversation, but these files make the first engineering review much faster.</p>
-            </div>
-            <div class="service-grid service-grid--four">
-              <article class="service-card kit-card">
-                <div class="service-top">
-                  <span class="service-num">01</span>
-                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
-                </div>
-                <h3 data-i18n="rfqkit.1.title">Gerber &amp; drill files</h3>
-                <p class="service-body" data-i18n="rfqkit.1.body">Copper layers, solder mask, silkscreen, board outline and hole data.</p>
-              </article>
-              <article class="service-card kit-card">
-                <div class="service-top">
-                  <span class="service-num">02</span>
-                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg></span>
-                </div>
-                <h3 data-i18n="rfqkit.2.title">Bill of materials</h3>
-                <p class="service-body" data-i18n="rfqkit.2.body">Part numbers, quantities, reference designators and approved alternates.</p>
-              </article>
-              <article class="service-card kit-card">
-                <div class="service-top">
-                  <span class="service-num">03</span>
-                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
-                </div>
-                <h3 data-i18n="rfqkit.3.title">Pick-and-place data</h3>
-                <p class="service-body" data-i18n="rfqkit.3.body">Centroid data for every placed part: reference, X/Y position, rotation and side.</p>
-              </article>
-              <article class="service-card kit-card">
-                <div class="service-top">
-                  <span class="service-num">04</span>
-                  <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></span>
-                </div>
-                <h3 data-i18n="rfqkit.4.title">Build notes</h3>
-                <p class="service-body" data-i18n="rfqkit.4.body">Layer count, finish, impedance targets, quantities, testing needs and target delivery date.</p>
-              </article>
-            </div>
-            <p class="kit-note"><span data-i18n="rfqkit.note">Missing something? Send what you have. Our engineers will tell you exactly what else is needed before quoting.</span></p>
+    <section class="faq-answers" id="answers" aria-labelledby="faqAnswersTitle">
+      <div class="container faq-layout">
+        <aside class="faq-side" aria-label="FAQ topics" data-i18n-attr="aria-label:faqh.navAria">
+          <p class="faq-side-title" id="faqAnswersTitle" data-i18n="faqh.railTitle">On this page</p>
+          <nav class="faq-toc" aria-labelledby="faqAnswersTitle">
+            <a href="#q-cost"><span>01</span><span data-i18n="faqh.toc1">Cost &amp; budget</span></a>
+            <a href="#q-turnaround"><span>02</span><span data-i18n="faqh.toc2">Quote turnaround</span></a>
+            <a href="#q-prototypes"><span>03</span><span data-i18n="faqh.toc3">Prototypes &amp; volume</span></a>
+            <a href="#q-files"><span>04</span><span data-i18n="faqh.toc4">Files &amp; DFM</span></a>
+            <a href="#q-capabilities"><span>05</span><span data-i18n="faqh.toc5">Capabilities</span></a>
+            <a href="#q-quality"><span>06</span><span data-i18n="faqh.toc6">Quality &amp; testing</span></a>
+            <a href="#q-shipping"><span>07</span><span data-i18n="faqh.toc7">Shipping &amp; freight</span></a>
+            <a href="#q-idea"><span>08</span><span data-i18n="faqh.toc8">Starting from an idea</span></a>
+          </nav>
+          <div class="faq-side-card">
+            <span class="faq-side-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
+            <p class="faq-side-heading" data-i18n="faqh.asideTitle">Prefer a human?</p>
+            <p class="faq-side-body" data-i18n="faqh.asideBody">Have a drawing, a BOM or just a question? Send it over. We'll answer with practical engineering feedback, not a sales pitch.</p>
+            <button class="text-link js-quote" type="button" data-service="other">
+              <span data-i18n="faqh.asideCta">Ask our engineers</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
           </div>
-        </section>
+        </aside>
 
-        <section class="section gloss" id="glossary" aria-labelledby="glossTitle">
-          <div class="container">
-            <div class="section-head" data-reveal>
-              <div>
-                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="gloss.eyebrow">Plain-language glossary</span></p>
-                <h2 id="glossTitle" data-i18n="gloss.title">Six terms you will meet on your quote.</h2>
-              </div>
-              <p class="section-intro" data-i18n="gloss.intro">A quick decoder for first-time buyers — no engineering degree required.</p>
+        <div class="faq-list">
+          <article class="faq-entry" id="q-cost">
+            <div class="faq-entry-index" aria-hidden="true">01</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc1">Cost &amp; budget</p>
+              <h2 data-i18n="faqh.q1">How much will my PCB or PCBA project cost?</h2>
+              <p data-i18n="faqh.a1">There is no single list price. Cost depends on board size and layers, materials and finish, order quantity, component count, assembly complexity and the testing you need. Send what you have and we'll return a clear, detailed quotation with its assumptions spelled out.</p>
             </div>
-            <div class="service-grid">
-              <article class="service-card term-card">
-                <span class="term-abbr" aria-hidden="true">DFM</span>
-                <h3 data-i18n="gloss.dfm.name">Design for Manufacturing</h3>
-                <p class="service-body" data-i18n="gloss.dfm.body">A review that checks whether the design can be built reliably and economically before production begins.</p>
-              </article>
-              <article class="service-card term-card">
-                <span class="term-abbr" aria-hidden="true">GERBER</span>
-                <h3 data-i18n="gloss.gerber.name">Gerber files</h3>
-                <p class="service-body" data-i18n="gloss.gerber.body">The industry-standard set of files describing each copper, mask, silkscreen and outline layer.</p>
-              </article>
-              <article class="service-card term-card">
-                <span class="term-abbr" aria-hidden="true">BOM</span>
-                <h3 data-i18n="gloss.bom.name">Bill of Materials</h3>
-                <p class="service-body" data-i18n="gloss.bom.body">The list of every component, its reference designator, quantity and part number.</p>
-              </article>
-              <article class="service-card term-card">
-                <span class="term-abbr" aria-hidden="true">CPL</span>
-                <h3 data-i18n="gloss.cpl.name">Component placement list</h3>
-                <p class="service-body" data-i18n="gloss.cpl.body">Also called pick-and-place or centroid data. It tells the assembly line where every part goes and how it is rotated.</p>
-              </article>
-              <article class="service-card term-card">
-                <span class="term-abbr" aria-hidden="true">AOI</span>
-                <h3 data-i18n="gloss.aoi.name">Automated Optical Inspection</h3>
-                <p class="service-body" data-i18n="gloss.aoi.body">Cameras compare assembled boards with a reference to catch missing, misaligned or badly soldered parts.</p>
-              </article>
-              <article class="service-card term-card">
-                <span class="term-abbr" aria-hidden="true">IPC</span>
-                <h3 data-i18n="gloss.ipc.name">IPC Class 2 / 3</h3>
-                <p class="service-body" data-i18n="gloss.ipc.body">IPC standards define what counts as an acceptable board. Class 2 covers dedicated service electronics; Class 3 adds stricter criteria for high-reliability use.</p>
-              </article>
-            </div>
-          </div>
-        </section>
+          </article>
 
-    <section class="cta-band" id="contact" aria-labelledby="ctaTitle">
-          <div class="cta-trace" aria-hidden="true"></div>
-          <div class="container cta-inner">
-            <div class="cta-copy" data-reveal>
-              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cta.eyebrow">Start a project</span></p>
-              <h2 id="ctaTitle" data-i18n="cta.title">Ready to build your next board?</h2>
-              <p data-i18n="cta.body">Send your files or tell us what you're working on. We'll reply with DFM feedback and a clear quotation within one business day.</p>
+          <article class="faq-entry" id="q-turnaround">
+            <div class="faq-entry-index" aria-hidden="true">02</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc2">Quote turnaround</p>
+              <h2 data-i18n="faqh.q2">How quickly will I get a quote?</h2>
+              <p data-i18n="faqh.a2">We normally respond with DFM feedback and a clear quotation within one business day. If the package is complex or incomplete, we'll ask one focused follow-up question rather than guess.</p>
             </div>
-            <div class="cta-actions" data-reveal>
-              <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey">
-                <span data-i18n="cta.button">Request a quote</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-              </button>
+          </article>
+
+          <article class="faq-entry" id="q-prototypes">
+            <div class="faq-entry-index" aria-hidden="true">03</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc3">Prototypes &amp; volume</p>
+              <h2 data-i18n="faqh.q3">Can you build prototypes as well as volume orders?</h2>
+              <p data-i18n="faqh.a3">Both. We take projects from single boards and low-volume prototypes through repeat production on 9 SMT lines — so you don't have to switch partners when the design is ready to scale.</p>
             </div>
-          </div>
-        </section>
+          </article>
+
+          <article class="faq-entry" id="q-files">
+            <div class="faq-entry-index" aria-hidden="true">04</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc4">Files &amp; DFM</p>
+              <h2 data-i18n="faqh.q4">What files do I need for an accurate quote?</h2>
+              <p data-i18n="faqh.a4">For bare-board fabrication: Gerber and drill files. For assembly: a BOM, pick-and-place data and build notes. If something is still missing, send the partial package and tell us what's on the way; our engineers will confirm what is needed before quoting.</p>
+            </div>
+          </article>
+
+          <article class="faq-entry" id="q-capabilities">
+            <div class="faq-entry-index" aria-hidden="true">05</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc5">Capabilities</p>
+              <h2 data-i18n="faqh.q5">Which PCB and assembly technologies can you handle?</h2>
+              <p data-i18n="faqh.a5">Rigid, flex and rigid-flex PCBs; HDI, high-layer-count and controlled-impedance designs; heavy copper up to 12 oz. On the assembly side: SMT, through-hole, component sourcing, conformal coating, testing and box build.</p>
+            </div>
+          </article>
+
+          <article class="faq-entry" id="q-quality">
+            <div class="faq-entry-index" aria-hidden="true">06</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc6">Quality &amp; testing</p>
+              <h2 data-i18n="faqh.q6">How do you verify quality?</h2>
+              <p data-i18n="faqh.a6">Every board goes through 3D SPI, AOI and electrical test. X-ray inspection is added where joints are hidden, and functional testing can be included. Each order leaves with the agreed test records and traceability documents.</p>
+            </div>
+          </article>
+
+          <article class="faq-entry" id="q-shipping">
+            <div class="faq-entry-index" aria-hidden="true">07</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc7">Shipping &amp; freight</p>
+              <h2 data-i18n="faqh.q7">Where do you ship, and how is freight calculated?</h2>
+              <p data-i18n="faqh.a7">We export worldwide. Freight depends on destination, packed weight and dimensions, speed and service. Share your delivery target with your RFQ and we'll include the right option; orders leave with export-ready packing, labels and paperwork.</p>
+            </div>
+          </article>
+
+          <article class="faq-entry" id="q-idea">
+            <div class="faq-entry-index" aria-hidden="true">08</div>
+            <div class="faq-entry-body">
+              <p class="faq-entry-tag" data-i18n="faqh.toc8">Starting from an idea</p>
+              <h2 data-i18n="faqh.q8">I only have an idea or a partial package — can you still help?</h2>
+              <p data-i18n="faqh.a8">Yes. Tell us what you're building, your target quantity and timeline, and send the sketches or files you have. We'd rather clarify early than have you wait for a perfect package; our engineers will tell you what's missing and what happens next.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band faq-closing" id="contact" aria-labelledby="faqCtaTitle">
+      <div class="cta-trace" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <div class="cta-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="faqh.ctaEyebrow">Still have a question?</span></p>
+          <h2 id="faqCtaTitle" data-i18n="faqh.ctaTitle">Ask us directly. We answer with engineering, not a sales script.</h2>
+          <p data-i18n="faqh.ctaBody">Send your question, your files, or both. We'll come back with DFM feedback and a clear quotation within one business day.</p>
+        </div>
+        <div class="cta-actions" data-reveal>
+          <button class="btn btn--cta btn--lg js-quote" type="button" data-service="other">
+            <span data-i18n="faqh.ctaButton">Contact us</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+          <p class="cta-alt"><a href="how-it-works.html" data-internal data-base="how-it-works.html"><span data-i18n="faqh.ctaAlt">See the six-step process</span> <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -316,7 +261,7 @@
         <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
         <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
         <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
-        <a href="index.html#process" data-internal data-base="index.html#process" data-i18n="process.nav">How we work</a>
+        <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
         <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         <a href="style-cards.html" class="footer-style-link" data-internal data-base="style-cards.html" data-i18n="footer.styleLink">Style directions</a>
       </nav>

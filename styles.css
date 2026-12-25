@@ -1354,3 +1354,17 @@ html { scroll-behavior: auto !important; }
   .qa-metric span { font-size: .77rem; }
   .stack-note, .kit-note { padding: 14px 15px; }
 }
+
+/* ---------- Six-item primary nav (How It Works added): keep EN / ES on one row at narrow desktop widths ---------- */
+@media (max-width: 1180px) {
+  .nav-row { gap: 16px; }
+  .desktop-nav { gap: 14px; }
+  .desktop-nav a { font-size: .83rem; }
+}
+@media (max-width: 1040px) {
+  .nav-row { gap: 12px; }
+  .desktop-nav { gap: 10px; }
+  .desktop-nav a { font-size: .79rem; }
+  .nav-actions { gap: 8px; }
+  .lang-toggle { padding-inline: 8px; }
+}

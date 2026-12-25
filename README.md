@@ -1,4 +1,4 @@
-# ROENLYN · 外贸官网（首页 + 5 个深度内容页 + 三张风格卡）
+# ROENLYN · 外贸官网（首页 + 6 个内容页 + 三张风格卡）
 
 纯 HTML / CSS / JavaScript 静态网站，无框架、无构建步骤、无外部字体或 CDN 依赖。默认英文，可通过顶部 **EN / ES** 按钮切换西班牙语。
 
@@ -21,22 +21,24 @@
 | `industries.html` | Industries：三大重点行业 + 八行业 Sector Playbook + 四个 Design Pressures 工程解法 |
 | `quality.html` | Quality：五道质量流程 + 质量数字栏 + 六项 Inspection Stack + 六项 Standards & Compliance + Traceability 文件链 |
 | `company.html` | Company：工厂与团队 + 六项规模数字 + 四个厂内功能区 + 四条工作原则 |
-| `faq.html` | FAQ：分四组的 16 个问答 + RFQ 四件套清单 + 六项 PCB 术语表 |
+| `faq.html` | FAQ：深色知识库 Hero + 8 条直接回答（费用、报价时效、打样、文件、能力、质量、运费、只有想法）+ 侧边目录 + Contact us CTA |
+| `how-it-works.html` | How It Works：深色流程 Hero + 六步交错时间线（询盘 → 报价 → 打样 → 确认 → 生产 → 出货）+ 时效说明面板 + Get a Quote CTA |
 | `style-cards.html` | 三张视觉风格卡与首页预览入口 |
 
-- 点击顶部 `Capabilities / Industries / Quality / Company / FAQ` 会打开各自独立的 HTML 页面，当前页导航高亮。
-- 首页 `Go deeper` 的 5 张入口卡也会带着主题与语言跳到对应页面；页脚 `How we work` 指向 `index.html#process`，Logo 返回首页。
+- 点击顶部 `Capabilities / Industries / Quality / Company / How It Works / FAQ` 会打开各自独立的 HTML 页面，当前页导航高亮；移动端菜单与页脚也都有 `How It Works` 链接。首页仍保留 `#process` 四步概览区块。
+- 首页 `Go deeper` 的 5 张入口卡也会带着主题与语言跳到对应页面；Logo 返回首页。
 - 所有页面都支持 `?theme=precision|signal|paper&lang=en|es`；主题、语言分别保存在 `localStorage` 的 `roenlyn-theme`、`roenlyn-lang`，翻页时自动带入链接。
 
 ## 内容规模
 
 - 站内可见文字约 17,100 字符（首页）/ 11,800（Capabilities）/ 11,200（Industries）/ 11,200（Quality）/ 8,000（Company）/ 12,000（FAQ），相比上一版每个内页约翻倍。
-- EN / ES 各 **517 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
+- EN / ES 各 **601 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
 - 能力：6 项服务卡、12 组 Fab / Assembly 技术参数、3 种生产阶段。
 - 行业：3 个主行业深度卡 + 8 个行业简报 + 4 个工程难题与解法。
 - 质量：4 个质量数字、6 个检测环节、6 项标准、4 类可追溯记录。
 - 公司：6 个规模数字、4 个厂内功能区、4 条工作原则。
-- FAQ：16 个问题 / 4 个分组、4 项 RFQ 提交清单、6 项术语解释。
+- FAQ：8 个一问一答（问题加粗在上、答案段落在下）+ 8 项页内目录 + Contact us 按钮。
+- How It Works：6 个步骤（标题 + 一句话）+ “How long will it take?” 时效面板 + Get a Quote 按钮。
 
 ## 品牌与联系信息
 
@@ -60,10 +62,12 @@ capabilities.html       Capabilities 深度页
 industries.html         Industries 深度页
 quality.html            Quality 深度页
 company.html            Company 深度页
-faq.html                FAQ 深度页
+faq.html                Frequently Asked Questions 深度页
+how-it-works.html       How It Works 六步流程页
 style-cards.html        三张风格卡 + 预览入口
-styles.css              全部样式、三套主题与新内容组件（约 90 KB）
-app.js                  EN/ES 字典（各 517 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
+styles.css              全站样式、三套主题与原有内容组件（约 90 KB）
+kb-pages.css            FAQ 与 How It Works 专用样式（共用 styles.css 的变量与三套主题）
+app.js                  EN/ES 字典（各 601 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
 assets/                 产品板卡、工厂照片、Logo（新增 logo-mark.svg）、风格预览图
 previews/               最新预览截图（三主题首页、五个内页、风格卡页面、移动端、Logo 展示）
 README.md
@@ -82,9 +86,17 @@ README.md
 - 六个业务页均有同一弹窗结构、`_honey` 与 `quoteSuccessView`，加载与开关无 JS 报错；`style-cards.html` 正常加载。
 - 静态校验：无重复 ID、无缺失 i18n key、无残留的旧 “Copy request / does not send” 文案；全站无 `mailto:` / `tel:` 链接。
 
+2026-12-25 新页面（Playwright + Chrome 158 Headless 实测）：
+
+- FAQ 页 H1 为单行大标题 `Frequently Asked Questions`，8 个问答全部可见；侧边目录锚点可跳转并高亮目标问题；底部 `Contact us` 与侧边 `Ask our engineers` 均可打开询价弹窗。
+- How It Works 页 H1 为 `How It Works`；六步交错时间线（Inquiry → Quotation → Prototyping → Confirmation → Production → Shipping）每步标题 + 一句话；底部 `Get a Quote` 可打开询价弹窗。
+- `?theme=precision|signal|paper&lang=en|es` 三套主题、英/西双语均正常；页脚互跳保留主题和语言参数；EN/ES 各 601 个键完全一致。
+- 390 / 768 / 1024 / 1280 宽度均无横向溢出；1440 宽桌面顶部 6 个导航项不溢出；移动菜单含 `How It Works`；无 JS 报错。
+
 ## 后续修改提示
 
 - 改色：`styles.css` 顶部 `:root` 与 `[data-theme="signal"]`、`[data-theme="paper"]` 中的 CSS 变量。
 - 改文案：`app.js` 的 `EN` 与 `ES` 字典成对修改；HTML 元素通过 `data-i18n="key"` 取文案，属性通过 `data-i18n-attr`。
 - 新增页面区块的样式位于 `styles.css` 末尾「expanded content system」段落；HTML 内页由首页模板 + 专属区块生成，修改后需同步各内页静态文案。
+- FAQ / How It Works 的专用样式在 `kb-pages.css`；两页的新文案键分别以 `faqh.*`、`how.*` 开头，位于 `app.js` 的 EN/ES 字典末尾。
 - 修改后推送到 `main` 分支即可触发 GitHub Pages 重新部署。
