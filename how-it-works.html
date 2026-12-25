@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.how.title">How It Works | ROENLYN</title>
-  <meta name="description" id="metaDescription" content="From inquiry to shipment: see the six clear steps ROENLYN takes to turn your PCB or PCBA brief into a delivered order.">
+  <title data-i18n="order.metaTitle">How It Works · How to Place an Order | ROENLYN</title>
+  <meta name="description" id="metaDescription" content="Search the ROENLYN ordering guide: five clear stages from inquiry and files to quotation, production, shipping and support.">
   <meta name="theme-color" id="themeColor" content="#0D222D">
-  <meta property="og:title" content="How It Works | ROENLYN">
-  <meta property="og:description" content="From inquiry to shipment: see the six clear steps ROENLYN takes to turn your PCB or PCBA brief into a delivered order.">
+  <meta property="og:title" content="How It Works · How to Place an Order | ROENLYN">
+  <meta property="og:description" content="Search the ROENLYN ordering guide: five clear stages from inquiry and files to quotation, production, shipping and support.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
@@ -28,9 +28,12 @@
   </script>
   <link rel="stylesheet" href="styles.css?v=5">
   <link rel="stylesheet" href="kb-pages.css?v=1">
-  <script src="app.js?v=7" defer></script>
+  <link rel="stylesheet" href="kb-directory.css?v=1">
+  <script src="app.js?v=8" defer></script>
+  <script src="order-search.js?v=1" defer></script>
+
 </head>
-<body data-page="how-it-works" data-meta-key="meta.how.description">
+<body data-page="how-it-works" data-meta-key="order.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
 
   <!-- Icon sprite: one consistent, hand-drawn line family. -->
@@ -107,8 +110,8 @@
     </nav>
   </header>
 
-      <main id="main">
-    <section class="how-hero" aria-labelledby="howPageTitle">
+        <main id="main">
+    <section class="how-hero how-hero--hub" aria-labelledby="howPageTitle">
       <svg class="how-hero-art" viewBox="0 0 640 440" aria-hidden="true" focusable="false">
         <path class="ha-trace ha-trace--ghost" d="M12 390H138V318H236V236H378V152H526V72H628"/>
         <path class="ha-trace ha-trace--main" d="M12 346H104V274H218V192H338V110H468V50H628"/>
@@ -119,124 +122,79 @@
         <div class="how-hero-copy">
           <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="how.eyebrow">From inquiry to shipment</span></p>
           <h1 id="howPageTitle" data-i18n="how.title">How It Works</h1>
-          <p class="how-hero-lede" data-i18n="how.lede">Six clear steps from your first message to freight. No black boxes — you'll know what happens next, who owns it, and what we need from you.</p>
+          <p class="how-hero-lede" data-i18n="order.lede">Five clear stages from your first message to freight. Search the guide, open the stage you need, and see exactly what happens next, who owns it, and what we need from you.</p>
+          <div class="order-search-wrap">
+            <label class="order-search-label" for="orderSearch" data-i18n="order.searchLabel">Search the order guide</label>
+            <form class="order-search" id="orderSearchForm" role="search" action="how-it-works.html#guides" method="get">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <input id="orderSearch" name="q" type="search" placeholder="Try “Gerber”, “BOM”, “DFM”, “shipping”…" autocomplete="off" spellcheck="false" aria-label="Search the order guide" data-i18n-attr="placeholder:order.searchPlaceholder;aria-label:order.searchLabel" aria-controls="orderSearchResults" aria-expanded="false">
+              <button class="order-search-btn" type="submit"><span data-i18n="order.searchButton">Search</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </form>
+            <p class="order-search-hint" data-i18n="order.searchHint">Search all five stages and 20 focused sections — for example: Gerber, BOM, DFM, prototype, coating, freight.</p>
+            <div class="order-search-results" id="orderSearchResults" role="region" aria-label="Search results" data-i18n-attr="aria-label:order.searchResultsLabel" hidden></div>
+          </div>
         </div>
         <div class="how-hero-stats" role="list">
-          <div class="how-hero-stat" role="listitem"><strong>06</strong><span data-i18n="how.stat1">clear steps</span></div>
-          <div class="how-hero-stat" role="listitem"><strong>01</strong><span data-i18n="how.stat2">accountable team</span></div>
-          <div class="how-hero-stat" role="listitem"><strong>00</strong><span data-i18n="how.stat3">black boxes</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>05</strong><span data-i18n="order.stat1">order stages</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>20</strong><span data-i18n="order.stat2">focused sub-guides</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>01</strong><span data-i18n="order.stat3">accountable team</span></div>
         </div>
       </div>
     </section>
 
-    <section class="how-flow" id="route" aria-labelledby="howRouteTitle">
+    <section class="order-index" id="guides" aria-labelledby="orderGuidesTitle">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="how.routeEyebrow">The route</span></p>
-            <h2 id="howRouteTitle" data-i18n="how.routeTitle">Six steps. One straight route to your delivered board.</h2>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="order.browseEyebrow">Browse the guide</span></p>
+            <h2 id="orderGuidesTitle" data-i18n="order.browseTitle">Five stages. Each opens its own detailed guide.</h2>
           </div>
-          <p class="section-intro" data-i18n="how.routeIntro">Here is who does what at each stop — and what you can expect before you commit to production.</p>
+          <p class="section-intro" data-i18n="order.browseIntro">Start with stage one or jump to where your project is today. Inside each page you'll find focused sections that break the stage into practical steps.</p>
         </div>
-
-        <ol class="how-rail">
-          <li class="how-stop how-stop--left">
-            <span class="how-node" aria-hidden="true">01</span>
-            <article class="how-card">
-              <div class="how-card-top">
-                <span class="how-actor" data-i18n="how.s1.actor">You start</span>
-                <span class="how-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
-              </div>
-              <h3 data-i18n="how.s1.title">Inquiry</h3>
-              <p data-i18n="how.s1.body">Tell us what you need in the quote form: your target quantity, timeline and the files you already have.</p>
-            </article>
-          </li>
-
-          <li class="how-stop how-stop--right">
-            <span class="how-node" aria-hidden="true">02</span>
-            <article class="how-card how-card--ink">
-              <div class="how-card-top">
-                <span class="how-actor" data-i18n="how.s2.actor">We review</span>
-                <span class="how-icon" aria-hidden="true"><svg class="icon"><use href="#i-search"></use></svg></span>
-              </div>
-              <h3 data-i18n="how.s2.title">Quotation</h3>
-              <p data-i18n="how.s2.body">Our engineers review the package for manufacturability and return DFM feedback with a clear quotation, typically within one business day.</p>
-            </article>
-          </li>
-
-          <li class="how-stop how-stop--left">
-            <span class="how-node" aria-hidden="true">03</span>
-            <article class="how-card">
-              <div class="how-card-top">
-                <span class="how-actor" data-i18n="how.s3.actor">We build</span>
-                <span class="how-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
-              </div>
-              <h3 data-i18n="how.s3.title">Prototyping</h3>
-              <p data-i18n="how.s3.body">We build a prototype to the agreed specification so the design, process and fit can be checked before you commit to volume.</p>
-            </article>
-          </li>
-
-          <li class="how-stop how-stop--right">
-            <span class="how-node" aria-hidden="true">04</span>
-            <article class="how-card how-card--ink">
-              <div class="how-card-top">
-                <span class="how-actor" data-i18n="how.s4.actor">You approve</span>
-                <span class="how-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
-              </div>
-              <h3 data-i18n="how.s4.title">Confirmation</h3>
-              <p data-i18n="how.s4.body">You approve the stack-up, materials, quantity, schedule and commercial terms; we lock the manufacturing file and release it to production.</p>
-            </article>
-          </li>
-
-          <li class="how-stop how-stop--left">
-            <span class="how-node" aria-hidden="true">05</span>
-            <article class="how-card">
-              <div class="how-card-top">
-                <span class="how-actor" data-i18n="how.s5.actor">We manufacture</span>
-                <span class="how-icon" aria-hidden="true"><svg class="icon"><use href="#i-factory"></use></svg></span>
-              </div>
-              <h3 data-i18n="how.s5.title">Production</h3>
-              <p data-i18n="how.s5.body">Our floor fabricates the boards, sources components, assembles, solders, tests and inspects the build under one roof.</p>
-            </article>
-          </li>
-
-          <li class="how-stop how-stop--right">
-            <span class="how-node" aria-hidden="true">06</span>
-            <article class="how-card how-card--ink">
-              <div class="how-card-top">
-                <span class="how-actor" data-i18n="how.s6.actor">We deliver</span>
-                <span class="how-icon" aria-hidden="true"><svg class="icon"><use href="#i-box"></use></svg></span>
-              </div>
-              <h3 data-i18n="how.s6.title">Shipping</h3>
-              <p data-i18n="how.s6.body">After final QC, we pack with the agreed test records, labels and export paperwork, then hand off to your forwarder or ship worldwide.</p>
-            </article>
-          </li>
+        <ol class="order-grid">
+        <li>
+          <a class="order-card" href="order-guide/start-inquiry.html" data-internal data-base="order-guide/start-inquiry.html">
+            <span class="order-card-top"><span class="order-card-num">01</span><span class="order-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span></span>
+            <h3 data-i18n="og.start-inquiry.title">Start Your Inquiry</h3>
+            <p data-i18n="og.start-inquiry.short">Choose the right service, write a brief our engineers can act on, and send your first request with confidence.</p>
+            <span class="order-card-meta"><span>04 <span data-i18n="order.sectionsLabel">focused sections</span></span><span class="order-card-open"><span data-i18n="order.open">Open guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+          </a>
+        </li>
+        <li>
+          <a class="order-card" href="order-guide/prepare-files.html" data-internal data-base="order-guide/prepare-files.html">
+            <span class="order-card-top"><span class="order-card-num">02</span><span class="order-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span></span>
+            <h3 data-i18n="og.prepare-files.title">Prepare Your Files</h3>
+            <p data-i18n="og.prepare-files.short">Build a clean Gerber, drill, BOM, centroid and build-note package that survives engineering review.</p>
+            <span class="order-card-meta"><span>04 <span data-i18n="order.sectionsLabel">focused sections</span></span><span class="order-card-open"><span data-i18n="order.open">Open guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+          </a>
+        </li>
+        <li>
+          <a class="order-card" href="order-guide/quote-and-confirm.html" data-internal data-base="order-guide/quote-and-confirm.html">
+            <span class="order-card-top"><span class="order-card-num">03</span><span class="order-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span></span>
+            <h3 data-i18n="og.quote-and-confirm.title">Quote &amp; Confirmation</h3>
+            <p data-i18n="og.quote-and-confirm.short">Read the DFM notes, validate the quotation and lock stack-up, BOM, test plan and schedule before release.</p>
+            <span class="order-card-meta"><span>04 <span data-i18n="order.sectionsLabel">focused sections</span></span><span class="order-card-open"><span data-i18n="order.open">Open guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+          </a>
+        </li>
+        <li>
+          <a class="order-card" href="order-guide/production-and-quality.html" data-internal data-base="order-guide/production-and-quality.html">
+            <span class="order-card-top"><span class="order-card-num">04</span><span class="order-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-factory"></use></svg></span></span>
+            <h3 data-i18n="og.production-and-quality.title">Production &amp; Quality</h3>
+            <p data-i18n="og.production-and-quality.short">Follow the build from prototype and pilot runs to SMT, through-hole, inspection and test records.</p>
+            <span class="order-card-meta"><span>04 <span data-i18n="order.sectionsLabel">focused sections</span></span><span class="order-card-open"><span data-i18n="order.open">Open guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+          </a>
+        </li>
+        <li>
+          <a class="order-card" href="order-guide/shipping-and-support.html" data-internal data-base="order-guide/shipping-and-support.html">
+            <span class="order-card-top"><span class="order-card-num">05</span><span class="order-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-box"></use></svg></span></span>
+            <h3 data-i18n="og.shipping-and-support.title">Shipping &amp; Support</h3>
+            <p data-i18n="og.shipping-and-support.short">Confirm packaging, freight, documentation and what to do when the finished boards arrive.</p>
+            <span class="order-card-meta"><span>04 <span data-i18n="order.sectionsLabel">focused sections</span></span><span class="order-card-open"><span data-i18n="order.open">Open guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span></span>
+          </a>
+        </li>
         </ol>
-
-        <div class="how-timing-panel">
-          <div class="how-timing-copy">
-            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="how.timeEyebrow">Timing, without the guesswork</span></p>
-            <h2 data-i18n="how.timeTitle">How long will it take?</h2>
-            <p data-i18n="how.timeLede">We only quote what we can stand behind. Your exact schedule is written into the quotation, so you can plan around a real date.</p>
-          </div>
-          <div class="how-time-list">
-            <article class="how-time">
-              <h3 data-i18n="how.time1Label">Quotation</h3>
-              <p data-i18n="how.time1Body">DFM feedback and a clear quote, normally within one business day.</p>
-            </article>
-            <article class="how-time">
-              <h3 data-i18n="how.time2Label">Prototype &amp; production</h3>
-              <p data-i18n="how.time2Body">Your exact lead time is confirmed in the quotation. It depends on complexity, materials, quantity, testing and the schedule we agree.</p>
-            </article>
-            <article class="how-time">
-              <h3 data-i18n="how.time3Label">Shipping</h3>
-              <p data-i18n="how.time3Body">Transit time is quoted for your destination and chosen freight service, so there are no surprises once production is complete.</p>
-            </article>
-          </div>
-        </div>
       </div>
     </section>
-
     <section class="cta-band how-closing" id="contact" aria-labelledby="howCtaTitle">
       <div class="cta-trace" aria-hidden="true"></div>
       <div class="container cta-inner">
