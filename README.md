@@ -99,7 +99,7 @@ README.md
 - **How It Works 目录页**：H1 `How It Works`，顶部搜索框始终可见；5 张阶段卡分别指向 `order-guide/<slug>.html`（带查询参数）。搜索实测：`gerber` 5 条、`BOM` 8 条、`shipping` 7 条、`prototype` 2 条、`dfm` 5 条、无结果词显示 no-match 文案；点击首个 `Gerber` 结果跳到 `order-guide/prepare-files.html?...&theme=precision&lang=en#gerber-drill` 并高亮目标小节；按 Enter 也可跳第一条结果。Spanish 搜索 `envío` 返回 8 条。
 - **5 个下单指南子页**：全部 HTTP 200；每页独立 Hero + 3 个 takeaway + 4 个细分小节（小节号 1.1–5.4，每节 lead + detail + 3 个检查点）；侧栏 5 阶段、上下篇、面包屑均为真实页面跳转。
 - `?theme=precision|signal|paper&lang=en|es` 三套主题、英/西双语正常；EN/ES 各 1030 个键完全一致、无缺失 key、无重复 ID、无断裂本地链接。
-- **子页 BACK 按钮**：15 个子页 Hero 左上角都有返回按钮；FAQ 子页采用更大、更高对比的奶白底金边 `← BACK · ALL FAQS`，并在右下角额外提供滚动时始终可见的浮动 BACK 按钮；指南子页为金色 `← BACK · ORDER GUIDE`。ES：`← VOLVER · TODAS LAS PREGUNTAS` / `← VOLVER · GUÍA DE PEDIDOS`。点击分别回到 `faq.html` / `how-it-works.html` 并保留主题、语言参数；390 / 320 宽可见且不溢出。
+- **子页 BACK 按钮**：15 个子页 Hero 左上角都有返回按钮；FAQ 子页采用更大、更高对比的奶白底金边 `← BACK · ALL FAQS`，并在右下角额外提供滚动时始终可见的浮动 BACK 按钮；指南子页顶部为金色 `← BACK · ORDER GUIDE`，右下角同样有奶白底金边浮动 `← BACK · ORDER GUIDE`。ES：`← VOLVER · TODAS LAS PREGUNTAS` / `← VOLVER · GUÍA DE PEDIDOS`。点击分别回到 `faq.html` / `how-it-works.html` 并保留主题、语言参数；390 / 320 宽可见且不溢出。
 - 390 / 768 / 1030 / 1280 / 1440 宽度目录页与子页均无横向溢出；额外实测 320 / 360 手机宽度无溢出；无 JS 报错；顶部 6 个导航项在 961–1440 宽度的英/西界面都不溢出。
 
 ## 后续修改提示
