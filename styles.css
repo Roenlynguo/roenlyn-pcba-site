@@ -1368,3 +1368,7 @@ html { scroll-behavior: auto !important; }
   .nav-actions { gap: 8px; }
   .lang-toggle { padding-inline: 8px; }
 }
+@media (max-width: 1000px) {
+  .desktop-nav { gap: 8px; }
+  .desktop-nav a { font-size: .765rem; }
+}

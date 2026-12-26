@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en" data-theme="precision">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="rfqp.metaTitle">Get a Quote | ROENLYN PCB &amp; PCBA</title>
+  <meta name="description" id="metaDescription" content="Get a PCB or PCBA quote from ROENLYN. Share quantity, layers, size, thickness, finish, lead time and whether your Gerber files are ready.">
+  <meta name="theme-color" id="themeColor" content="#0D222D">
+  <meta property="og:title" content="Get a Quote | ROENLYN PCB &amp; PCBA">
+  <meta property="og:description" content="Get a PCB or PCBA quote from ROENLYN. Share quantity, layers, size, thickness, finish, lead time and whether your Gerber files are ready.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search);
+        var t = q.get("theme");
+        if (t === "precision" || t === "signal" || t === "paper") {
+          document.documentElement.dataset.theme = t;
+        } else {
+          var s = localStorage.getItem("roenlyn-theme");
+          if (s === "precision" || s === "signal" || s === "paper") document.documentElement.dataset.theme = s;
+        }
+        var l = q.get("lang") || localStorage.getItem("roenlyn-lang");
+        if (l === "en" || l === "es") document.documentElement.lang = l;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="kb-pages.css?v=1">
+  <script src="app.js?v=11" defer></script>
+  <script src="quote-page.js?v=1" defer></script>
+
+  <link rel="stylesheet" href="shipping-quote.css?v=1">
+</head>
+<body data-page="quote" data-meta-key="rfqp.metaDesc">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Icon sprite: one consistent, hand-drawn line family. -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 6.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.7 3.2 14.3 0 18M12 3c-3.2 3.7-3.2 14.3 0 18"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-3.5-3.5M20 16H5l3.5 3.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 3.5h3.5l1.8 4.5-2.4 1.8a14.3 14.3 0 0 0 6.1 6.1l1.8-2.4 4.5 1.8v3.5c0 1-.8 1.7-1.8 1.7C10.2 21 3 13.8 3 5.3c0-1 .9-1.8 2.2-1.8Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10.2c0 5-8 11.8-8 11.8s-8-6.8-8-11.8a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.2" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.3l3.3 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></symbol>
+  </svg>
+
+  <header class="masthead" id="top">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="topbar.note">ROENLYN · From bare board to finished product</span></p>
+      </div>
+    </div>
+    <div class="nav-shell">
+      <div class="container nav-row">
+        <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="390" height="100" alt="">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
+          <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+          <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+          <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+          <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
+          <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="nav.shipping">Shipping</a>
+          <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Spanish" title="Switch to Spanish" data-i18n-attr="aria-label:nav.langSwitch;title:nav.langSwitch">
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-globe"></use></svg>
+            <span class="lang-current">EN</span>
+            <span class="lang-slash" aria-hidden="true">/</span>
+            <span class="lang-other">ES</span>
+            <svg class="icon icon--xs lang-swap" aria-hidden="true"><use href="#i-swap"></use></svg>
+          </button>
+          <a class="btn btn--primary btn--nav" aria-current="page" href="quote.html" data-internal data-base="quote.html" data-i18n="nav.quote">Get a quote</a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" data-i18n-attr="aria-label:nav.mobileLabel" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+        <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+        <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+        <a class="is-active" aria-current="page" href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
+        <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="nav.shipping">Shipping</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a class="btn btn--primary btn--lg" href="quote.html" data-internal data-base="quote.html"><span data-i18n="nav.quote">Get a quote</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+    </nav>
+  </header>
+
+          <main id="main">
+    <section class="how-hero rfq-hero" aria-labelledby="rfqPageTitle">
+      <div class="rfq-hero-stamp" aria-hidden="true"><span>RFQ</span><strong>08→01</strong><small>INPUTS / QUOTE</small></div>
+      <div class="container">
+        <div class="how-hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="rfqp.eyebrow">RFQ · Engineering-reviewed quotation</span></p>
+          <h1 id="rfqPageTitle" data-i18n="rfqp.title">Get a Quote</h1>
+          <p class="how-hero-lede" data-i18n="rfqp.lede">Tell us eight quick things about your board. Our engineers review the details and reply with DFM feedback and a clear quotation, typically within one business day.</p>
+        </div>
+        <div class="how-hero-stats rfq-hero-stats" role="list">
+          <div class="how-hero-stat" role="listitem"><strong>08</strong><span data-i18n="rfqp.stat1">quick inputs</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>01</strong><span data-i18n="rfqp.stat2">business day for a typical reply</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>00</strong><span data-i18n="rfqp.stat3">cost to ask</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rfq-main" aria-labelledby="rfqFormTitle">
+      <div class="container">
+        <div class="rfq-layout" id="rfqLayout">
+          <section class="rfq-card" aria-labelledby="rfqFormTitle">
+            <div class="rfq-card-head">
+              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="rfqp.formEyebrow">Quick quote request</span></p>
+              <h2 id="rfqFormTitle" data-i18n="rfqp.formTitle">Tell us about the board.</h2>
+              <p class="rfq-intro" data-i18n="rfqp.formIntro">Fields marked * are required. Not sure about a spec? Choose “Not sure yet” — our engineers will confirm it during review.</p>
+            </div>
+
+            <form class="rfq-form" id="rfqPageForm" novalidate>
+              <input class="rfq-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="form-error rfq-form-error" id="rfqFormError" role="alert" hidden></div>
+
+              <fieldset class="rfq-group">
+                <legend class="rfq-legend"><span class="rfq-legend-num">01</span><span data-i18n="rfqp.group1">Board basics</span></legend>
+                <div class="rfq-grid">
+                  <div class="field rfq-field">
+                    <label for="rfqQuantity" data-i18n="rfqp.qty">Quantity *</label>
+                    <div class="rfq-input-wrap">
+                      <input id="rfqQuantity" name="quantity" type="number" inputmode="numeric" min="1" step="1" required autocomplete="off" placeholder="e.g. 100" data-i18n-attr="placeholder:rfqp.qtyPlaceholder" aria-describedby="rfqQuantityError">
+                      <span class="rfq-suffix" data-i18n="rfqp.qtyUnit">pcs</span>
+                    </div>
+                    <p class="field-error" id="rfqQuantityError" hidden></p>
+                  </div>
+                  <div class="field rfq-field">
+                    <label for="rfqLayers" data-i18n="rfqp.layers">Layers *</label>
+                    <div class="select-wrap">
+                      <select id="rfqLayers" name="layers" required aria-describedby="rfqLayersError">
+                        <option value="" data-i18n="rfqp.select">Select…</option>
+                <option value="2">2</option>
+                <option value="4">4</option>
+                <option value="6">6</option>
+                <option value="8">8</option>
+                <option value="10">10</option>
+                <option value="12">12</option>
+                <option value="14">14</option>
+                <option value="16">16</option>
+                <option value="18">18</option>
+                <option value="20">20</option>
+                <option value="22">22</option>
+                <option value="24">24</option>
+                <option value="26">26</option>
+                <option value="28">28</option>
+                <option value="30">30</option>
+                <option value="32">32</option>
+                        <option value="Not sure yet" data-i18n="rfqp.layersUnsure">Not sure yet</option>
+                      </select>
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                    </div>
+                    <p class="field-error" id="rfqLayersError" hidden></p>
+                  </div>
+                  <div class="field rfq-field">
+                    <label for="rfqWidth" data-i18n="rfqp.size">Board size (mm) *</label>
+                    <div class="rfq-size">
+                      <input id="rfqWidth" name="width" type="number" inputmode="decimal" min="0.01" step="0.01" required placeholder="Width" aria-label="Width" data-i18n-attr="placeholder:rfqp.width;aria-label:rfqp.width" aria-describedby="rfqSizeError">
+                      <span aria-hidden="true">×</span>
+                      <input id="rfqHeight" name="height" type="number" inputmode="decimal" min="0.01" step="0.01" required placeholder="Height" data-i18n-attr="placeholder:rfqp.height;aria-label:rfqp.height" aria-describedby="rfqSizeError">
+                    </div>
+                    <p class="field-error" id="rfqSizeError" hidden></p>
+                  </div>
+                  <div class="field rfq-field">
+                    <label for="rfqThickness" data-i18n="rfqp.thickness">Board thickness *</label>
+                    <div class="select-wrap">
+                      <select id="rfqThickness" name="thickness" required aria-describedby="rfqThicknessError">
+                        <option value="" data-i18n="rfqp.select">Select…</option>
+                <option value="0.4">0.4 mm</option>
+                <option value="0.6">0.6 mm</option>
+                <option value="0.8">0.8 mm</option>
+                <option value="1.0">1.0 mm</option>
+                <option value="1.2">1.2 mm</option>
+                <option value="1.6">1.6 mm</option>
+                <option value="2.0">2.0 mm</option>
+                <option value="2.5">2.5 mm</option>
+                <option value="3.0">3.0 mm</option>
+                        <option value="Not sure yet" data-i18n="rfqp.layersUnsure">Not sure yet</option>
+                      </select>
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                    </div>
+                    <p class="field-error" id="rfqThicknessError" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="rfq-group">
+                <legend class="rfq-legend"><span class="rfq-legend-num">02</span><span data-i18n="rfqp.group2">Finish &amp; timing</span></legend>
+                <div class="rfq-grid">
+                  <div class="field rfq-field">
+                    <label for="rfqFinish" data-i18n="rfqp.finish">Surface finish *</label>
+                    <div class="select-wrap">
+                      <select id="rfqFinish" name="finish" required aria-describedby="rfqFinishError">
+                        <option value="" data-i18n="rfqp.select">Select…</option>
+                <option value="ENIG" data-i18n="rfqp.finishEnig">ENIG</option>
+                <option value="Lead-free HASL" data-i18n="rfqp.finishHasl">Lead-free HASL</option>
+                <option value="OSP" data-i18n="rfqp.finishOsp">OSP</option>
+                <option value="Immersion silver" data-i18n="rfqp.finishSilver">Immersion silver</option>
+                <option value="Immersion tin" data-i18n="rfqp.finishTin">Immersion tin</option>
+                <option value="Hard gold" data-i18n="rfqp.finishGold">Hard gold</option>
+                        <option value="Not sure yet" data-i18n="rfqp.layersUnsure">Not sure yet</option>
+                      </select>
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                    </div>
+                    <p class="field-error" id="rfqFinishError" hidden></p>
+                  </div>
+                  <div class="field rfq-field">
+                    <label for="rfqLeadTime" data-i18n="rfqp.leadtime">Lead time *</label>
+                    <div class="select-wrap">
+                      <select id="rfqLeadTime" name="leadTime" required aria-describedby="rfqLeadTimeError">
+                        <option value="" data-i18n="rfqp.select">Select…</option>
+                        <option value="Standard" data-i18n="rfqp.leadStandard">Standard — as quoted</option>
+                        <option value="Expedited" data-i18n="rfqp.leadExpedite">Expedited — please advise</option>
+                        <option value="Flexible" data-i18n="rfqp.leadFlexible">Flexible</option>
+                      </select>
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                    </div>
+                    <p class="field-error" id="rfqLeadTimeError" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="rfq-group">
+                <legend class="rfq-legend"><span class="rfq-legend-num">03</span><span data-i18n="rfqp.group3">Files &amp; reply</span></legend>
+                <div class="rfq-grid">
+                  <div class="field rfq-field">
+                    <span class="rfq-label" id="rfqGerberLabel" data-i18n="rfqp.gerber">Are Gerber files ready? *</span>
+                    <div class="rfq-choices" role="radiogroup" aria-labelledby="rfqGerberLabel" aria-describedby="rfqGerberError">
+                      <label class="rfq-choice" for="rfqGerberYes"><input id="rfqGerberYes" name="gerber" type="radio" value="yes"><span data-i18n="rfqp.gerberYes">Yes, ready now</span></label>
+                      <label class="rfq-choice" for="rfqGerberNo"><input id="rfqGerberNo" name="gerber" type="radio" value="no"><span data-i18n="rfqp.gerberNo">Not yet — I need guidance</span></label>
+                    </div>
+                    <p class="rfq-hint" data-i18n="rfqp.gerberHelp">Not ready? You can still send this form. We'll tell you exactly what is needed.</p>
+                    <p class="field-error" id="rfqGerberError" hidden></p>
+                  </div>
+                  <div class="field rfq-field">
+                    <label for="rfqEmail" data-i18n="rfqp.email">Email *</label>
+                    <input id="rfqEmail" name="email" type="email" autocomplete="email" required placeholder="you@company.com" data-i18n-attr="placeholder:rfqp.emailPlaceholder" aria-describedby="rfqEmailError">
+                    <p class="rfq-hint" data-i18n="rfqp.emailHelp">We'll reply to this address with DFM feedback and your quotation.</p>
+                    <p class="field-error" id="rfqEmailError" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="rfq-submit-row">
+                <button class="btn btn--primary btn--lg rfq-submit" id="rfqSubmit" type="submit">
+                  <span id="rfqSubmitLabel" data-i18n="rfqp.submit">Request my quote</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </button>
+                <p class="rfq-privacy" data-i18n="rfqp.privacy">Your details are sent to our team through FormSubmit so we can prepare your quotation.</p>
+              </div>
+            </form>
+          </section>
+
+          <aside class="rfq-side" aria-labelledby="rfqSnapshotTitle">
+            <section class="rfq-snapshot">
+              <div class="rfq-snapshot-head">
+                <p class="rfq-snapshot-eyebrow" data-i18n="rfqp.snapshotEyebrow">RFQ snapshot</p>
+                <span class="rfq-draft">DRAFT</span>
+              </div>
+              <h2 id="rfqSnapshotTitle" data-i18n="rfqp.snapshotTitle">Your request at a glance.</h2>
+              <dl class="rfq-summary-list">
+                <div><dt data-i18n="rfqp.sumQty">Quantity</dt><dd data-summary="qty">—</dd></div>
+                <div><dt data-i18n="rfqp.sumLayers">Layers</dt><dd data-summary="layers">—</dd></div>
+                <div><dt data-i18n="rfqp.sumSize">Board size</dt><dd data-summary="size">—</dd></div>
+                <div><dt data-i18n="rfqp.sumThickness">Thickness</dt><dd data-summary="thickness">—</dd></div>
+                <div><dt data-i18n="rfqp.sumFinish">Finish</dt><dd data-summary="finish">—</dd></div>
+                <div><dt data-i18n="rfqp.sumLead">Lead time</dt><dd data-summary="lead">—</dd></div>
+                <div><dt data-i18n="rfqp.sumGerber">Gerber files</dt><dd data-summary="gerber">—</dd></div>
+                <div><dt data-i18n="rfqp.sumEmail">Email</dt><dd data-summary="email">—</dd></div>
+              </dl>
+              <p class="rfq-snapshot-note" data-i18n="rfqp.snapshotNote">This is a live preview. Nothing is sent until you press Request my quote.</p>
+            </section>
+            <section class="rfq-side-help">
+              <span class="rfq-side-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+              <h2 data-i18n="rfqp.helpTitle">Prefer to send a full package?</h2>
+              <p data-i18n="rfqp.helpBody">Use the inquiry form for Gerber files, BOMs and project notes. This quick sheet is enough to start the conversation.</p>
+              <button class="text-link js-quote" type="button" data-service="turnkey">
+                <span data-i18n="rfqp.helpCta">Open the inquiry form</span>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </section>
+          </aside>
+        </div>
+
+        <section class="rfq-success" id="rfqSuccess" aria-labelledby="rfqSuccessTitle" hidden>
+          <span class="rfq-success-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="rfqp.successEyebrow">Request received</span></p>
+          <h2 id="rfqSuccessTitle" data-i18n="rfqp.successTitle">Thank you — your quote request has been received.</h2>
+          <p data-i18n="rfqp.successBody">Our engineers will review your details and reply with DFM feedback and a clear quotation, typically within one business day.</p>
+          <p class="rfq-success-to"><span data-i18n="rfqp.successTo">Reply will go to</span> <strong id="rfqSuccessEmail"></strong></p>
+          <button class="btn btn--primary btn--lg" id="rfqAgain" type="button"><span data-i18n="rfqp.successAnother">Submit another request</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+          <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+        </a>
+        <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Explore" data-i18n-attr="aria-label:footer.explore">
+        <h3 data-i18n="footer.explore">Explore</h3>
+        <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+        <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+        <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+        <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="footer.shipping">Shipping &amp; Delivery</a>
+        <a href="quote.html" data-internal data-base="quote.html" data-i18n="footer.getQuote">Get a Quote</a>
+        <a href="style-cards.html" class="footer-style-link" data-internal data-base="style-cards.html" data-i18n="footer.styleLink">Style directions</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 ROENLYN. All rights reserved.</p>
+      <a href="#top" class="back-top"><span data-i18n="footer.backTop">Back to top</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <!-- QUOTE DIALOG -->
+  <dialog class="quote-dialog" id="quoteDialog" aria-labelledby="quoteTitle">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="quote.eyebrow">RFQ</span></p>
+          <h2 id="quoteTitle" data-i18n="quote.title">Request a quote</h2>
+        </div>
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="Close quote form" data-i18n-attr="aria-label:quote.close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="dialog-step" id="quoteFormView">
+        <p class="dialog-lede" data-i18n="quote.lede">Share a few details and we'll send your request straight to our team.</p>
+        <p class="quote-interest" id="quoteInterest" hidden><span data-i18n="quote.interest">Starting point</span><strong id="quoteInterestValue"></strong></p>
+        <form id="quoteForm" novalidate>
+          <div class="form-error" id="formError" role="alert" hidden></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="quoteName"><span data-i18n="quote.name">Name</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="quoteName" name="name" type="text" autocomplete="name" required aria-describedby="quoteNameError" placeholder="Your name" data-i18n-attr="placeholder:quote.namePlaceholder">
+              <p class="field-error" id="quoteNameError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="quoteEmail"><span data-i18n="quote.email">Work email</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="quoteEmail" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="quoteEmailError" placeholder="you@company.com">
+              <p class="field-error" id="quoteEmailError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="quoteCompany" data-i18n="quote.company">Company (optional)</label>
+              <input id="quoteCompany" name="company" type="text" autocomplete="organization" placeholder="Your company" data-i18n-attr="placeholder:quote.companyPlaceholder">
+            </div>
+            <div class="field">
+              <label for="quoteService"><span data-i18n="quote.service">What do you need?</span> <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="quoteService" name="service" required>
+                  <option value="turnkey" data-i18n="quote.serviceTurnkey">Turnkey PCB assembly</option>
+                  <option value="pcb" data-i18n="quote.servicePcb">PCB fabrication</option>
+                  <option value="smt" data-i18n="quote.serviceSmt">SMT assembly</option>
+                  <option value="box" data-i18n="quote.serviceBox">Testing &amp; box build</option>
+                  <option value="other" data-i18n="quote.serviceOther">Not sure yet</option>
+                </select>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+          </div>
+          <div class="field field--full">
+            <label for="quoteDetails"><span data-i18n="quote.details">Project details</span> <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="quoteDetails" name="details" rows="4" required aria-describedby="quoteDetailsError quoteFileNote" placeholder="Layer count, quantity, timeline, target market…" data-i18n-attr="placeholder:quote.detailsPlaceholder"></textarea>
+            <p class="field-error" id="quoteDetailsError" hidden></p>
+            <p class="file-note" id="quoteFileNote"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="quote.fileNote">Have Gerber or BOM files? Mention them here; we'll reply with the best way to send them.</span></p>
+          </div>
+          <input name="_honey" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <p class="req-note"><span aria-hidden="true">*</span> <span data-i18n="quote.required">Required fields</span></p>
+          <div class="dialog-actions">
+            <button class="btn btn--outline" id="quoteCancel" type="button" data-i18n="quote.cancel">Cancel</button>
+            <button class="btn btn--primary" id="quoteSubmit" type="submit"><span data-i18n="quote.send">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+          <p class="privacy-note" data-i18n="quote.privacy">Your details are sent to our team by email through FormSubmit and recorded in the class inquiry system so we can reply.</p>
+        </form>
+      </div>
+
+      <div class="dialog-step" id="quoteSuccessView" hidden>
+        <div class="review-check" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></div>
+        <h3 id="quoteSuccessTitle" tabindex="-1" data-i18n="quote.sentTitle">Thank you — your inquiry has been received.</h3>
+        <p class="dialog-lede" data-i18n="quote.sentBody">Your request has been sent to our team. We'll reply to your email address.</p>
+        <div class="review-actions">
+          <button class="btn btn--primary" id="quoteDone" type="button" data-i18n="quote.done">Done</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

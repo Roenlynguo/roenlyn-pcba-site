@@ -25,22 +25,27 @@
 | `faq/<slug>.html` | **10 个 FAQ 子页面**：独立 Hero、面包屑、At a glance 快照、4 条详细问答、RFQ checklist、同系列 10 主题侧栏、上一篇/下一篇；共 40 条问答 |
 | `how-it-works.html` | How It Works 下单指南目录：深色 Hero + **可实时搜索全指南的搜索框**（5 个阶段、20 个子章节）+ 5 个阶段入口卡 + Get a Quote CTA |
 | `order-guide/<slug>.html` | **5 个下单指南子页面**：每页 4 个带编号小节（核心说明段 + 详细段 + 3 个实操检查点）、面包屑、同系列侧栏、上一篇/下一篇 |
+| `shipping.html` | **Shipping & Delivery 目录页**：深色 Hero + 发光出口货签（ROENLYN route docket）+ 高对比搜索面板 + 4 个运输主题入口卡 + Get a Quote CTA |
+| `shipping/<slug>.html` | **4 个运输子页面**：Packaging & Protection / Lead Time & Scheduling / Freight & Trade Terms（EXW / FOB 通俗说明）/ Tracking & Delivery Support；每页 4 个带编号小节 + 3 个 takeaway + 顶部/悬浮 BACK 按钮 |
+| `quote.html` | **Get a Quote 单页表单**：数量、层数、尺寸、板厚、表面处理、交期、Gerber 是否就绪、邮箱；带实时 RFQ Snapshot、逐字段校验、双语成功页，提交到原有 FormSubmit + 班级询盘接口 |
 | `style-cards.html` | 三张视觉风格卡与首页预览入口 |
 
-- 点击顶部 `Capabilities / Industries / Quality / Company / How It Works / FAQ` 会打开各自独立的 HTML 页面，当前页导航高亮；移动端菜单与页脚也都有 `How It Works` 链接。首页仍保留 `#process` 四步概览区块。
+- 点击顶部 `Capabilities / Industries / Quality / Company / How It Works / Shipping / FAQ` 会打开各自独立的 HTML 页面，当前页导航高亮；右上角 `Get a quote` 及移动端菜单 CTA 直达 `quote.html`；移动端菜单与页脚也都有 `Shipping & Delivery` 和 `Get a Quote` 链接。首页仍保留 `#process` 四步概览区块。
 - 首页 `Go deeper` 的 5 张入口卡也会带着主题与语言跳到对应页面；Logo 返回首页。
 - 所有页面都支持 `?theme=precision|signal|paper&lang=en|es`；主题、语言分别保存在 `localStorage` 的 `roenlyn-theme`、`roenlyn-lang`，翻页时自动带入链接。
 
 ## 内容规模
 
 - 站内可见文字约 17,100 字符（首页）/ 11,800（Capabilities）/ 11,200（Industries）/ 11,200（Quality）/ 8,000（Company）/ 12,000（FAQ），相比上一版每个内页约翻倍。
-- EN / ES 各 **1030 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
+- EN / ES 各 **1266 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
 - 能力：6 项服务卡、12 组 Fab / Assembly 技术参数、3 种生产阶段。
 - 行业：3 个主行业深度卡 + 8 个行业简报 + 4 个工程难题与解法。
 - 质量：4 个质量数字、6 个检测环节、6 项标准、4 类可追溯记录。
 - 公司：6 个规模数字、4 个厂内功能区、4 条工作原则。
 - FAQ：**目录页 → 10 个独立子页面**。10 个主题：PCB Fabrication、Materials & Surface Finishes、SMT Assembly、Through-Hole & Conformal Coating、Component Sourcing & Box Build、Files Gerber & DFM、Quotes Pricing & Lead Time、Prototype to Volume Production、Testing Inspection & Quality、Shipping Compliance & Support。每个子页 4 条问答 + 3 个速览要点 + 4 项 RFQ 清单。
 - How It Works / 下单指南：**目录页（带搜索）→ 5 个独立子页面**，每个子页再细分 4 个小节，共 20 节。5 个阶段：Start Your Inquiry、Prepare Your Files、Quote & Confirmation、Production & Quality、Shipping & Support。
+- Shipping & Delivery：**目录页（带搜索）→ 4 个独立子页面**，每页 4 个小节，共 16 节。4 个主题：Packaging & Protection、Lead Time & Scheduling、Freight & Trade Terms、Tracking & Delivery Support。
+- Get a Quote：8 个必填字段 + 实时摘要侧栏 + 双语校验/成功态；不确定的规格统一写“以报价单为准 / confirmed in the quotation”。
 
 ## 品牌与联系信息
 
@@ -66,6 +71,9 @@ quality.html            Quality 深度页
 company.html            Company 深度页
 faq.html                Frequently Asked Questions 深度页
 how-it-works.html       How It Works 下单指南目录页（搜索 + 5 个阶段入口）
+shipping.html           Shipping & Delivery 目录页（搜索 + 4 个主题入口）
+shipping/               4 个运输主题独立页（每页 4 个小节，共 16 节）
+quote.html              Get a Quote 单页报价表单
 faq/                    10 个 FAQ 主题独立页（每个主题一页，各 4 条问答）
 order-guide/            5 个下单指南独立页（每页 4 个细化小节，共 20 节）
 style-cards.html        三张风格卡 + 预览入口
@@ -73,7 +81,10 @@ styles.css              全站样式、三套主题与原有内容组件（约 9
 kb-pages.css            FAQ / How It Works 共享的深色 Hero、FAQ 问答卡、侧栏基础样式
 kb-directory.css        目录卡、FAQ 子页、指南子页、搜索框与结果面板的专用样式
 order-search.js         下单指南本地搜索：内置 25 条中英索引（5 阶段 + 20 小节），实时筛选并跳转到对应独立页/小节
-app.js                  EN/ES 字典（各 1030 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
+shipping-quote.css      Shipping 目录/子页与 Get a Quote 页面专用样式（出口货签、RFQ 表单、摘要卡、成功态）
+shipping-search.js      Shipping 本地搜索：内置 20 条中英索引（4 主题 + 16 小节）
+quote-page.js           Get a Quote 页校验、实时摘要与双通道提交（FormSubmit + 班级询盘接口）
+app.js                  EN/ES 字典（各 1266 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单
 assets/                 产品板卡、工厂照片、Logo（新增 logo-mark.svg）、风格预览图
 previews/               最新预览截图（三主题首页、五个内页、风格卡页面、移动端、Logo 展示）
 README.md
@@ -83,10 +94,10 @@ README.md
 
 使用 Playwright 驱动 Chrome 158 Headless 实测（2026-12-23）：
 
-- 1440px 桌面、1030px 平板、390×844 移动端：所有页面无横向溢出，新增多列卡片、参数面板、数字带均自适应。
+- 1440px 桌面、1024px 平板、390×844 移动端：所有页面无横向溢出，新增多列卡片、参数面板、数字带均自适应。
 - 逐页点击 5 个导航链接，路径、标题、当前导航高亮均正确；主题与语言参数随链接传递。
 - 首页 Go deeper 卡片、页脚 `How we work` 锚点、品牌 Logo 回首页均可用。
-- EN ↔ ES 切换后原内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则）与知识库新增内容均翻译；EN/ES 各 1030 个字典键数量一致、一一对应。
+- EN ↔ ES 切换后原内容（例如 Capabilities 参数、Industries 八行业、Quality 检测环节、Company 原则）与知识库新增内容均翻译；EN/ES 各 1266 个字典键数量一致、一一对应。
 - 询价弹窗：空提交与非法邮箱校验；合法提交同时向 FormSubmit 与班级系统各发一次 `POST`，两个载荷的字段、`source=郭椿娥` 均正确；发送中按钮禁用并显示 Sending…；任一成功切换致谢视图、清空表单、不跳页；两处都失败时显示提示、恢复按钮、保留输入；蜜罐有值时不发请求；Esc 在发送中不会误关弹窗；关闭后重开恢复干净表单。
 - EN / ES：英文与西语的服务名、按钮、成功与失败文案同步；390×844 移动端无横向溢出。
 - 六个业务页均有同一弹窗结构、`_honey` 与 `quoteSuccessView`，加载与开关无 JS 报错；`style-cards.html` 正常加载。
@@ -98,9 +109,12 @@ README.md
 - **10 个 FAQ 子页**：全部 HTTP 200，均 4 条问答 + 3 个快览要点 + 4 项 RFQ 清单；上一篇/下一篇跳相邻独立页；面包屑可回 `faq.html`；侧栏当前主题高亮；Spanish 切换后标题/问题/答案全部翻译。
 - **How It Works 目录页**：H1 `How It Works`，顶部搜索框始终可见；5 张阶段卡分别指向 `order-guide/<slug>.html`（带查询参数）。搜索实测：`gerber` 5 条、`BOM` 8 条、`shipping` 7 条、`prototype` 2 条、`dfm` 5 条、无结果词显示 no-match 文案；点击首个 `Gerber` 结果跳到 `order-guide/prepare-files.html?...&theme=precision&lang=en#gerber-drill` 并高亮目标小节；按 Enter 也可跳第一条结果。Spanish 搜索 `envío` 返回 8 条。
 - **5 个下单指南子页**：全部 HTTP 200；每页独立 Hero + 3 个 takeaway + 4 个细分小节（小节号 1.1–5.4，每节 lead + detail + 3 个检查点）；侧栏 5 阶段、上下篇、面包屑均为真实页面跳转。
-- `?theme=precision|signal|paper&lang=en|es` 三套主题、英/西双语正常；EN/ES 各 1030 个键完全一致、无缺失 key、无重复 ID、无断裂本地链接。
+- **Shipping & Delivery 目录页**：H1 `Shipping & Delivery`；出口货签视觉（ROENLYN / ROUTE 04 / PACK–TRANSIT–DELIVER / ESD–EXPORT / EXW–FOB / barcode）；高对比搜索面板实测 `packaging` 6 条、`EXW` 4 条、`FOB` 4 条、`ESD` 3 条、`tracking` 5 条、`lead time` 5 条；点 `FOB` 热门词出 4 条，点结果跳到 `shipping/freight-trade-terms.html#fob` 并高亮；Spanish `Seguimiento` 5 条。
+- **4 个 Shipping 子页**：全部 HTTP 200；每页独立 Hero + 3 个 takeaway + 4 个带编号小节 + 3 个检查点；左侧 4 主题导航、上一篇/下一篇、顶部与悬浮 BACK 按钮均可跳转并保留主题/语言。
+- **Get a Quote**：8 个必填字段（数量、层数、尺寸、板厚、表面处理、交期、Gerber、邮箱）全部存在；空表单提交显示 8 个字段错误并把焦点放到第一个错误字段，输入时对应错误即时消失；填写后右侧 RFQ Snapshot 实时更新为 `100 pcs / 4 / 80 × 60 mm / 1.6 mm / ENIG / Standard — as quoted / Yes, ready now / buyer@example.com`；mock 双通道提交成功，显示成功页并把邮箱回填到 `Reply will go to`；点击 `Submit another request` 重置表单与摘要。
+- `?theme=precision|signal|paper&lang=en|es` 三套主题、英/西双语正常；EN/ES 各 1266 个键完全一致、无缺失 key、无重复 ID、无断裂本地链接。
 - **子页 BACK 按钮**：15 个子页 Hero 左上角都有返回按钮；FAQ 子页采用更大、更高对比的奶白底金边 `← BACK · ALL FAQS`，并在右下角额外提供滚动时始终可见的浮动 BACK 按钮；指南子页顶部为金色 `← BACK · ORDER GUIDE`，右下角同样有奶白底金边浮动 `← BACK · ORDER GUIDE`。ES：`← VOLVER · TODAS LAS PREGUNTAS` / `← VOLVER · GUÍA DE PEDIDOS`。点击分别回到 `faq.html` / `how-it-works.html` 并保留主题、语言参数；390 / 320 宽可见且不溢出。
-- 390 / 768 / 1030 / 1280 / 1440 宽度目录页与子页均无横向溢出；额外实测 320 / 360 手机宽度无溢出；无 JS 报错；顶部 6 个导航项在 961–1440 宽度的英/西界面都不溢出。
+- 390 / 768 / 1024 / 1280 / 1440 宽度目录页与子页均无横向溢出；额外实测 320 / 360 手机宽度无溢出；无 JS 报错；顶部 7 个导航项在 961–1440 宽度的英/西界面都不溢出。
 
 ## 后续修改提示
 
