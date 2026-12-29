@@ -111,7 +111,7 @@
     </nav>
   </header>
 
-          <main id="main">
+            <main id="main">
     <section class="how-hero ind-banner" aria-labelledby="indTitle">
       <div class="ind-banner-media" aria-hidden="true">
         <img src="../assets/factory-lab.webp" alt="" loading="eager" decoding="async">
@@ -149,6 +149,12 @@
 
     <section class="ind-detail-main">
       <div class="container">
+        <div class="ind-metrics" role="list" aria-label="Industry snapshot" data-i18n-attr="aria-label:ind.snapshotAria">
+            <div class="ind-metric" role="listitem"><strong data-i18n="ind.iot-smart-devices.stat1.v">75 µm</strong><span data-i18n="ind.iot-smart-devices.stat1.l">microvias</span></div>
+            <div class="ind-metric" role="listitem"><strong data-i18n="ind.iot-smart-devices.stat2.v">01005</strong><span data-i18n="ind.iot-smart-devices.stat2.l">passives</span></div>
+            <div class="ind-metric" role="listitem"><strong data-i18n="ind.iot-smart-devices.stat3.v">±5%</strong><span data-i18n="ind.iot-smart-devices.stat3.l">RF impedance</span></div>
+            <div class="ind-metric" role="listitem"><strong data-i18n="ind.iot-smart-devices.stat4.v">9</strong><span data-i18n="ind.iot-smart-devices.stat4.l">SMT lines</span></div>
+        </div>
         <section class="ind-part" id="boards" aria-labelledby="iot-smart-devices-boards-title">
           <div class="ind-part-head">
             <span class="ind-part-num" aria-hidden="true">01</span>
@@ -175,6 +181,21 @@
                 <h3 data-i18n="ind.iot-smart-devices.s1.c3.t">Mixed assembly and test</h3>
                 <p data-i18n="ind.iot-smart-devices.s1.c3.d">01005 passives, BGA/QFN and connectors on the same board, with AOI, X-ray and electrical test options.</p>
               </article>
+          </div>
+          <div class="ind-application-band">
+            <p class="ind-application-label" data-i18n="ind.appsLabel">Typical applications</p>
+            <ul class="ind-application-list" role="list">
+              <li data-i18n="ind.iot-smart-devices.app1">Cellular gateways</li>
+              <li data-i18n="ind.iot-smart-devices.app2">Wi-Fi/BLE sensors</li>
+              <li data-i18n="ind.iot-smart-devices.app3">Smart-home hubs</li>
+              <li data-i18n="ind.iot-smart-devices.app4">Wearable and portable devices</li>
+              <li data-i18n="ind.iot-smart-devices.app5">Asset trackers</li>
+              <li data-i18n="ind.iot-smart-devices.app6">Wireless meters</li>
+              <li data-i18n="ind.iot-smart-devices.app7">Touch panels</li>
+              <li data-i18n="ind.iot-smart-devices.app8">Appliance controllers</li>
+              <li data-i18n="ind.iot-smart-devices.app9">Security sensors</li>
+              <li data-i18n="ind.iot-smart-devices.app10">Audio and voice devices</li>
+            </ul>
           </div>
         </section>
         <section class="ind-part" id="priorities" aria-labelledby="iot-smart-devices-priorities-title">
@@ -203,7 +224,23 @@
                 <h3 data-i18n="ind.iot-smart-devices.s2.c3.t">Small-form-factor assembly</h3>
                 <p data-i18n="ind.iot-smart-devices.s2.c3.d">Fine-pitch parts, shielding provisions and compact panelization are planned around the enclosure and test plan.</p>
               </article>
+              <article class="ind-analysis-card">
+                <span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+                <h3 data-i18n="ind.iot-smart-devices.s2.c4.t">Power budget and battery life</h3>
+                <p data-i18n="ind.iot-smart-devices.s2.c4.d">Low-power rails and battery paths get clean placement, decoupling and test access so the product can hit its power target.</p>
+              </article>
+              <article class="ind-analysis-card">
+                <span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span>
+                <h3 data-i18n="ind.iot-smart-devices.s2.c5.t">Design for test and debug</h3>
+                <p data-i18n="ind.iot-smart-devices.s2.c5.d">Test points, serial or debug headers and programming access are included so firmware and production test can reach the board.</p>
+              </article>
+              <article class="ind-analysis-card">
+                <span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                <h3 data-i18n="ind.iot-smart-devices.s2.c6.t">Certification-ready documentation</h3>
+                <p data-i18n="ind.iot-smart-devices.s2.c6.d">Material declarations, stack-up details and inspection records are available to support certification and customer reviews.</p>
+              </article>
           </div>
+
         </section>
         <section class="ind-part" id="capabilities" aria-labelledby="iot-smart-devices-capabilities-title">
           <div class="ind-part-head">
@@ -228,6 +265,81 @@
             </figure>
           </div>
         </section>
+        <section class="ind-part" id="specs" aria-labelledby="iot-smart-devices-specs-title">
+          <div class="ind-part-head">
+            <span class="ind-part-num" aria-hidden="true">04</span>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.specsKicker">Build envelope</span></p>
+              <h2 id="iot-smart-devices-specs-title" data-i18n="ind.specsTitle">Specification snapshot</h2>
+              <p class="ind-part-lead" data-i18n="ind.specsLead">The working envelope for this industry before we confirm the exact stack-up and test plan in DFM.</p>
+              <p class="ind-part-detail" data-i18n="ind.specsDetail">Use these figures as a starting point, not a substitute for engineering review. Your quotation and approved stack-up remain the controlling documents.</p>
+            </div>
+          </div>
+          <dl class="ind-spec-list">
+                <div><dt data-i18n="ind.iot-smart-devices.spec1.l">Layers</dt><dd data-i18n="ind.iot-smart-devices.spec1.v">2–32, HDI to 75 µm microvias</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec2.l">Copper</dt><dd data-i18n="ind.iot-smart-devices.spec2.v">1–12 oz, power-stage dependent</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec3.l">Materials</dt><dd data-i18n="ind.iot-smart-devices.spec3.v">FR-4, high-Tg, polyimide, Rogers hybrid, metal-core</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec4.l">Impedance</dt><dd data-i18n="ind.iot-smart-devices.spec4.v">RF and high-speed controlled to ±5%</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec5.l">Surface finish</dt><dd data-i18n="ind.iot-smart-devices.spec5.v">ENIG, HASL, OSP, immersion silver/tin, hard gold</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec6.l">Assembly</dt><dd data-i18n="ind.iot-smart-devices.spec6.v">01005, BGA, QFN, PoP, shielding and through-hole</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec7.l">Inspection</dt><dd data-i18n="ind.iot-smart-devices.spec7.v">3D SPI, 100% AOI, X-ray, flying probe/ICT</dd></div>
+                <div><dt data-i18n="ind.iot-smart-devices.spec8.l">Testing and records</dt><dd data-i18n="ind.iot-smart-devices.spec8.v">RF/functional test where agreed, serialization, test logs</dd></div>
+          </dl>
+        </section>
+
+        <section class="ind-part" id="process" aria-labelledby="iot-smart-devices-process-title">
+          <div class="ind-part-head">
+            <span class="ind-part-num" aria-hidden="true">05</span>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.processKicker">How the build runs</span></p>
+              <h2 id="iot-smart-devices-process-title" data-i18n="ind.processTitle">A controlled path from file to floor</h2>
+              <p class="ind-part-lead" data-i18n="ind.processLead">Each stage has an owner, a check and a record. Here is what happens after you approve the build.</p>
+            </div>
+          </div>
+          <ol class="ind-process-grid" role="list">
+              <li class="ind-process-step"><span class="ind-process-num" aria-hidden="true">01</span><h3 data-i18n="ind.process1.t">DFM and stack-up review</h3><p data-i18n="ind.process1.b">We check the Gerber, drill, BOM and assembly data for manufacturability, then confirm the stack-up, finish and test plan.</p></li>
+              <li class="ind-process-step"><span class="ind-process-num" aria-hidden="true">02</span><h3 data-i18n="ind.process2.t">Prototype and pilot build</h3><p data-i18n="ind.process2.b">A first build proves the design, process and fit before volume. Any changes are captured as a new revision.</p></li>
+              <li class="ind-process-step"><span class="ind-process-num" aria-hidden="true">03</span><h3 data-i18n="ind.process3.t">Fabrication and incoming inspection</h3><p data-i18n="ind.process3.b">Bare boards are produced to the approved stack-up and checked for dimensions, solderability and finish before assembly.</p></li>
+              <li class="ind-process-step"><span class="ind-process-num" aria-hidden="true">04</span><h3 data-i18n="ind.process4.t">SMT, through-hole and protection</h3><p data-i18n="ind.process4.b">Inline SPI, placement, reflow, AOI, selective or wave soldering and conformal coating where specified.</p></li>
+              <li class="ind-process-step"><span class="ind-process-num" aria-hidden="true">05</span><h3 data-i18n="ind.process5.t">Test, trace and pack</h3><p data-i18n="ind.process5.b">X-ray, flying probe or ICT, functional test where agreed, then serialization, records and export packing.</p></li>
+          </ol>
+        </section>
+
+        <section class="ind-part" id="standards" aria-labelledby="iot-smart-devices-standards-title">
+          <div class="ind-part-head">
+            <span class="ind-part-num" aria-hidden="true">06</span>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.standardsKicker">Standards and records</span></p>
+              <h2 id="iot-smart-devices-standards-title" data-i18n="ind.standardsTitle">Evidence your quality team can audit.</h2>
+              <p class="ind-part-lead" data-i18n="ind.standardsLead">We match the inspection and documentation package to the product and the program.</p>
+            </div>
+          </div>
+          <div class="ind-analysis-grid ind-analysis-grid--two">
+              <article class="ind-analysis-card"><span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span><h3 data-i18n="ind.standards1.t">IPC Class 2/3</h3><p data-i18n="ind.standards1.b">Workmanship and acceptability reviewed against IPC-A-600, IPC-6012, IPC-A-610 and J-STD-001 for the build class agreed.</p></article>
+              <article class="ind-analysis-card"><span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span><h3 data-i18n="ind.standards2.t">Inspection chain</h3><p data-i18n="ind.standards2.b">3D SPI, 100% AOI, X-ray sampling, flying probe, ICT and functional test matched to the product.</p></article>
+              <article class="ind-analysis-card"><span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span><h3 data-i18n="ind.standards3.t">Materials and declarations</h3><p data-i18n="ind.standards3.b">Finish, laminate and material declarations available for the approved stack-up and assembly.</p></article>
+              <article class="ind-analysis-card"><span class="ind-analysis-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span><h3 data-i18n="ind.standards4.t">Traceability and test records</h3><p data-i18n="ind.standards4.b">Lot traceability, serialization where agreed, first-article or inspection records and electrical test logs.</p></article>
+          </div>
+        </section>
+
+        <section class="ind-part" id="faq" aria-labelledby="iot-smart-devices-faq-title">
+          <div class="ind-part-head">
+            <span class="ind-part-num" aria-hidden="true">07</span>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.faqKicker">Common questions</span></p>
+              <h2 id="iot-smart-devices-faq-title" data-i18n="ind.faqTitle">What buyers ask before they commit.</h2>
+              <p class="ind-part-lead" data-i18n="ind.faqLead">Straight answers to the questions that come up most in industrial and connected-product reviews.</p>
+            </div>
+          </div>
+          <div class="ind-faq-grid">
+              <article class="ind-faq-item" id="faq-1"><span class="ind-faq-num" aria-hidden="true">Q1</span><h3 data-i18n="ind.iot-smart-devices.faq1.q">Which IoT and smart-device boards do you build?</h3><p data-i18n="ind.iot-smart-devices.faq1.a">Cellular and Wi-Fi/BLE gateways, sensor nodes, smart-home hubs, wall panels, appliance controllers, wireless meters, asset trackers and compact controller boards.</p></article>
+              <article class="ind-faq-item" id="faq-2"><span class="ind-faq-num" aria-hidden="true">Q2</span><h3 data-i18n="ind.iot-smart-devices.faq2.q">Can you handle RF and antenna constraints?</h3><p data-i18n="ind.iot-smart-devices.faq2.a">Yes. Share the antenna keep-out, impedance target and stack-up constraints. We review placement, ground continuity and controlled impedance during DFM and confirm the stack-up before fabrication.</p></article>
+              <article class="ind-faq-item" id="faq-3"><span class="ind-faq-num" aria-hidden="true">Q3</span><h3 data-i18n="ind.iot-smart-devices.faq3.q">Do you support prototypes and volume?</h3><p data-i18n="ind.iot-smart-devices.faq3.a">Yes. We support quick-turn prototypes, pilot builds and repeat production on the same process, with engineering contacts and revision control across the transition.</p></article>
+              <article class="ind-faq-item" id="faq-4"><span class="ind-faq-num" aria-hidden="true">Q4</span><h3 data-i18n="ind.iot-smart-devices.faq4.q">What assembly and test options fit compact IoT boards?</h3><p data-i18n="ind.iot-smart-devices.faq4.a">Fine-pitch SMT down to 01005 passives and BGA/QFN, through-hole, conformal coating, 3D SPI, 100% AOI, X-ray sampling, flying probe, ICT and functional test where agreed.</p></article>
+              <article class="ind-faq-item" id="faq-5"><span class="ind-faq-num" aria-hidden="true">Q5</span><h3 data-i18n="ind.iot-smart-devices.faq5.q">Can you help with certification samples and documentation?</h3><p data-i18n="ind.iot-smart-devices.faq5.a">We can build samples for firmware, enclosure and certification testing and provide available material declarations, inspection records and test logs. Confirm the document package you need in your RFQ.</p></article>
+          </div>
+        </section>
+
       </div>
     </section>
     <section class="cta-band faq-closing ind-closing" id="contact" aria-labelledby="indCtaTitle">
