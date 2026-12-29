@@ -29,8 +29,8 @@
   <link rel="stylesheet" href="../styles.css?v=8">
   <link rel="stylesheet" href="../kb-pages.css?v=1">
   <link rel="stylesheet" href="../kb-directory.css?v=4">
-  <script src="../app.js?v=16" defer></script>
-  <link rel="stylesheet" href="../guides-blog.css?v=4">
+  <script src="../app.js?v=17" defer></script>
+  <link rel="stylesheet" href="../guides-blog.css?v=5">
 </head>
 <body data-page="blog-article" data-meta-key="bl.stack-up-decisions.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,7 +114,7 @@
     </nav>
   </header>
 
-                <main id="main">
+                  <main id="main">
     <article class="bl-post">
       <header class="bl-post-head" aria-labelledby="blArticleTitle">
         <div class="container bl-post-head-inner">
@@ -135,18 +135,73 @@
           <div class="bl-post-meta">
             <span class="bl-category" data-i18n="bl.stack-up-decisions.category">Design &amp; DFM</span>
             <span><span data-i18n="bl.posted">Posted</span> <time datetime="2026-12-18" data-i18n="bl.stack-up-decisions.dateDisplay">Dec 18, 2026</time></span>
-            <span data-i18n="bl.stack-up-decisions.readTime">7 min read</span>
+            <span><span data-i18n="bl.lastUpdated">Last Updated</span> <time datetime="2026-12-18" data-i18n="bl.stack-up-decisions.dateDisplay">Dec 18, 2026</time></span>
+            <span><span data-i18n="bl.writer">Writer</span> <strong data-i18n="bl.authorName">ROENLYN Engineering Team</strong></span>
           </div>
         </div>
       </header>
 
-      <figure class="bl-post-cover">
-        <div class="container">
-          <img src="../assets/board-blue.webp" alt="Blue power control circuit board with connectors and power components" loading="eager" decoding="async" data-i18n-attr="alt:bl.stack-up-decisions.coverAlt">
-        </div>
-      </figure>
-
       <div class="container bl-post-body">
+        <nav class="bl-toc-box" aria-labelledby="blTocTitle">
+          <p class="bl-toc-title" id="blTocTitle" data-i18n="bl.tocTitle">Table of Contents</p>
+          <ol>
+            <li><a href="#at-a-glance" data-i18n="bl.stack-up-decisions.glanceTitle">Two four-layer stacks at a glance</a></li>
+            <li><a href="#lab-vs-line" data-i18n="bl.stack-up-decisions.s1.title">A prototype is a question, not a verdict</a></li>
+            <li><a href="#return-path" data-i18n="bl.stack-up-decisions.s2.title">The return path is the hidden circuit</a></li>
+            <li><a href="#cost-of-cheap" data-i18n="bl.stack-up-decisions.s3.title">Cheap is expensive when it happens twice</a></li>
+            <li><a href="#what-to-freeze" data-i18n="bl.stack-up-decisions.s4.title">What to freeze before you press Send</a></li>
+            <li><a href="#production-definition" data-i18n="bl.stack-up-decisions.s5.title">Turn the prototype into a production definition</a></li>
+            <li><a href="#faq" data-i18n="bl.faqTitle">FAQ</a></li>
+          </ol>
+        </nav>
+
+        <section class="bl-post-section bl-glance-section" id="at-a-glance">
+          <p class="bl-post-section-kicker" data-i18n="bl.glanceEyebrow">At a glance</p>
+          <h2 data-i18n="bl.stack-up-decisions.glanceTitle">Two four-layer stacks at a glance</h2>
+          <p class="bl-glance-intro" data-i18n="bl.stack-up-decisions.glanceIntro">Use this table to narrow the stack-up decision before reading the detailed trade-offs.</p>
+          <figure class="bl-glance-figure">
+            <img src="../assets/board-blue.webp" alt="Blue power control circuit board with connectors and power components" loading="eager" decoding="async" data-i18n-attr="alt:bl.stack-up-decisions.coverAlt">
+          </figure>
+          <div class="bl-table-wrap">
+            <table class="bl-compare-table">
+              <thead>
+                <tr>
+                <th scope="col" data-i18n="bl.stack-up-decisions.glance.c1">Factor</th>
+                <th scope="col" data-i18n="bl.stack-up-decisions.glance.c2">Option A</th>
+                <th scope="col" data-i18n="bl.stack-up-decisions.glance.c3">Option B</th>
+                </tr>
+              </thead>
+              <tbody>
+              <tr>
+                <th scope="row" data-i18n="bl.stack-up-decisions.glance.r1.c1">Layer order</th>
+                <td data-i18n="bl.stack-up-decisions.glance.r1.c2">SIG / GND / PWR / SIG</td>
+                <td data-i18n="bl.stack-up-decisions.glance.r1.c3">GND / SIG / SIG / PWR</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.stack-up-decisions.glance.r2.c1">Reference plane</th>
+                <td data-i18n="bl.stack-up-decisions.glance.r2.c2">L2 ground under L1 signal</td>
+                <td data-i18n="bl.stack-up-decisions.glance.r2.c3">Ground on L1 and L4, internal signals shielded</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.stack-up-decisions.glance.r3.c1">Return path</th>
+                <td data-i18n="bl.stack-up-decisions.glance.r3.c2">Top-layer fast routes stay close to L2</td>
+                <td data-i18n="bl.stack-up-decisions.glance.r3.c3">Internal routes have an unbroken reference</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.stack-up-decisions.glance.r4.c1">Best for</th>
+                <td data-i18n="bl.stack-up-decisions.glance.r4.c2">Mixed-speed control and IO boards with power on L3</td>
+                <td data-i18n="bl.stack-up-decisions.glance.r4.c3">Dense digital boards with long internal buses</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.stack-up-decisions.glance.r5.c1">Watch</th>
+                <td data-i18n="bl.stack-up-decisions.glance.r5.c2">L4 slower signals and connector fan-out</td>
+                <td data-i18n="bl.stack-up-decisions.glance.r5.c3">Coupling between L2 and L3, and return-via placement</td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
           <section class="bl-post-section" id="lab-vs-line">
             <p class="bl-post-section-kicker" data-i18n="bl.stack-up-decisions.s1.kicker">01 · The gap</p>
             <h2 data-i18n="bl.stack-up-decisions.s1.title">A prototype is a question, not a verdict</h2>
@@ -197,6 +252,55 @@
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s5.b3">Keep a change log that links every revision to a test result.</span></li>
             </ul>
           </section>
+
+        <section class="bl-post-section bl-faq-section" id="faq" aria-labelledby="blFaqTitle">
+          <h2 id="blFaqTitle" data-i18n="bl.faqTitle">FAQ</h2>
+          <div class="bl-faq-list">
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.stack-up-decisions.faq1.q">Does a working prototype mean the stack-up is ready for production?</h3>
+              <p data-i18n="bl.stack-up-decisions.faq1.a">No. A working board proves one set of conditions. Production readiness means the stack-up, return paths, finish and test plan have been frozen and documented.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.stack-up-decisions.faq2.q">Can I change the finish after the prototype passes?</h3>
+              <p data-i18n="bl.stack-up-decisions.faq2.a">Yes, but treat it as a design change. A new finish can change assembly yield, shelf life and contact performance, so update the drawing, the BOM notes and the test plan.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.stack-up-decisions.faq3.q">When do I need controlled impedance?</h3>
+              <p data-i18n="bl.stack-up-decisions.faq3.a">When a signal’s edges or frequency are fast enough that trace geometry changes its behaviour. State the target and tolerance on the fabrication drawing so the manufacturer can build to it.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.stack-up-decisions.faq4.q">Why does a split ground plane matter on a four-layer board?</h3>
+              <p data-i18n="bl.stack-up-decisions.faq4.a">A fast signal returns through the nearest reference plane. If that plane is split, the return current detours, the loop area grows and emissions or crosstalk can increase.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.stack-up-decisions.faq5.q">Should I freeze the BOM before the first prototype?</h3>
+              <p data-i18n="bl.stack-up-decisions.faq5.a">Freeze the parts that define the electrical and mechanical behaviour. Allow known alternates only if their footprint, thermal and firmware impact has been reviewed.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.stack-up-decisions.faq6.q">What is the minimum release package for fabrication?</h3>
+              <p data-i18n="bl.stack-up-decisions.faq6.a">One coherent revision of Gerber, drill, stack-up, fabrication notes and any impedance requirements. Add BOM, centroid and assembly notes when the same build also covers assembly.</p>
+            </article>
+          </div>
+        </section>
+
+        <aside class="bl-recommended" aria-label="Recommended article" data-i18n-attr="aria-label:bl.recommended">
+          <p class="bl-recommended-label" data-i18n="bl.recommended">Recommended article</p>
+          <a href="prototype-to-volume.html" data-internal data-base="prototype-to-volume.html">
+            <strong data-i18n="bl.prototype-to-volume.title">Prototype to Volume: Five Things That Change When Boards Leave the Lab</strong>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </aside>
+
+        <section class="bl-author-box" aria-labelledby="blAuthorTitle">
+          <span class="bl-author-avatar" aria-hidden="true">R</span>
+          <div>
+            <p class="bl-author-kicker" data-i18n="bl.authorHeading">About the Author</p>
+            <h2 id="blAuthorTitle" data-i18n="bl.authorName">ROENLYN Engineering Team</h2>
+            <p class="bl-author-role" data-i18n="bl.authorRole">PCB fabrication, assembly and DFM support</p>
+            <p class="bl-author-bio" data-i18n="bl.authorBio">The ROENLYN engineering team works with hardware teams from prototype to repeat production. We review stack-ups, design files, sourcing and test coverage before a build, then turn the approved configuration into a controlled release package.</p>
+          </div>
+        </section>
+
         <section class="article-end bl-post-end" aria-labelledby="blEndTitle">
           <div class="article-end-copy">
             <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.stack-up-decisions.endEyebrow">Have a stack-up question?</span></p>

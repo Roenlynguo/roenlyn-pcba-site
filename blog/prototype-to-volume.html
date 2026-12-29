@@ -29,8 +29,8 @@
   <link rel="stylesheet" href="../styles.css?v=8">
   <link rel="stylesheet" href="../kb-pages.css?v=1">
   <link rel="stylesheet" href="../kb-directory.css?v=4">
-  <script src="../app.js?v=16" defer></script>
-  <link rel="stylesheet" href="../guides-blog.css?v=4">
+  <script src="../app.js?v=17" defer></script>
+  <link rel="stylesheet" href="../guides-blog.css?v=5">
 </head>
 <body data-page="blog-article" data-meta-key="bl.prototype-to-volume.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,7 +114,7 @@
     </nav>
   </header>
 
-                <main id="main">
+                  <main id="main">
     <article class="bl-post">
       <header class="bl-post-head" aria-labelledby="blArticleTitle">
         <div class="container bl-post-head-inner">
@@ -135,18 +135,78 @@
           <div class="bl-post-meta">
             <span class="bl-category" data-i18n="bl.prototype-to-volume.category">Manufacturing</span>
             <span><span data-i18n="bl.posted">Posted</span> <time datetime="2026-12-12" data-i18n="bl.prototype-to-volume.dateDisplay">Dec 12, 2026</time></span>
-            <span data-i18n="bl.prototype-to-volume.readTime">8 min read</span>
+            <span><span data-i18n="bl.lastUpdated">Last Updated</span> <time datetime="2026-12-12" data-i18n="bl.prototype-to-volume.dateDisplay">Dec 12, 2026</time></span>
+            <span><span data-i18n="bl.writer">Writer</span> <strong data-i18n="bl.authorName">ROENLYN Engineering Team</strong></span>
           </div>
         </div>
       </header>
 
-      <figure class="bl-post-cover">
-        <div class="container">
-          <img src="../assets/factory-line.webp" alt="ROENLYN surface-mount production line with pick-and-place machines" loading="eager" decoding="async" data-i18n-attr="alt:bl.prototype-to-volume.coverAlt">
-        </div>
-      </figure>
-
       <div class="container bl-post-body">
+        <nav class="bl-toc-box" aria-labelledby="blTocTitle">
+          <p class="bl-toc-title" id="blTocTitle" data-i18n="bl.tocTitle">Table of Contents</p>
+          <ol>
+            <li><a href="#at-a-glance" data-i18n="bl.prototype-to-volume.glanceTitle">Prototype vs volume at a glance</a></li>
+            <li><a href="#repeatability" data-i18n="bl.prototype-to-volume.s1.title">The question changes from function to repeatability</a></li>
+            <li><a href="#panelization" data-i18n="bl.prototype-to-volume.s2.title">Panelization changes the design without changing the schematic</a></li>
+            <li><a href="#sourcing-alternates" data-i18n="bl.prototype-to-volume.s3.title">Sourcing and alternates are part of the product</a></li>
+            <li><a href="#test-definition" data-i18n="bl.prototype-to-volume.s4.title">Test has to be designed, not discovered at the end</a></li>
+            <li><a href="#documentation" data-i18n="bl.prototype-to-volume.s5.title">Documentation is the product's memory</a></li>
+            <li><a href="#faq" data-i18n="bl.faqTitle">FAQ</a></li>
+          </ol>
+        </nav>
+
+        <section class="bl-post-section bl-glance-section" id="at-a-glance">
+          <p class="bl-post-section-kicker" data-i18n="bl.glanceEyebrow">At a glance</p>
+          <h2 data-i18n="bl.prototype-to-volume.glanceTitle">Prototype vs volume at a glance</h2>
+          <p class="bl-glance-intro" data-i18n="bl.prototype-to-volume.glanceIntro">The process changes long before the quantity does. Compare the two builds before you lock the volume order.</p>
+          <figure class="bl-glance-figure">
+            <img src="../assets/factory-line.webp" alt="ROENLYN surface-mount production line with pick-and-place machines" loading="eager" decoding="async" data-i18n-attr="alt:bl.prototype-to-volume.coverAlt">
+          </figure>
+          <div class="bl-table-wrap">
+            <table class="bl-compare-table">
+              <thead>
+                <tr>
+                <th scope="col" data-i18n="bl.prototype-to-volume.glance.c1">Factor</th>
+                <th scope="col" data-i18n="bl.prototype-to-volume.glance.c2">Prototype build</th>
+                <th scope="col" data-i18n="bl.prototype-to-volume.glance.c3">Volume build</th>
+                </tr>
+              </thead>
+              <tbody>
+              <tr>
+                <th scope="row" data-i18n="bl.prototype-to-volume.glance.r1.c1">Material lot</th>
+                <td data-i18n="bl.prototype-to-volume.glance.r1.c2">One known lot, built for function</td>
+                <td data-i18n="bl.prototype-to-volume.glance.r1.c3">Controlled lots with incoming checks</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.prototype-to-volume.glance.r2.c1">Panelization</th>
+                <td data-i18n="bl.prototype-to-volume.glance.r2.c2">Single boards or a small array</td>
+                <td data-i18n="bl.prototype-to-volume.glance.r2.c3">Agreed array, fiducials and breakaway method</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.prototype-to-volume.glance.r3.c1">Sourcing</th>
+                <td data-i18n="bl.prototype-to-volume.glance.r3.c2">Parts on hand or selected by the lab</td>
+                <td data-i18n="bl.prototype-to-volume.glance.r3.c3">Approved alternates and life-cycle review</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.prototype-to-volume.glance.r4.c1">Test</th>
+                <td data-i18n="bl.prototype-to-volume.glance.r4.c2">Bench debug and functional bring-up</td>
+                <td data-i18n="bl.prototype-to-volume.glance.r4.c3">Fixture, coverage and pass/fail definition</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.prototype-to-volume.glance.r5.c1">Process control</th>
+                <td data-i18n="bl.prototype-to-volume.glance.r5.c2">Engineer-led handling</td>
+                <td data-i18n="bl.prototype-to-volume.glance.r5.c3">Repeatable line settings and inspection</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="bl.prototype-to-volume.glance.r6.c1">Documentation</th>
+                <td data-i18n="bl.prototype-to-volume.glance.r6.c2">Working files that prove the design</td>
+                <td data-i18n="bl.prototype-to-volume.glance.r6.c3">One controlled revision package</td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
           <section class="bl-post-section" id="repeatability">
             <p class="bl-post-section-kicker" data-i18n="bl.prototype-to-volume.s1.kicker">01 · The shift</p>
             <h2 data-i18n="bl.prototype-to-volume.s1.title">The question changes from function to repeatability</h2>
@@ -197,6 +257,55 @@
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s5.b3">Keep the change log with the product, not only in email.</span></li>
             </ul>
           </section>
+
+        <section class="bl-post-section bl-faq-section" id="faq" aria-labelledby="blFaqTitle">
+          <h2 id="blFaqTitle" data-i18n="bl.faqTitle">FAQ</h2>
+          <div class="bl-faq-list">
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.prototype-to-volume.faq1.q">What changes first when a prototype moves to volume?</h3>
+              <p data-i18n="bl.prototype-to-volume.faq1.a">The question changes from “does it work?” to “can it repeat?” Material lots, panelization, sourcing, test coverage and documentation all become process controls.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.prototype-to-volume.faq2.q">Why does panelization change assembly yield?</h3>
+              <p data-i18n="bl.prototype-to-volume.faq2.a">Panelization changes handling, thermal mass, breakaway stress and fixture alignment. A board that assembles well alone can behave differently in an array.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.prototype-to-volume.faq3.q">When should approved alternates be reviewed?</h3>
+              <p data-i18n="bl.prototype-to-volume.faq3.a">Before the volume release. Review footprint, electrical behaviour, thermal limits and firmware assumptions, then record the approved list in the build package.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.prototype-to-volume.faq4.q">Do I need a test fixture for a small volume run?</h3>
+              <p data-i18n="bl.prototype-to-volume.faq4.a">Not always. Flying probe or functional test may be enough. A fixture usually makes sense when the volume justifies the tooling and the design has stable test points.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.prototype-to-volume.faq5.q">How often should documentation be updated?</h3>
+              <p data-i18n="bl.prototype-to-volume.faq5.a">Every time a material, component, panel or test change affects the approved configuration. The change log should point to the revision and the reason.</p>
+            </article>
+            <article class="bl-faq-item">
+              <h3 data-i18n="bl.prototype-to-volume.faq6.q">Can I reuse the prototype stencil for volume?</h3>
+              <p data-i18n="bl.prototype-to-volume.faq6.a">Only if the panel, paste aperture design and assembly process are unchanged. Treat a stencil change as a process change and review it before the run.</p>
+            </article>
+          </div>
+        </section>
+
+        <aside class="bl-recommended" aria-label="Recommended article" data-i18n-attr="aria-label:bl.recommended">
+          <p class="bl-recommended-label" data-i18n="bl.recommended">Recommended article</p>
+          <a href="stack-up-decisions.html" data-internal data-base="stack-up-decisions.html">
+            <strong data-i18n="bl.stack-up-decisions.title">The Stack-Up Decision That Decides Whether Your Prototype Survives Production</strong>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </aside>
+
+        <section class="bl-author-box" aria-labelledby="blAuthorTitle">
+          <span class="bl-author-avatar" aria-hidden="true">R</span>
+          <div>
+            <p class="bl-author-kicker" data-i18n="bl.authorHeading">About the Author</p>
+            <h2 id="blAuthorTitle" data-i18n="bl.authorName">ROENLYN Engineering Team</h2>
+            <p class="bl-author-role" data-i18n="bl.authorRole">PCB fabrication, assembly and DFM support</p>
+            <p class="bl-author-bio" data-i18n="bl.authorBio">The ROENLYN engineering team works with hardware teams from prototype to repeat production. We review stack-ups, design files, sourcing and test coverage before a build, then turn the approved configuration into a controlled release package.</p>
+          </div>
+        </section>
+
         <section class="article-end bl-post-end" aria-labelledby="blEndTitle">
           <div class="article-end-copy">
             <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.prototype-to-volume.endEyebrow">Ready for the next build?</span></p>
