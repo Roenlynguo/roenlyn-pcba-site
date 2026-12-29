@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="../kb-pages.css?v=1">
   <link rel="stylesheet" href="../kb-directory.css?v=4">
   <script src="../app.js?v=15" defer></script>
-  <link rel="stylesheet" href="../guides-blog.css?v=2">
+  <link rel="stylesheet" href="../guides-blog.css?v=3">
 </head>
 <body data-page="guide-chapter" data-meta-key="gd.s3.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,7 +114,7 @@
     </nav>
   </header>
 
-                <main id="main">
+                    <main id="main">
     <section class="how-hero gd-chapter-hero" aria-labelledby="gdChapterTitle">
       <div class="gd-chapter-media" aria-hidden="true"><img src="../assets/factory-line.webp" alt="" loading="eager" decoding="async"></div>
       <div class="container">
@@ -135,12 +135,8 @@
             <div class="gd-chapter-meta"><span data-i18n="gd.articleTag">ROENLYN Field Manual / 01</span><span data-i18n="gd.s3.readTime">4 min read</span></div>
           </div>
           <figure class="gd-chapter-art">
-            <div class="gd-chapter-art-frame">
-<div class="gd-art gd-art--3" aria-hidden="true">
-          <span class="gd-art-top">FINISH / SURFACE</span>
-          <div class="gd-art-finishes"><span class="gold">ENIG</span><span class="silver">HASL</span><span class="copper">OSP</span><span class="blue">SILVER</span><span class="steel">TIN</span><span class="gold">HARD GOLD</span></div>
-          <span class="gd-art-foot">ASSEMBLY × FIELD LIFE</span>
-        </div>
+            <div class="gd-chapter-art-frame gd-chapter-art-frame--photo">
+              <img src="../assets/board-red.webp" alt="Red relay and control circuit board by ROENLYN" loading="eager" decoding="async">
             </div>
           </figure>
         </div>
@@ -148,23 +144,7 @@
     </section>
 
     <section class="gd-main gd-chapter-main">
-      <div class="container gd-layout">
-        <aside class="gd-side">
-          <p class="gd-side-label" data-i18n="gd.chaptersLabel">All chapters</p>
-          <nav class="gd-toc" aria-label="All chapters" data-i18n-attr="aria-label:gd.chaptersLabel">
-            <a href="define-load.html" data-internal data-base="define-load.html"><span>01</span><span data-i18n="gd.s1.title">Start with the job the board must do</span></a>
-            <a href="compare-stacks.html" data-internal data-base="compare-stacks.html"><span>02</span><span data-i18n="gd.s2.title">Compare the two four-layer stacks</span></a>
-            <a class="is-current" aria-current="page" href="materials-finish.html" data-internal data-base="materials-finish.html"><span>03</span><span data-i18n="gd.s3.title">Copper, laminate and finish: where cost really comes from</span></a>
-            <a href="prototype-checklist.html" data-internal data-base="prototype-checklist.html"><span>04</span><span data-i18n="gd.s4.title">What to settle before you send the Gerber</span></a>
-            <a href="prototype-to-production.html" data-internal data-base="prototype-to-production.html"><span>05</span><span data-i18n="gd.s5.title">From prototype to production without a second surprise</span></a>
-          </nav>
-          <a class="gd-next-chapter" href="prototype-checklist.html" data-internal data-base="prototype-checklist.html">
-            <span class="gd-next-kicker" data-i18n="gd.nextLabel">Next chapter</span>
-            <strong data-i18n="gd.s4.title">What to settle before you send the Gerber</strong>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </aside>
-
+      <div class="container gd-chapter-wrap">
         <article class="gd-article gd-chapter-article">
           <div class="gd-chapter-body">
             <p class="gd-chapter-p" data-i18n="gd.s3.p1">Copper and laminate choices only justify their cost when they change something you care about. Standard FR-4 with 1 oz copper is a good baseline. High-Tg laminate matters when the assembly or operating temperature is demanding; Rogers or low-loss materials make sense when dielectric loss or Dk tolerance limits signal performance; heavy copper is for current and thermal margin, not for fashion.</p>

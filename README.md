@@ -29,8 +29,8 @@
 | `shipping.html` | **Shipping & Delivery 目录页**：深色 Hero + 发光出口货签（ROENLYN route docket）+ 高对比搜索面板 + 4 个运输主题入口卡 + Get a Quote CTA |
 | `shipping/<slug>.html` | **4 个运输子页面**：Packaging & Protection / Lead Time & Scheduling / Freight & Trade Terms（EXW / FOB 通俗说明）/ Tracking & Delivery Support；每页 4 个带编号小节 + 3 个 takeaway + 顶部/悬浮 BACK 按钮 |
 | `quote.html` | **Get a Quote 单页表单**：数量、层数、尺寸、板厚、表面处理、交期、Gerber 是否就绪、邮箱；带实时 RFQ Snapshot、逐字段校验、双语成功页，提交到原有 FormSubmit + 班级询盘接口 |
-| `design-guides.html` | **Design Guides 指南目录页**：深色 Stack-up 图解 Hero + 可搜索 5 章索引 + 3D 封面风格章节卡（每卡独立链接）+ 手册封面简介 + Send inquiry CTA |
-| `guides/<slug>.html` | **5 个独立指南章节页**：每章独立大图 Hero + 左章节导航 + 章节正文 + Field note + 工程检查清单 + 视觉模块 + Common mistakes + Send inquiry |
+| `design-guides.html` | **Design Guides 指南目录页**：产品实拍图 Hero + 可搜索 5 章索引 + 产品实拍图章节卡（每卡独立链接）+ 手册封面简介 + Send inquiry CTA |
+| `guides/<slug>.html` | **5 个独立指南章节页**：每章独立大图 Hero + 产品实拍图 + 章节正文 + Field note + 工程检查清单 + 视觉模块 + Common mistakes + Send inquiry（无同页目录，每章独立 URL） |
 | `blog.html` | **Blog 杂志式目录页**：Issue 卡片 Hero + 2 篇长文卡（封面图、分类、日期、阅读时间、摘要）+ Send inquiry CTA |
 | `blog/<slug>.html` | **2 篇博客文章页**：大图 Hero、5 节正文、Pull Quote、侧边目录、上一篇/下一篇、顶部与悬浮 BACK、文章末尾 Send inquiry |
 | `style-cards.html` | 三张视觉风格卡与首页预览入口 |

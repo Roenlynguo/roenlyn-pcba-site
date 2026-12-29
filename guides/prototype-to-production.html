@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="../kb-pages.css?v=1">
   <link rel="stylesheet" href="../kb-directory.css?v=4">
   <script src="../app.js?v=15" defer></script>
-  <link rel="stylesheet" href="../guides-blog.css?v=2">
+  <link rel="stylesheet" href="../guides-blog.css?v=3">
 </head>
 <body data-page="guide-chapter" data-meta-key="gd.s5.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,7 +114,7 @@
     </nav>
   </header>
 
-                <main id="main">
+                    <main id="main">
     <section class="how-hero gd-chapter-hero" aria-labelledby="gdChapterTitle">
       <div class="gd-chapter-media" aria-hidden="true"><img src="../assets/factory-line.webp" alt="" loading="eager" decoding="async"></div>
       <div class="container">
@@ -135,12 +135,8 @@
             <div class="gd-chapter-meta"><span data-i18n="gd.articleTag">ROENLYN Field Manual / 01</span><span data-i18n="gd.s5.readTime">4 min read</span></div>
           </div>
           <figure class="gd-chapter-art">
-            <div class="gd-chapter-art-frame">
-<div class="gd-art gd-art--5" aria-hidden="true">
-          <span class="gd-art-top">REVISION FLOW</span>
-          <div class="gd-art-flow"><span>01</span><i></i><span>02</span><i></i><span>03</span><i></i><span>04</span></div>
-          <span class="gd-art-foot">CHANGE → DFM → TEST → RELEASE</span>
-        </div>
+            <div class="gd-chapter-art-frame gd-chapter-art-frame--photo">
+              <img src="../assets/board-industrial.webp" alt="Industrial control board prepared for production by ROENLYN" loading="eager" decoding="async">
             </div>
           </figure>
         </div>
@@ -148,23 +144,7 @@
     </section>
 
     <section class="gd-main gd-chapter-main">
-      <div class="container gd-layout">
-        <aside class="gd-side">
-          <p class="gd-side-label" data-i18n="gd.chaptersLabel">All chapters</p>
-          <nav class="gd-toc" aria-label="All chapters" data-i18n-attr="aria-label:gd.chaptersLabel">
-            <a href="define-load.html" data-internal data-base="define-load.html"><span>01</span><span data-i18n="gd.s1.title">Start with the job the board must do</span></a>
-            <a href="compare-stacks.html" data-internal data-base="compare-stacks.html"><span>02</span><span data-i18n="gd.s2.title">Compare the two four-layer stacks</span></a>
-            <a href="materials-finish.html" data-internal data-base="materials-finish.html"><span>03</span><span data-i18n="gd.s3.title">Copper, laminate and finish: where cost really comes from</span></a>
-            <a href="prototype-checklist.html" data-internal data-base="prototype-checklist.html"><span>04</span><span data-i18n="gd.s4.title">What to settle before you send the Gerber</span></a>
-            <a class="is-current" aria-current="page" href="prototype-to-production.html" data-internal data-base="prototype-to-production.html"><span>05</span><span data-i18n="gd.s5.title">From prototype to production without a second surprise</span></a>
-          </nav>
-          <a class="gd-next-chapter" href="define-load.html" data-internal data-base="define-load.html">
-            <span class="gd-next-kicker" data-i18n="gd.nextLabel">Next chapter</span>
-            <strong data-i18n="gd.s1.title">Start with the job the board must do</strong>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </aside>
-
+      <div class="container gd-chapter-wrap">
         <article class="gd-article gd-chapter-article">
           <div class="gd-chapter-body">
             <p class="gd-chapter-p" data-i18n="gd.s5.p1">Moving from prototype to production changes the question from “Does it work?” to “Does it work the same way every time?” Panelization, material lot, soldermask thickness, component sourcing and stencil design all become part of the product definition. A board that passes on a quick-turn line may fail when the panel is full or the part changes.</p>
