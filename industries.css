@@ -361,3 +361,90 @@
   .ind-hero .how-hero-stat { flex: 1 1 140px; padding-bottom: 16px; }
   .ind-hero .how-hero-stat + .how-hero-stat { padding-left: 22px; }
 }
+
+/* ==========================================================================
+   Industry field guides: full-bleed industrial photo + light editorial panel
+   (addresses the "big background image with content card" direction)
+   ========================================================================== */
+.ind-banner {
+  position: relative;
+  padding: clamp(46px, 5.2vw, 76px) 0 clamp(64px, 7vw, 96px);
+  background: #06171f;
+}
+.ind-banner-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #071b23;
+}
+.ind-banner-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+  opacity: .8;
+  filter: saturate(.74) contrast(1.03);
+}
+.ind-banner-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(4, 18, 25, .84) 0%, rgba(5, 26, 33, .6) 48%, rgba(5, 24, 31, .3) 100%),
+    linear-gradient(180deg, rgba(4, 18, 25, .35) 0%, rgba(4, 18, 25, .48) 100%);
+}
+.ind-banner::before { z-index: 1; }
+.ind-banner::after { z-index: 2; }
+.ind-banner .container { z-index: 3; }
+.ind-banner .kb-back { margin-bottom: 18px; }
+.ind-banner .kb-crumb { margin-bottom: 28px; }
+.ind-banner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.36fr) minmax(290px, .64fr);
+  gap: clamp(26px, 4vw, 52px);
+  align-items: center;
+}
+.ind-banner-panel {
+  padding: clamp(28px, 3.8vw, 48px);
+  color: var(--ink);
+  background: rgba(255, 252, 244, .95);
+  border: 1px solid rgba(255, 255, 255, .72);
+  border-left: 5px solid var(--highlight);
+  border-radius: 16px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, .36);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+.ind-banner-panel .eyebrow { margin-bottom: 15px; color: var(--accent); }
+.ind-banner-panel h1 {
+  max-width: 16ch;
+  margin: 0 0 18px;
+  color: var(--ink);
+  font-size: clamp(2.4rem, 4.7vw, 4.3rem);
+  line-height: .98;
+  letter-spacing: -.055em;
+}
+.ind-banner-panel .how-hero-lede {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: clamp(.98rem, 1.22vw, 1.08rem);
+  line-height: 1.7;
+}
+.ind-banner-panel .faq-cat-of { color: var(--highlight); }
+.ind-banner-panel .guide-takeaways { max-width: none; margin-top: 24px; gap: 8px 18px; }
+.ind-banner-panel .guide-takeaways li { color: var(--ink-2); font-size: .82rem; }
+.ind-banner-panel .guide-takeaways .icon { color: var(--accent); }
+.ind-banner-board { justify-self: end; max-width: 410px; }
+@media (max-width: 1020px) {
+  .ind-banner-layout { grid-template-columns: 1fr; }
+  .ind-banner-board { justify-self: start; max-width: 470px; }
+  .ind-banner-media img { object-position: center 40%; }
+}
+@media (max-width: 720px) {
+  .ind-banner { padding-top: 40px; padding-bottom: 62px; }
+  .ind-banner-panel { padding: 25px 21px 24px; border-left-width: 4px; border-radius: 14px; }
+  .ind-banner-panel h1 { max-width: 100%; font-size: clamp(2.2rem, 10.4vw, 3rem); }
+  .ind-banner-board { max-width: 100%; }
+}
