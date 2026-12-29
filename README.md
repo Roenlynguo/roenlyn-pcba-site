@@ -31,8 +31,8 @@
 | `quote.html` | **Get a Quote 单页表单**：数量、层数、尺寸、板厚、表面处理、交期、Gerber 是否就绪、邮箱；带实时 RFQ Snapshot、逐字段校验、双语成功页，提交到原有 FormSubmit + 班级询盘接口 |
 | `design-guides.html` | **Design Guides 指南目录页**：产品实拍图 Hero + 可搜索 5 章索引 + 产品实拍图章节卡（每卡独立链接）+ 手册封面简介 + Send inquiry CTA |
 | `guides/<slug>.html` | **5 个独立指南章节页**：每章独立大图 Hero + 产品实拍图 + 章节正文 + Field note + 工程检查清单 + 视觉模块 + Common mistakes + Send inquiry（无同页目录，每章独立 URL） |
-| `blog.html` | **Blog 杂志式目录页**：Issue 卡片 Hero + 2 篇长文卡（封面图、分类、日期、阅读时间、摘要）+ Send inquiry CTA |
-| `blog/<slug>.html` | **2 篇博客文章页**：大图 Hero、5 节正文、Pull Quote、侧边目录、上一篇/下一篇、顶部与悬浮 BACK、文章末尾 Send inquiry |
+| `blog.html` | **Blog 浅色编辑目录页**：参考 AdvancedPCB Blog 的亮色版式，标题 + 2 篇文章列表（封面图、分类、日期、阅读时间、一句摘要、Read more）+ Send inquiry CTA |
+| `blog/<slug>.html` | **2 篇 AdvancedPCB 式文章页**：浅色背景、面包屑、标题、Posted 日期、大图、5 节正文（每节 1 段 + 要点）、末尾 Send inquiry、顶部与悬浮 BACK；无侧边目录 |
 | `style-cards.html` | 三张视觉风格卡与首页预览入口 |
 
 - 点击顶部 `Capabilities / Industries / Quality / Company / How It Works / Shipping / FAQ` 会打开各自独立的 HTML 页面，当前页导航高亮；右上角 `Get a quote` 及移动端菜单 CTA 直达 `quote.html`；移动端菜单与页脚也都有 `Shipping & Delivery` 和 `Get a Quote` 链接。首页仍保留 `#process` 四步概览区块。
@@ -42,7 +42,7 @@
 ## 内容规模
 
 - 站内可见文字约 17,100 字符（首页）/ 11,800（Capabilities）/ 11,200（Industries）/ 11,200（Quality）/ 8,000（Company）/ 12,000（FAQ），相比上一版每个内页约翻倍。
-- EN / ES 各 **1973 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
+- EN / ES 各 **1974 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
 - 能力：6 项服务卡、12 组 Fab / Assembly 技术参数、3 种生产阶段。
 - 行业：**目录页（带搜索）→ 2 个独立行业深度页**。2 张行业卡：Industrial Control、IoT & Smart Devices；每张卡都打开自己的独立行业页。每张行业页含 7 个内容模块、13 张分析/标准卡、4 项指标、10 个应用标签、8 行规格、5 步流程、5 条 FAQ、大图 Hero、3 张配图和 Get a Quote。
 - 质量：4 个质量数字、6 个检测环节、6 项标准、4 类可追溯记录。
@@ -52,7 +52,7 @@
 - Shipping & Delivery：**目录页（带搜索）→ 4 个独立子页面**，每页 4 个小节，共 16 节。4 个主题：Packaging & Protection、Lead Time & Scheduling、Freight & Trade Terms、Tracking & Delivery Support。
 - Get a Quote：8 个必填字段 + 实时摘要侧栏 + 双语校验/成功态；不确定的规格统一写“以报价单为准 / confirmed in the quotation”。
 - Design Guides：**目录页（带搜索）→ 5 个独立章节页**。每章有独立 Hero、视觉图解、Field note、工程检查清单、Common mistakes；第 2 章含双 Stack-up 对比，第 1/3/4/5 章各有专属视觉模块。
-- Blog：2 篇长文，每篇 5 个章节 + Pull Quote + 目录 + Send inquiry CTA。
+- Blog：亮色 AdvancedPCB 式版式；2 篇独立文章，每篇标题、Posted 日期、大图、5 节正文、末尾 Send inquiry。
 
 ## 品牌与联系信息
 

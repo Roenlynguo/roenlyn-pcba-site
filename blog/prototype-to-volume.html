@@ -29,8 +29,8 @@
   <link rel="stylesheet" href="../styles.css?v=8">
   <link rel="stylesheet" href="../kb-pages.css?v=1">
   <link rel="stylesheet" href="../kb-directory.css?v=4">
-  <script src="../app.js?v=15" defer></script>
-  <link rel="stylesheet" href="../guides-blog.css?v=3">
+  <script src="../app.js?v=16" defer></script>
+  <link rel="stylesheet" href="../guides-blog.css?v=4">
 </head>
 <body data-page="blog-article" data-meta-key="bl.prototype-to-volume.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,130 +114,107 @@
     </nav>
   </header>
 
-              <main id="main">
-    <section class="how-hero bl-article-hero" aria-labelledby="blArticleTitle">
-      <div class="bl-article-media" aria-hidden="true"><img src="../assets/factory-line.webp" alt="" loading="eager" decoding="async"></div>
-      <div class="container">
-        <a class="kb-back kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
-          <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
-        </a>
-        <nav class="kb-crumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:faqc.breadcrumbAria">
-          <a href="../index.html" data-internal data-base="../index.html" data-i18n="faqc.home">Home</a><span class="sep" aria-hidden="true">/</span>
-          <a href="../blog.html" data-internal data-base="../blog.html" data-i18n="bl.title">Blog</a><span class="sep" aria-hidden="true">/</span>
-          <span aria-current="page" data-i18n="bl.prototype-to-volume.title">Prototype to Volume: Five Things That Change When Boards Leave the Lab</span>
-        </nav>
-        <div class="bl-article-hero-copy">
-          <p class="bl-article-kicker" data-i18n="bl.prototype-to-volume.articleKicker">Manufacturing / Field note 02</p>
+                <main id="main">
+    <article class="bl-post">
+      <header class="bl-post-head" aria-labelledby="blArticleTitle">
+        <div class="container bl-post-head-inner">
+          <div class="bl-post-top">
+            <a class="kb-back kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
+              <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
+            </a>
+            <nav class="kb-crumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:faqc.breadcrumbAria">
+              <a href="../index.html" data-internal data-base="../index.html" data-i18n="faqc.home">Home</a><span class="sep" aria-hidden="true">/</span>
+              <a href="../blog.html" data-internal data-base="../blog.html" data-i18n="bl.title">Blog</a><span class="sep" aria-hidden="true">/</span>
+              <span aria-current="page" data-i18n="bl.prototype-to-volume.title">Prototype to Volume: Five Things That Change When Boards Leave the Lab</span>
+            </nav>
+          </div>
+          <p class="bl-post-kicker" data-i18n="bl.prototype-to-volume.articleKicker">Manufacturing / Field note 02</p>
           <h1 id="blArticleTitle" data-i18n="bl.prototype-to-volume.articleTitle">Prototype to Volume: Five Things That Change When Boards Leave the Lab</h1>
-          <p class="bl-article-lede" data-i18n="bl.prototype-to-volume.articleLede">The first ten boards prove the design works. The next ten thousand prove the process can repeat. Between those two moments, the question changes from function to control — and five quiet details decide whether volume is boring or expensive.</p>
-          <div class="bl-article-meta">
+          <p class="bl-post-lede" data-i18n="bl.prototype-to-volume.articleLede">The first ten boards prove the design works. The next ten thousand prove the process can repeat. Between those two moments, the question changes from function to control — and five quiet details decide whether volume is boring or expensive.</p>
+          <div class="bl-post-meta">
             <span class="bl-category" data-i18n="bl.prototype-to-volume.category">Manufacturing</span>
-            <time datetime="2026-12-12" data-i18n="bl.prototype-to-volume.dateDisplay">Dec 12, 2026</time>
+            <span><span data-i18n="bl.posted">Posted</span> <time datetime="2026-12-12" data-i18n="bl.prototype-to-volume.dateDisplay">Dec 12, 2026</time></span>
             <span data-i18n="bl.prototype-to-volume.readTime">8 min read</span>
           </div>
         </div>
-      </div>
-    </section>
+      </header>
 
-    <section class="bl-article-main">
-      <div class="container bl-article-layout">
-        <aside class="bl-toc-wrap">
-          <nav class="bl-toc" aria-label="In this note" data-i18n-attr="aria-label:bl.prototype-to-volume.tocLabel">
-            <p class="bl-toc-title" data-i18n="bl.prototype-to-volume.tocLabel">In this note</p>
-            <a href="#repeatability"><span>01</span><span data-i18n="bl.prototype-to-volume.s1.title">The question changes from function to repeatability</span></a>
-            <a href="#panelization"><span>02</span><span data-i18n="bl.prototype-to-volume.s2.title">Panelization changes the design without changing the schematic</span></a>
-            <a href="#sourcing-alternates"><span>03</span><span data-i18n="bl.prototype-to-volume.s3.title">Sourcing and alternates are part of the product</span></a>
-            <a href="#test-definition"><span>04</span><span data-i18n="bl.prototype-to-volume.s4.title">Test has to be designed, not discovered at the end</span></a>
-            <a href="#documentation"><span>05</span><span data-i18n="bl.prototype-to-volume.s5.title">Documentation is the product's memory</span></a>
-          </nav>
-          <a class="bl-next-note" href="stack-up-decisions.html" data-internal data-base="stack-up-decisions.html">
-            <span class="bl-next-kicker" data-i18n="bl.nextLabel">Next field note</span>
-            <strong data-i18n="bl.stack-up-decisions.title">The Stack-Up Decision That Decides Whether Your Prototype Survives Production</strong>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </aside>
+      <figure class="bl-post-cover">
+        <div class="container">
+          <img src="../assets/factory-line.webp" alt="ROENLYN surface-mount production line with pick-and-place machines" loading="eager" decoding="async" data-i18n-attr="alt:bl.prototype-to-volume.coverAlt">
+        </div>
+      </figure>
 
-        <article class="bl-article">
-          <div class="bl-body">
-          <section class="bl-section" id="repeatability">
-            <p class="bl-section-kicker" data-i18n="bl.prototype-to-volume.s1.kicker">01 · The shift</p>
+      <div class="container bl-post-body">
+          <section class="bl-post-section" id="repeatability">
+            <p class="bl-post-section-kicker" data-i18n="bl.prototype-to-volume.s1.kicker">01 · The shift</p>
             <h2 data-i18n="bl.prototype-to-volume.s1.title">The question changes from function to repeatability</h2>
-            <p data-i18n="bl.prototype-to-volume.s1.p1">On a prototype, one working board is a success. In production, a working board is the baseline. Every board has to work under variation: material lots, solder paste, placement tolerance, reflow profile, component availability and operator handling. Volume production is a control problem, not a brute-force version of the prototype.</p>
-            <p data-i18n="bl.prototype-to-volume.s1.p2">That is why a prototype that needs hand tuning can still be a success and a terrible production candidate. The goal is not to remove engineering judgement; it is to turn that judgement into a process that another shift can run.</p>
+            <p><span data-i18n="bl.prototype-to-volume.s1.p1">On a prototype, one working board is a success. In production, a working board is the baseline. Every board has to work under variation: material lots, solder paste, placement tolerance, reflow profile, component availability and operator handling. Volume production is a control problem, not a brute-force version of the prototype.</span> <span data-i18n="bl.prototype-to-volume.s1.p2">That is why a prototype that needs hand tuning can still be a success and a terrible production candidate. The goal is not to remove engineering judgement; it is to turn that judgement into a process that another shift can run.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s1.b1">Define the acceptable variation before volume, not after the first reject.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s1.b2">Measure the process, not only the finished board.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s1.b3">Keep a known-good board as the reference for rework and test.</span></li>
             </ul>
           </section>
-          <section class="bl-section" id="panelization">
-            <p class="bl-section-kicker" data-i18n="bl.prototype-to-volume.s2.kicker">02 · Panels</p>
+          <section class="bl-post-section" id="panelization">
+            <p class="bl-post-section-kicker" data-i18n="bl.prototype-to-volume.s2.kicker">02 · Panels</p>
             <h2 data-i18n="bl.prototype-to-volume.s2.title">Panelization changes the design without changing the schematic</h2>
-            <p data-i18n="bl.prototype-to-volume.s2.p1">A board that handles well alone may behave differently when it is stepped and arrayed. Panelization affects assembly handling, breakaway tabs, fiducials, thermal mass and cost. It also affects how much stress the board sees when it is depanelized.</p>
-            <p data-i18n="bl.prototype-to-volume.s2.p2">The schematic does not care about panel borders. The factory does. Spend time on the array, the tooling holes and the direction of travel before the volume order. This is one of the cheapest places to prevent damage to fine-pitch parts and connectors.</p>
+            <p><span data-i18n="bl.prototype-to-volume.s2.p1">A board that handles well alone may behave differently when it is stepped and arrayed. Panelization affects assembly handling, breakaway tabs, fiducials, thermal mass and cost. It also affects how much stress the board sees when it is depanelized.</span> <span data-i18n="bl.prototype-to-volume.s2.p2">The schematic does not care about panel borders. The factory does. Spend time on the array, the tooling holes and the direction of travel before the volume order. This is one of the cheapest places to prevent damage to fine-pitch parts and connectors.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s2.b1">Agree panel size, breakaway method and fiducials before production.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s2.b2">Check edge components and connectors for depanelization stress.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s2.b3">Keep the panel strategy consistent with stencil and test fixtures.</span></li>
             </ul>
           </section>
-          <blockquote class="bl-pullquote">
-            <p data-i18n="bl.prototype-to-volume.pullQuote">Scale does not amplify a good design. It amplifies every ambiguity you left in it.</p>
-          </blockquote>
-          <section class="bl-section" id="sourcing-alternates">
-            <p class="bl-section-kicker" data-i18n="bl.prototype-to-volume.s3.kicker">03 · BOM</p>
+          <section class="bl-post-section" id="sourcing-alternates">
+            <p class="bl-post-section-kicker" data-i18n="bl.prototype-to-volume.s3.kicker">03 · BOM</p>
             <h2 data-i18n="bl.prototype-to-volume.s3.title">Sourcing and alternates are part of the product</h2>
-            <p data-i18n="bl.prototype-to-volume.s3.p1">A BOM is not stable just because the schematic is. Component life cycles, package variants, moisture sensitivity and second sources all change the build. The question is not whether a part can be replaced, but whether the replacement preserves the electrical, thermal and firmware assumptions.</p>
-            <p data-i18n="bl.prototype-to-volume.s3.p2">Silent substitutions are one of the fastest ways to lose a production batch. Approved alternates need a footprint check, a performance check and a documented decision. If the part changes the bring-up behaviour, it is a design change, not a purchasing detail.</p>
+            <p><span data-i18n="bl.prototype-to-volume.s3.p1">A BOM is not stable just because the schematic is. Component life cycles, package variants, moisture sensitivity and second sources all change the build. The question is not whether a part can be replaced, but whether the replacement preserves the electrical, thermal and firmware assumptions.</span> <span data-i18n="bl.prototype-to-volume.s3.p2">Silent substitutions are one of the fastest ways to lose a production batch. Approved alternates need a footprint check, a performance check and a documented decision. If the part changes the bring-up behaviour, it is a design change, not a purchasing detail.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s3.b1">List approved alternates with package and performance constraints.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s3.b2">Call out moisture-sensitive or firmware-critical parts in the build notes.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s3.b3">Review sourcing risk before the volume release, not after the line stops.</span></li>
             </ul>
           </section>
-          <section class="bl-section" id="test-definition">
-            <p class="bl-section-kicker" data-i18n="bl.prototype-to-volume.s4.kicker">04 · Test</p>
+          <section class="bl-post-section" id="test-definition">
+            <p class="bl-post-section-kicker" data-i18n="bl.prototype-to-volume.s4.kicker">04 · Test</p>
             <h2 data-i18n="bl.prototype-to-volume.s4.title">Test has to be designed, not discovered at the end</h2>
-            <p data-i18n="bl.prototype-to-volume.s4.p1">On prototypes you debug with a bench supply, firmware logs and a scope. On a production line you need a repeatable pass/fail definition before the first volume board reaches test. Test points, fixtures, ICT, flying probe and functional coverage are part of the board definition.</p>
-            <p data-i18n="bl.prototype-to-volume.s4.p2">A test plan is not overkill for a small product. It is the difference between knowing why a unit failed and guessing. It also protects the customer: every board leaves with evidence, not just hope.</p>
+            <p><span data-i18n="bl.prototype-to-volume.s4.p1">On prototypes you debug with a bench supply, firmware logs and a scope. On a production line you need a repeatable pass/fail definition before the first volume board reaches test. Test points, fixtures, ICT, flying probe and functional coverage are part of the board definition.</span> <span data-i18n="bl.prototype-to-volume.s4.p2">A test plan is not overkill for a small product. It is the difference between knowing why a unit failed and guessing. It also protects the customer: every board leaves with evidence, not just hope.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s4.b1">Reserve test points for power rails, programming and key interfaces.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s4.b2">Decide coverage: AOI, X-ray, flying probe, ICT or functional test.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s4.b3">Define serialization and records if the product needs field traceability.</span></li>
             </ul>
           </section>
-          <section class="bl-section" id="documentation">
-            <p class="bl-section-kicker" data-i18n="bl.prototype-to-volume.s5.kicker">05 · Memory</p>
+          <section class="bl-post-section" id="documentation">
+            <p class="bl-post-section-kicker" data-i18n="bl.prototype-to-volume.s5.kicker">05 · Memory</p>
             <h2 data-i18n="bl.prototype-to-volume.s5.title">Documentation is the product's memory</h2>
-            <p data-i18n="bl.prototype-to-volume.s5.p1">The final board is reproducible only if the approved Gerbers, stack-up, BOM, assembly drawing, test plan and change log travel together. Documentation is not paperwork for its own sake; it is the mechanism that stops each build from becoming a new interpretation.</p>
-            <p data-i18n="bl.prototype-to-volume.s5.p2">When a supplier changes a laminate or a customer asks why batch three differs from batch one, documentation turns an argument into a record. It also makes the next product easier to build, because the team can reuse decisions instead of rediscovering them.</p>
+            <p><span data-i18n="bl.prototype-to-volume.s5.p1">The final board is reproducible only if the approved Gerbers, stack-up, BOM, assembly drawing, test plan and change log travel together. Documentation is not paperwork for its own sake; it is the mechanism that stops each build from becoming a new interpretation.</span> <span data-i18n="bl.prototype-to-volume.s5.p2">When a supplier changes a laminate or a customer asks why batch three differs from batch one, documentation turns an argument into a record. It also makes the next product easier to build, because the team can reuse decisions instead of rediscovering them.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s5.b1">Archive one controlled release package per approved revision.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s5.b2">Tie test results and inspection records to the board revision.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.prototype-to-volume.s5.b3">Keep the change log with the product, not only in email.</span></li>
             </ul>
           </section>
+        <section class="article-end bl-post-end" aria-labelledby="blEndTitle">
+          <div class="article-end-copy">
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.prototype-to-volume.endEyebrow">Ready for the next build?</span></p>
+            <h2 id="blEndTitle" data-i18n="bl.prototype-to-volume.endTitle">Send the project before the volume decision lands on your desk.</h2>
+            <p data-i18n="bl.prototype-to-volume.endBody">Share the board, quantity and target schedule. We will review the build path for prototype, pilot and repeat production before you commit.</p>
           </div>
-
-          <section class="article-end bl-end" aria-labelledby="blEndTitle">
-            <div class="article-end-copy">
-              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.prototype-to-volume.endEyebrow">Ready for the next build?</span></p>
-              <h2 id="blEndTitle" data-i18n="bl.prototype-to-volume.endTitle">Send the project before the volume decision lands on your desk.</h2>
-              <p data-i18n="bl.prototype-to-volume.endBody">Share the board, quantity and target schedule. We will review the build path for prototype, pilot and repeat production before you commit.</p>
-            </div>
-            <div class="article-end-actions">
-              <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="bl.prototype-to-volume.endButton">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
-              <p class="cta-alt"><a href="../blog.html" data-internal data-base="../blog.html"><span data-i18n="bl.prototype-to-volume.endAlt">Back to all articles</span> <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
-            </div>
-          </section>
-        </article>
+          <div class="article-end-actions">
+            <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="bl.prototype-to-volume.endButton">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            <p class="cta-alt"><a href="../blog.html" data-internal data-base="../blog.html"><span data-i18n="bl.prototype-to-volume.endAlt">Back to all articles</span> <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
+          </div>
+        </section>
       </div>
-    </section>
-    <a class="kb-back kb-back--float kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
-      <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-      <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
-    </a>
+
+      <a class="kb-back kb-back--float kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
+        <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
+      </a>
+    </article>
   </main>
 
   <footer class="site-footer">

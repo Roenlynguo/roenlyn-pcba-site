@@ -29,8 +29,8 @@
   <link rel="stylesheet" href="styles.css?v=8">
   <link rel="stylesheet" href="kb-pages.css?v=1">
   <link rel="stylesheet" href="kb-directory.css?v=4">
-  <script src="app.js?v=15" defer></script>
-  <link rel="stylesheet" href="guides-blog.css?v=3">
+  <script src="app.js?v=16" defer></script>
+  <link rel="stylesheet" href="guides-blog.css?v=4">
 </head>
 <body data-page="blog-hub" data-meta-key="bl.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,19 +114,15 @@
     </nav>
   </header>
 
-              <main id="main">
-    <section class="how-hero bl-hero" aria-labelledby="blogPageTitle">
-      <div class="bl-issue" aria-hidden="true">
-        <span class="bl-issue-top">ROENLYN / FIELD NOTES</span>
-        <strong>01</strong>
-        <div class="bl-issue-bottom"><span>VOL. 01</span><span>2026</span></div>
-      </div>
+                <main id="main">
+    <section class="bl-hub-hero" aria-labelledby="blogPageTitle">
       <div class="container">
-        <div class="how-hero-copy bl-hero-copy">
+        <div class="bl-hub-top">
           <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.eyebrow">ROENLYN / Field notes</span></p>
-          <h1 id="blogPageTitle" data-i18n="bl.title">Blog</h1>
-          <p class="how-hero-lede" data-i18n="bl.lede">Field notes for people who build boards: what actually changes between the schematic, the prototype and the production line — and how to make better decisions before the next revision.</p>
+          <span class="bl-hub-issue" data-i18n="bl.issueLabel">Vol. 01 / 2026</span>
         </div>
+        <h1 id="blogPageTitle" data-i18n="bl.title">Blog</h1>
+        <p class="bl-hub-lede" data-i18n="bl.lede">Field notes for people who build boards: what actually changes between the schematic, the prototype and the production line — and how to make better decisions before the next revision.</p>
       </div>
     </section>
 
@@ -134,7 +130,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.listEyebrow">Recent field notes</span></p>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.listEyebrow">Latest articles</span></p>
             <h2 id="blListTitle" data-i18n="bl.listTitle">Ideas worth testing before your next build.</h2>
           </div>
           <p class="section-intro" data-i18n="bl.listIntro">Two long-form notes from the design bench and the factory floor. No generic checklists — just the decisions that change cost, yield and time to market.</p>
@@ -142,28 +138,28 @@
         <div class="bl-feature-list">
           <a class="bl-feature bl-feature--lead" href="blog/stack-up-decisions.html" data-internal data-base="blog/stack-up-decisions.html">
             <figure class="bl-feature-media">
-              <img src="assets/board-blue.webp" alt="Blue power control circuit board with connectors and power components" loading="lazy" decoding="async" data-i18n-attr="alt:bl.stack-up-decisions.coverAlt">
+              <img src="assets/board-blue.webp" alt="Blue power control circuit board with connectors and power components" loading="eager" decoding="async" data-i18n-attr="alt:bl.stack-up-decisions.coverAlt">
               <span class="bl-feature-number" aria-hidden="true">01</span>
               <span class="bl-feature-badge" data-i18n="bl.featuredLabel">Featured</span>
             </figure>
             <div class="bl-feature-body">
               <div class="bl-feature-meta"><span class="bl-category" data-i18n="bl.stack-up-decisions.category">Design &amp; DFM</span><time datetime="2026-12-18" data-i18n="bl.stack-up-decisions.dateDisplay">Dec 18, 2026</time><span data-i18n="bl.stack-up-decisions.readTime">7 min read</span></div>
               <h3 data-i18n="bl.stack-up-decisions.title">The Stack-Up Decision That Decides Whether Your Prototype Survives Production</h3>
-              <p data-i18n="bl.stack-up-decisions.excerpt">A four-layer board can pass every lab test and still fail in the enclosure. The difference is rarely the schematic — it is the stack-up, the return path, and the questions nobody asked before Gerber release.</p>
-              <span class="bl-read"><span data-i18n="bl.readLabel">Read field note</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+              <p data-i18n="bl.stack-up-decisions.excerpt">Why a four-layer prototype can pass every lab test and still fail production — and what to freeze before Gerber release.</p>
+              <span class="bl-read"><span data-i18n="bl.readLabel">Read more</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
             </div>
           </a>
           <a class="bl-feature bl-feature--reverse" href="blog/prototype-to-volume.html" data-internal data-base="blog/prototype-to-volume.html">
             <figure class="bl-feature-media">
-              <img src="assets/factory-line.webp" alt="ROENLYN surface-mount production line with pick-and-place machines" loading="lazy" decoding="async" data-i18n-attr="alt:bl.prototype-to-volume.coverAlt">
+              <img src="assets/factory-line.webp" alt="ROENLYN surface-mount production line with pick-and-place machines" loading="eager" decoding="async" data-i18n-attr="alt:bl.prototype-to-volume.coverAlt">
               <span class="bl-feature-number" aria-hidden="true">02</span>
               
             </figure>
             <div class="bl-feature-body">
               <div class="bl-feature-meta"><span class="bl-category" data-i18n="bl.prototype-to-volume.category">Manufacturing</span><time datetime="2026-12-12" data-i18n="bl.prototype-to-volume.dateDisplay">Dec 12, 2026</time><span data-i18n="bl.prototype-to-volume.readTime">8 min read</span></div>
               <h3 data-i18n="bl.prototype-to-volume.title">Prototype to Volume: Five Things That Change When Boards Leave the Lab</h3>
-              <p data-i18n="bl.prototype-to-volume.excerpt">The first ten boards prove the design works. The next ten thousand prove the process can repeat. Here is what changes in materials, panels, testing and documentation — and what to lock before the volume order.</p>
-              <span class="bl-read"><span data-i18n="bl.readLabel">Read field note</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+              <p data-i18n="bl.prototype-to-volume.excerpt">Five things that change in materials, panels, sourcing, testing and documentation when a board moves from prototype to volume.</p>
+              <span class="bl-read"><span data-i18n="bl.readLabel">Read more</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
             </div>
           </a>
         </div>

@@ -1748,11 +1748,11 @@
     "bl.title": "Blog",
     "bl.lede": "Field notes for people who build boards: what actually changes between the schematic, the prototype and the production line — and how to make better decisions before the next revision.",
     "bl.issueLabel": "Vol. 01 / 2026",
-    "bl.listEyebrow": "Recent field notes",
+    "bl.listEyebrow": "Latest articles",
     "bl.listTitle": "Ideas worth testing before your next build.",
     "bl.listIntro": "Two long-form notes from the design bench and the factory floor. No generic checklists — just the decisions that change cost, yield and time to market.",
     "bl.featuredLabel": "Featured",
-    "bl.readLabel": "Read field note",
+    "bl.readLabel": "Read more",
     "bl.ctaEyebrow": "Have a board in mind?",
     "bl.ctaTitle": "Reading is useful. Building is better.",
     "bl.ctaBody": "Send the application, the stack-up question or the files you have. Our engineers will turn the uncertainty into a build plan and a clear quotation.",
@@ -1763,7 +1763,7 @@
     "bl.stack-up-decisions.dateDisplay": "Dec 18, 2026",
     "bl.stack-up-decisions.readTime": "7 min read",
     "bl.stack-up-decisions.title": "The Stack-Up Decision That Decides Whether Your Prototype Survives Production",
-    "bl.stack-up-decisions.excerpt": "A four-layer board can pass every lab test and still fail in the enclosure. The difference is rarely the schematic — it is the stack-up, the return path, and the questions nobody asked before Gerber release.",
+    "bl.stack-up-decisions.excerpt": "Why a four-layer prototype can pass every lab test and still fail production — and what to freeze before Gerber release.",
     "bl.stack-up-decisions.coverAlt": "Blue power control circuit board with connectors and power components",
     "bl.stack-up-decisions.metaTitle": "The Stack-Up Decision That Decides Whether Your Prototype Survives Production | ROENLYN",
     "bl.stack-up-decisions.metaDesc": "Why a working prototype can still be the wrong board: return paths, stack-up, finish and the pre-release decisions that decide whether your design survives production.",
@@ -1817,7 +1817,7 @@
     "bl.prototype-to-volume.dateDisplay": "Dec 12, 2026",
     "bl.prototype-to-volume.readTime": "8 min read",
     "bl.prototype-to-volume.title": "Prototype to Volume: Five Things That Change When Boards Leave the Lab",
-    "bl.prototype-to-volume.excerpt": "The first ten boards prove the design works. The next ten thousand prove the process can repeat. Here is what changes in materials, panels, testing and documentation — and what to lock before the volume order.",
+    "bl.prototype-to-volume.excerpt": "Five things that change in materials, panels, sourcing, testing and documentation when a board moves from prototype to volume.",
     "bl.prototype-to-volume.coverAlt": "ROENLYN surface-mount production line with pick-and-place machines",
     "bl.prototype-to-volume.metaTitle": "Prototype to Volume: What Changes When Boards Leave the Lab | ROENLYN",
     "bl.prototype-to-volume.metaDesc": "What changes between a PCB prototype and volume production: repeatability, panelization, component sourcing, test definition and documentation. A practical ROENLYN field note.",
@@ -1974,7 +1974,8 @@
     "gd.s5.fieldNote": "A controlled revision is cheaper than an expensive explanation.",
     "gd.s5.mistake1": "Changing a part that affects footprint or thermal assumptions without a new revision.",
     "gd.s5.mistake2": "Approving component alternates nobody reviewed electrically.",
-    "gd.s5.mistake3": "Releasing from an undocumented panel or stencil change."
+    "gd.s5.mistake3": "Releasing from an undocumented panel or stencil change.",
+    "bl.posted": "Posted"
   };
 
   const ES = {
@@ -3724,11 +3725,11 @@
     "bl.title": "Blog",
     "bl.lede": "Notas de campo para quienes construyen placas: qué cambia de verdad entre el esquemático, el prototipo y la línea de producción, y cómo tomar mejores decisiones antes de la siguiente revisión.",
     "bl.issueLabel": "Vol. 01 / 2026",
-    "bl.listEyebrow": "Notas recientes",
+    "bl.listEyebrow": "Artículos recientes",
     "bl.listTitle": "Ideas que conviene probar antes de la próxima construcción.",
     "bl.listIntro": "Dos notas extensas desde la mesa de diseño y el piso de fábrica. Sin listas genéricas: solo las decisiones que cambian costo, rendimiento y tiempo de mercado.",
     "bl.featuredLabel": "Destacado",
-    "bl.readLabel": "Leer nota",
+    "bl.readLabel": "Leer más",
     "bl.ctaEyebrow": "¿Tienes una placa en mente?",
     "bl.ctaTitle": "Leer sirve. Construir es mejor.",
     "bl.ctaBody": "Envía la aplicación, la duda de stack-up o los archivos que tengas. Nuestros ingenieros convertirán la incertidumbre en un plan de construcción y una cotización clara.",
@@ -3739,7 +3740,7 @@
     "bl.stack-up-decisions.dateDisplay": "18 dic 2026",
     "bl.stack-up-decisions.readTime": "7 min de lectura",
     "bl.stack-up-decisions.title": "La decisión de stack-up que determina si tu prototipo sobrevive a producción",
-    "bl.stack-up-decisions.excerpt": "Una placa de cuatro capas puede pasar todas las pruebas de laboratorio y fallar dentro de la caja. La diferencia rara vez es el esquemático: es el stack-up, el camino de retorno y las preguntas que nadie hizo antes de liberar el Gerber.",
+    "bl.stack-up-decisions.excerpt": "Por qué un prototipo de cuatro capas puede pasar todas las pruebas de laboratorio y fallar en producción, y qué fijar antes de liberar el Gerber.",
     "bl.stack-up-decisions.coverAlt": "Placa de control de potencia azul con conectores y componentes de potencia",
     "bl.stack-up-decisions.metaTitle": "La decisión de stack-up que determina si tu prototipo sobrevive a producción | ROENLYN",
     "bl.stack-up-decisions.metaDesc": "Por qué un prototipo que funciona puede ser la placa equivocada: caminos de retorno, stack-up, acabado y las decisiones previas a la liberación que definen si el diseño sobrevive a producción.",
@@ -3793,7 +3794,7 @@
     "bl.prototype-to-volume.dateDisplay": "12 dic 2026",
     "bl.prototype-to-volume.readTime": "8 min de lectura",
     "bl.prototype-to-volume.title": "De prototipo a volumen: cinco cosas que cambian cuando las placas salen del laboratorio",
-    "bl.prototype-to-volume.excerpt": "Las primeras diez placas prueban que el diseño funciona. Las siguientes diez mil prueban que el proceso se puede repetir. Esto cambia en materiales, paneles, pruebas y documentación, y esto conviene fijar antes del pedido de volumen.",
+    "bl.prototype-to-volume.excerpt": "Cinco cosas que cambian en materiales, paneles, compras, pruebas y documentación cuando una placa pasa de prototipo a volumen.",
     "bl.prototype-to-volume.coverAlt": "Línea de producción de montaje superficial de ROENLYN con equipos de colocación",
     "bl.prototype-to-volume.metaTitle": "De prototipo a volumen: qué cambia cuando las placas salen del laboratorio | ROENLYN",
     "bl.prototype-to-volume.metaDesc": "Qué cambia entre un prototipo de PCB y la producción en volumen: repetibilidad, panelización, compra de componentes, definición de prueba y documentación. Nota de campo de ROENLYN.",
@@ -3950,7 +3951,8 @@
     "gd.s5.fieldNote": "Una revisión controlada es más barata que una explicación cara.",
     "gd.s5.mistake1": "Cambiar una pieza que afecta huella o térmica sin nueva revisión.",
     "gd.s5.mistake2": "Aprobar alternativas de componentes que nadie revisó eléctricamente.",
-    "gd.s5.mistake3": "Liberar desde un cambio de panel o stencil no documentado."
+    "gd.s5.mistake3": "Liberar desde un cambio de panel o stencil no documentado.",
+    "bl.posted": "Publicado"
   };
 
   const I18N = { en: EN, es: ES };

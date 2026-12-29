@@ -29,8 +29,8 @@
   <link rel="stylesheet" href="../styles.css?v=8">
   <link rel="stylesheet" href="../kb-pages.css?v=1">
   <link rel="stylesheet" href="../kb-directory.css?v=4">
-  <script src="../app.js?v=15" defer></script>
-  <link rel="stylesheet" href="../guides-blog.css?v=3">
+  <script src="../app.js?v=16" defer></script>
+  <link rel="stylesheet" href="../guides-blog.css?v=4">
 </head>
 <body data-page="blog-article" data-meta-key="bl.stack-up-decisions.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
@@ -114,130 +114,107 @@
     </nav>
   </header>
 
-              <main id="main">
-    <section class="how-hero bl-article-hero" aria-labelledby="blArticleTitle">
-      <div class="bl-article-media" aria-hidden="true"><img src="../assets/board-blue.webp" alt="" loading="eager" decoding="async"></div>
-      <div class="container">
-        <a class="kb-back kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
-          <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
-        </a>
-        <nav class="kb-crumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:faqc.breadcrumbAria">
-          <a href="../index.html" data-internal data-base="../index.html" data-i18n="faqc.home">Home</a><span class="sep" aria-hidden="true">/</span>
-          <a href="../blog.html" data-internal data-base="../blog.html" data-i18n="bl.title">Blog</a><span class="sep" aria-hidden="true">/</span>
-          <span aria-current="page" data-i18n="bl.stack-up-decisions.title">The Stack-Up Decision That Decides Whether Your Prototype Survives Production</span>
-        </nav>
-        <div class="bl-article-hero-copy">
-          <p class="bl-article-kicker" data-i18n="bl.stack-up-decisions.articleKicker">Design &amp; DFM / Field note 01</p>
+                <main id="main">
+    <article class="bl-post">
+      <header class="bl-post-head" aria-labelledby="blArticleTitle">
+        <div class="container bl-post-head-inner">
+          <div class="bl-post-top">
+            <a class="kb-back kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
+              <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
+            </a>
+            <nav class="kb-crumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:faqc.breadcrumbAria">
+              <a href="../index.html" data-internal data-base="../index.html" data-i18n="faqc.home">Home</a><span class="sep" aria-hidden="true">/</span>
+              <a href="../blog.html" data-internal data-base="../blog.html" data-i18n="bl.title">Blog</a><span class="sep" aria-hidden="true">/</span>
+              <span aria-current="page" data-i18n="bl.stack-up-decisions.title">The Stack-Up Decision That Decides Whether Your Prototype Survives Production</span>
+            </nav>
+          </div>
+          <p class="bl-post-kicker" data-i18n="bl.stack-up-decisions.articleKicker">Design &amp; DFM / Field note 01</p>
           <h1 id="blArticleTitle" data-i18n="bl.stack-up-decisions.articleTitle">The Stack-Up Decision That Decides Whether Your Prototype Survives Production</h1>
-          <p class="bl-article-lede" data-i18n="bl.stack-up-decisions.articleLede">A prototype can pass every test on your bench and still be the wrong board for the enclosure, the EMC chamber or the factory. The difference is rarely the schematic. It is the stack-up, the return path, and the assumptions nobody wrote down before release.</p>
-          <div class="bl-article-meta">
+          <p class="bl-post-lede" data-i18n="bl.stack-up-decisions.articleLede">A prototype can pass every test on your bench and still be the wrong board for the enclosure, the EMC chamber or the factory. The difference is rarely the schematic. It is the stack-up, the return path, and the assumptions nobody wrote down before release.</p>
+          <div class="bl-post-meta">
             <span class="bl-category" data-i18n="bl.stack-up-decisions.category">Design &amp; DFM</span>
-            <time datetime="2026-12-18" data-i18n="bl.stack-up-decisions.dateDisplay">Dec 18, 2026</time>
+            <span><span data-i18n="bl.posted">Posted</span> <time datetime="2026-12-18" data-i18n="bl.stack-up-decisions.dateDisplay">Dec 18, 2026</time></span>
             <span data-i18n="bl.stack-up-decisions.readTime">7 min read</span>
           </div>
         </div>
-      </div>
-    </section>
+      </header>
 
-    <section class="bl-article-main">
-      <div class="container bl-article-layout">
-        <aside class="bl-toc-wrap">
-          <nav class="bl-toc" aria-label="In this note" data-i18n-attr="aria-label:bl.stack-up-decisions.tocLabel">
-            <p class="bl-toc-title" data-i18n="bl.stack-up-decisions.tocLabel">In this note</p>
-            <a href="#lab-vs-line"><span>01</span><span data-i18n="bl.stack-up-decisions.s1.title">A prototype is a question, not a verdict</span></a>
-            <a href="#return-path"><span>02</span><span data-i18n="bl.stack-up-decisions.s2.title">The return path is the hidden circuit</span></a>
-            <a href="#cost-of-cheap"><span>03</span><span data-i18n="bl.stack-up-decisions.s3.title">Cheap is expensive when it happens twice</span></a>
-            <a href="#what-to-freeze"><span>04</span><span data-i18n="bl.stack-up-decisions.s4.title">What to freeze before you press Send</span></a>
-            <a href="#production-definition"><span>05</span><span data-i18n="bl.stack-up-decisions.s5.title">Turn the prototype into a production definition</span></a>
-          </nav>
-          <a class="bl-next-note" href="prototype-to-volume.html" data-internal data-base="prototype-to-volume.html">
-            <span class="bl-next-kicker" data-i18n="bl.nextLabel">Next field note</span>
-            <strong data-i18n="bl.prototype-to-volume.title">Prototype to Volume: Five Things That Change When Boards Leave the Lab</strong>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </aside>
+      <figure class="bl-post-cover">
+        <div class="container">
+          <img src="../assets/board-blue.webp" alt="Blue power control circuit board with connectors and power components" loading="eager" decoding="async" data-i18n-attr="alt:bl.stack-up-decisions.coverAlt">
+        </div>
+      </figure>
 
-        <article class="bl-article">
-          <div class="bl-body">
-          <section class="bl-section" id="lab-vs-line">
-            <p class="bl-section-kicker" data-i18n="bl.stack-up-decisions.s1.kicker">01 · The gap</p>
+      <div class="container bl-post-body">
+          <section class="bl-post-section" id="lab-vs-line">
+            <p class="bl-post-section-kicker" data-i18n="bl.stack-up-decisions.s1.kicker">01 · The gap</p>
             <h2 data-i18n="bl.stack-up-decisions.s1.title">A prototype is a question, not a verdict</h2>
-            <p data-i18n="bl.stack-up-decisions.s1.p1">A prototype is evidence, but only of the conditions it tested. If the board was powered on an open bench, in room-temperature air and with a single cable, it has not yet met the enclosure, the vibration, the EMC chamber or the production line. That is not a failure of the prototype. It is a limit of the experiment.</p>
-            <p data-i18n="bl.stack-up-decisions.s1.p2">The boards that surprise teams later usually passed a narrow test. The stack-up looked adequate, the part fit on the bench, and the bring-up worked. Then production added a full panel, a substitute component and a test fixture with different parasitics. The design did not change. The conditions did.</p>
+            <p><span data-i18n="bl.stack-up-decisions.s1.p1">A prototype is evidence, but only of the conditions it tested. If the board was powered on an open bench, in room-temperature air and with a single cable, it has not yet met the enclosure, the vibration, the EMC chamber or the production line. That is not a failure of the prototype. It is a limit of the experiment.</span> <span data-i18n="bl.stack-up-decisions.s1.p2">The boards that surprise teams later usually passed a narrow test. The stack-up looked adequate, the part fit on the bench, and the bring-up worked. Then production added a full panel, a substitute component and a test fixture with different parasitics. The design did not change. The conditions did.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s1.b1">Write down what the prototype is meant to prove before you build it.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s1.b2">Test the board in the enclosure or at least at the real operating temperature.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s1.b3">Record the exact stack-up, BOM and assembly revision that passed.</span></li>
             </ul>
           </section>
-          <section class="bl-section" id="return-path">
-            <p class="bl-section-kicker" data-i18n="bl.stack-up-decisions.s2.kicker">02 · Layout</p>
+          <section class="bl-post-section" id="return-path">
+            <p class="bl-post-section-kicker" data-i18n="bl.stack-up-decisions.s2.kicker">02 · Layout</p>
             <h2 data-i18n="bl.stack-up-decisions.s2.title">The return path is the hidden circuit</h2>
-            <p data-i18n="bl.stack-up-decisions.s2.p1">Signal-integrity diagrams draw the trace. The current also has to come back, and it returns through the nearest reference plane. If that plane is split, routed through a connector, or changed layer without a nearby return via, the loop area grows. The result can be emissions, crosstalk, jitter or a board that is sensitive to the cable you plug in.</p>
-            <p data-i18n="bl.stack-up-decisions.s2.p2">On a four-layer board the rule is simple: keep at least one solid reference plane under every fast route, then inspect every layer transition. The schematic will not show this. The layout and stack-up will. A design review that never opens the stack-up is not a manufacturing review; it is a schematic review with production dates attached.</p>
+            <p><span data-i18n="bl.stack-up-decisions.s2.p1">Signal-integrity diagrams draw the trace. The current also has to come back, and it returns through the nearest reference plane. If that plane is split, routed through a connector, or changed layer without a nearby return via, the loop area grows. The result can be emissions, crosstalk, jitter or a board that is sensitive to the cable you plug in.</span> <span data-i18n="bl.stack-up-decisions.s2.p2">On a four-layer board the rule is simple: keep at least one solid reference plane under every fast route, then inspect every layer transition. The schematic will not show this. The layout and stack-up will. A design review that never opens the stack-up is not a manufacturing review; it is a schematic review with production dates attached.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s2.b1">Inspect every high-speed transition for a nearby return via.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s2.b2">Keep plane splits or power boundaries out of a fast return path.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s2.b3">Prefer a continuous reference plane over a larger board area.</span></li>
             </ul>
           </section>
-          <blockquote class="bl-pullquote">
-            <p data-i18n="bl.stack-up-decisions.pullQuote">A prototype is not proof that the design works. It is proof that the assumptions you tested can work — if you describe them precisely enough to repeat.</p>
-          </blockquote>
-          <section class="bl-section" id="cost-of-cheap">
-            <p class="bl-section-kicker" data-i18n="bl.stack-up-decisions.s3.kicker">03 · Cost</p>
+          <section class="bl-post-section" id="cost-of-cheap">
+            <p class="bl-post-section-kicker" data-i18n="bl.stack-up-decisions.s3.kicker">03 · Cost</p>
             <h2 data-i18n="bl.stack-up-decisions.s3.title">Cheap is expensive when it happens twice</h2>
-            <p data-i18n="bl.stack-up-decisions.s3.p1">A lower-cost two-layer board can be the right answer if the design tolerates longer return paths and slower edges. If it does not, the second build is not a prototype anymore. It is a re-spin with a deadline, a tooling bill and a customer waiting.</p>
-            <p data-i18n="bl.stack-up-decisions.s3.p2">The cost of a stack-up should be compared with the cost of a delay: enclosure tooling, firmware freeze, certification, customer commitment and engineering time. Spend money where the uncertainty is. Do not add layers because four sounds safer, and do not remove them because two sounds cheaper. Make the decision explicit.</p>
+            <p><span data-i18n="bl.stack-up-decisions.s3.p1">A lower-cost two-layer board can be the right answer if the design tolerates longer return paths and slower edges. If it does not, the second build is not a prototype anymore. It is a re-spin with a deadline, a tooling bill and a customer waiting.</span> <span data-i18n="bl.stack-up-decisions.s3.p2">The cost of a stack-up should be compared with the cost of a delay: enclosure tooling, firmware freeze, certification, customer commitment and engineering time. Spend money where the uncertainty is. Do not add layers because four sounds safer, and do not remove them because two sounds cheaper. Make the decision explicit.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s3.b1">Compare stack-up cost against the cost of one schedule slip.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s3.b2">Spend on impedance control only where a fast signal needs it.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s3.b3">Ask what failure you are trying to prevent, not just what board you can buy.</span></li>
             </ul>
           </section>
-          <section class="bl-section" id="what-to-freeze">
-            <p class="bl-section-kicker" data-i18n="bl.stack-up-decisions.s4.kicker">04 · Release</p>
+          <section class="bl-post-section" id="what-to-freeze">
+            <p class="bl-post-section-kicker" data-i18n="bl.stack-up-decisions.s4.kicker">04 · Release</p>
             <h2 data-i18n="bl.stack-up-decisions.s4.title">What to freeze before you press Send</h2>
-            <p data-i18n="bl.stack-up-decisions.s4.p1">Before you release the first production-intent files, freeze five things: stack-up, controlled-impedance targets, finish, revision labels and the test plan. Those five items define whether the board can be repeated. They do not need to be perfect on day one, but they must be conscious decisions rather than defaults.</p>
-            <p data-i18n="bl.stack-up-decisions.s4.p2">If the prototype is also a sales sample, make sure the board people touch is the board the test plan signed off. Missing test points, a silkscreen revision that no longer matches the drawing or an unreviewed BOM change erodes trust before the product ships. A professional prototype should arrive with its own paperwork.</p>
+            <p><span data-i18n="bl.stack-up-decisions.s4.p1">Before you release the first production-intent files, freeze five things: stack-up, controlled-impedance targets, finish, revision labels and the test plan. Those five items define whether the board can be repeated. They do not need to be perfect on day one, but they must be conscious decisions rather than defaults.</span> <span data-i18n="bl.stack-up-decisions.s4.p2">If the prototype is also a sales sample, make sure the board people touch is the board the test plan signed off. Missing test points, a silkscreen revision that no longer matches the drawing or an unreviewed BOM change erodes trust before the product ships. A professional prototype should arrive with its own paperwork.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s4.b1">Freeze one revision and remove stale files from the release package.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s4.b2">Put target impedance and stack-up on the fabrication drawing.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s4.b3">Document test points, programming access and expected test coverage.</span></li>
             </ul>
           </section>
-          <section class="bl-section" id="production-definition">
-            <p class="bl-section-kicker" data-i18n="bl.stack-up-decisions.s5.kicker">05 · Repeatability</p>
+          <section class="bl-post-section" id="production-definition">
+            <p class="bl-post-section-kicker" data-i18n="bl.stack-up-decisions.s5.kicker">05 · Repeatability</p>
             <h2 data-i18n="bl.stack-up-decisions.s5.title">Turn the prototype into a production definition</h2>
-            <p data-i18n="bl.stack-up-decisions.s5.p1">The best prototype does more than prove a circuit. It produces a specification: laminate, copper weight, finish, panelization, stencil, test points, inspection records and approved alternates. That specification is what a manufacturer can actually execute. Without it, every order becomes a conversation about reinterpretation.</p>
-            <p data-i18n="bl.stack-up-decisions.s5.p2">This is where a prototype becomes an asset rather than an expense. Once the build is written down, a repeat order is a controlled copy instead of a second experiment. That is also how a small engineering team gets the confidence to promise a delivery date.</p>
+            <p><span data-i18n="bl.stack-up-decisions.s5.p1">The best prototype does more than prove a circuit. It produces a specification: laminate, copper weight, finish, panelization, stencil, test points, inspection records and approved alternates. That specification is what a manufacturer can actually execute. Without it, every order becomes a conversation about reinterpretation.</span> <span data-i18n="bl.stack-up-decisions.s5.p2">This is where a prototype becomes an asset rather than an expense. Once the build is written down, a repeat order is a controlled copy instead of a second experiment. That is also how a small engineering team gets the confidence to promise a delivery date.</span></p>
             <ul class="gd-bullets bl-bullets" role="list">
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s5.b1">Convert the prototype stack-up into a controlled build drawing.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s5.b2">Capture approved alternates and their electrical or thermal impact.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="bl.stack-up-decisions.s5.b3">Keep a change log that links every revision to a test result.</span></li>
             </ul>
           </section>
+        <section class="article-end bl-post-end" aria-labelledby="blEndTitle">
+          <div class="article-end-copy">
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.stack-up-decisions.endEyebrow">Have a stack-up question?</span></p>
+            <h2 id="blEndTitle" data-i18n="bl.stack-up-decisions.endTitle">Send the board before the next revision.</h2>
+            <p data-i18n="bl.stack-up-decisions.endBody">Tell us the layer count, target impedance and what the prototype needs to prove. We will return practical DFM feedback and a clear quotation.</p>
           </div>
-
-          <section class="article-end bl-end" aria-labelledby="blEndTitle">
-            <div class="article-end-copy">
-              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="bl.stack-up-decisions.endEyebrow">Have a stack-up question?</span></p>
-              <h2 id="blEndTitle" data-i18n="bl.stack-up-decisions.endTitle">Send the board before the next revision.</h2>
-              <p data-i18n="bl.stack-up-decisions.endBody">Tell us the layer count, target impedance and what the prototype needs to prove. We will return practical DFM feedback and a clear quotation.</p>
-            </div>
-            <div class="article-end-actions">
-              <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="bl.stack-up-decisions.endButton">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
-              <p class="cta-alt"><a href="../blog.html" data-internal data-base="../blog.html"><span data-i18n="bl.stack-up-decisions.endAlt">Back to all articles</span> <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
-            </div>
-          </section>
-        </article>
+          <div class="article-end-actions">
+            <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="bl.stack-up-decisions.endButton">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            <p class="cta-alt"><a href="../blog.html" data-internal data-base="../blog.html"><span data-i18n="bl.stack-up-decisions.endAlt">Back to all articles</span> <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
+          </div>
+        </section>
       </div>
-    </section>
-    <a class="kb-back kb-back--float kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
-      <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-      <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
-    </a>
+
+      <a class="kb-back kb-back--float kb-back--faq" href="../blog.html" data-internal data-base="../blog.html">
+        <svg class="icon kb-back-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        <span data-i18n="kb.back">Back</span><span class="kb-back-sep" aria-hidden="true">·</span><span class="kb-back-context" data-i18n="bl.all">All articles</span>
+      </a>
+    </article>
   </main>
 
   <footer class="site-footer">
