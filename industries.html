@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.industries.title">Industries | ROENLYN</title>
-  <meta name="description" id="metaDescription" content="ROENLYN builds PCB and PCBA solutions for industrial control, IoT and communication, and consumer and audio products.">
+  <title data-i18n="ind.metaTitle">Industries We Serve · Industrial Control, IoT, Power &amp; Smart Home | ROENLYN</title>
+  <meta name="description" id="metaDescription" content="ROENLYN builds PCBs and assemblies for industrial control, IoT, power and smart-home products. Search two detailed field guides and explore four application areas.">
   <meta name="theme-color" id="themeColor" content="#0D222D">
-  <meta property="og:title" content="Industries | ROENLYN">
-  <meta property="og:description" content="ROENLYN builds PCB and PCBA solutions for industrial control, IoT and communication, and consumer and audio products.">
+  <meta property="og:title" content="Industries We Serve · Industrial Control, IoT, Power &amp; Smart Home | ROENLYN">
+  <meta property="og:description" content="ROENLYN builds PCBs and assemblies for industrial control, IoT, power and smart-home products. Search two detailed field guides and explore four application areas.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <script>
@@ -27,9 +27,13 @@
     })();
   </script>
   <link rel="stylesheet" href="styles.css?v=6">
-  <script src="app.js?v=11" defer></script>
+  <link rel="stylesheet" href="kb-pages.css?v=1">
+  <link rel="stylesheet" href="kb-directory.css?v=4">
+  <script src="app.js?v=12" defer></script>
+  <script src="industry-search.js?v=1" defer></script>
+  <link rel="stylesheet" href="industries.css?v=1">
 </head>
-<body data-page="industries" data-meta-key="meta.industries.description">
+<body data-page="industries-hub" data-meta-key="ind.metaDesc">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
 
   <!-- Icon sprite: one consistent, hand-drawn line family. -->
@@ -108,221 +112,129 @@
     </nav>
   </header>
 
-  <main id="main">
-    <h1 class="sr-only" data-i18n="nav.industries">Industries</h1>
-    <section class="section industries" id="industries" aria-labelledby="indTitle">
-          <div class="container">
-            <div class="section-head" data-reveal>
-              <div>
-                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.eyebrow">Where we build</span></p>
-                <h2 id="indTitle" data-i18n="ind.title">Engineered for the products you're shipping next.</h2>
-              </div>
-              <p class="section-intro" data-i18n="ind.intro">Different boards. Different demands. We tune materials, process, and inspection to the job.</p>
+      <main id="main">
+    <section class="how-hero how-hero--hub ind-hero" aria-labelledby="indPageTitle">
+      <div class="ind-hero-media" aria-hidden="true">
+        <img src="assets/factory-line.webp" alt="ROENLYN surface-mount production line with pick-and-place machines" data-i18n-attr="alt:ind.heroAlt" fetchpriority="high" decoding="async">
+      </div>
+      <span class="ind-hero-credit" aria-hidden="true" data-i18n="ind.heroCredit">ROENLYN · SMT floor / nine lines</span>
+      <div class="container">
+        <div class="how-hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.eyebrow">Application fields · From prototype to production</span></p>
+          <h1 id="indPageTitle" data-i18n="ind.title">Industries We Serve</h1>
+          <div class="order-search-wrap">
+            <label class="order-search-label" for="industrySearch" data-i18n="ind.searchLabel">Search industries &amp; applications</label>
+            <form class="order-search" id="industrySearchForm" role="search" action="industries.html#fields" method="get">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <input id="industrySearch" name="q" type="search" placeholder="Try industrial control, IoT, power, relay…" autocomplete="off" spellcheck="false" aria-label="Search industries and applications" data-i18n-attr="placeholder:ind.searchPlaceholder;aria-label:ind.searchLabel" aria-controls="industrySearchResults" aria-expanded="false">
+              <button class="order-search-btn" type="submit"><span data-i18n="ind.searchButton">Search</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </form>
+            <div class="order-search-suggest">
+              <span class="order-search-suggest-label" data-i18n="ind.popular">Popular searches</span>
+              <button class="order-search-chip" type="button" data-i18n="ind.chip1">Industrial control</button>
+              <button class="order-search-chip" type="button" data-i18n="ind.chip2">IoT</button>
+              <button class="order-search-chip" type="button" data-i18n="ind.chip3">Power</button>
+              <button class="order-search-chip" type="button" data-i18n="ind.chip4">Smart home</button>
+              <button class="order-search-chip" type="button" data-i18n="ind.chip5">Relay</button>
+              <button class="order-search-chip" type="button" data-i18n="ind.chip6">Sensors</button>
             </div>
-
-            <div class="industry-grid">
-              <article class="industry-card" data-reveal>
-                <div class="industry-media industry-media--industrial">
-                  <span class="industry-tag" data-i18n="ind.01.tag">01 / Industrial</span>
-                  <img src="assets/board-industrial.webp" width="1608" height="1196" decoding="async" alt="Green industrial PCI circuit board with gold edge connector" data-i18n-attr="alt:ind.01.alt">
-                </div>
-                <div class="industry-body">
-                  <h3 data-i18n="ind.01.title">Industrial Control</h3>
-                  <p class="industry-lead" data-i18n="ind.01.lead">Reliability that holds up shift after shift.</p>
-                  <p data-i18n="ind.01.body">Motion controllers, PLCs, and motor drives built for heat, vibration, and long service life.</p>
-                  <ul class="spec-list" role="list">
-                    <li data-i18n="ind.01.spec1">Heavy copper up to 12 oz</li>
-                    <li data-i18n="ind.01.spec2">−40 to +125°C operating range</li>
-                    <li data-i18n="ind.01.spec3">High-Tg FR-4 and polyimide options</li>
-                  </ul>
-                  <button class="text-link js-quote" type="button" data-service="turnkey" data-context="industrial">
-                    <span data-i18n="ind.01.cta">Discuss an industrial board</span>
-                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                  </button>
-                </div>
-              </article>
-
-              <article class="industry-card" data-reveal>
-                <div class="industry-media industry-media--iot">
-                  <span class="industry-tag" data-i18n="ind.02.tag">02 / IoT &amp; Communication</span>
-                  <img src="assets/board-iot.webp" width="1599" height="887" decoding="async" alt="Green GSM and STM32 wireless communication circuit board" data-i18n-attr="alt:ind.02.alt">
-                </div>
-                <div class="industry-body">
-                  <h3 data-i18n="ind.02.title">IoT &amp; Communication</h3>
-                  <p class="industry-lead" data-i18n="ind.02.lead">Small form factor. Strong connection.</p>
-                  <p data-i18n="ind.02.body">Wireless modules, gateways, and sensor nodes with the RF performance your certification team expects.</p>
-                  <ul class="spec-list" role="list">
-                    <li data-i18n="ind.02.spec1">Rigid-flex up to 8 layers</li>
-                    <li data-i18n="ind.02.spec2">RF impedance control to ±5%</li>
-                    <li data-i18n="ind.02.spec3">Rogers + FR-4 hybrid stack-ups</li>
-                  </ul>
-                  <button class="text-link js-quote" type="button" data-service="turnkey" data-context="iot">
-                    <span data-i18n="ind.02.cta">Discuss an IoT board</span>
-                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                  </button>
-                </div>
-              </article>
-
-              <article class="industry-card" data-reveal>
-                <div class="industry-media industry-media--consumer">
-                  <span class="industry-tag" data-i18n="ind.03.tag">03 / Consumer &amp; Audio</span>
-                  <img src="assets/board-red.webp" width="1684" height="1070" decoding="async" alt="Red smart-home control circuit board with multiple connectors" data-i18n-attr="alt:ind.03.alt">
-                </div>
-                <div class="industry-body">
-                  <h3 data-i18n="ind.03.title">Consumer &amp; Audio</h3>
-                  <p class="industry-lead" data-i18n="ind.03.lead">From first build to full volume.</p>
-                  <p data-i18n="ind.03.body">HDI and mixed-technology assemblies for smart-home, audio, and connected consumer products.</p>
-                  <ul class="spec-list" role="list">
-                    <li data-i18n="ind.03.spec1">Any-layer HDI with 75 µm microvias</li>
-                    <li data-i18n="ind.03.spec2">01005 passives and fine-pitch BGA</li>
-                    <li data-i18n="ind.03.spec3">High-volume production on 9 SMT lines</li>
-                  </ul>
-                  <button class="text-link js-quote" type="button" data-service="turnkey" data-context="consumer">
-                    <span data-i18n="ind.03.cta">Discuss a consumer build</span>
-                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                  </button>
-                </div>
-              </article>
-            </div>
-
-            <p class="industry-more" data-reveal>
-              <span data-i18n="ind.more">Also supporting automotive, medical, and energy programs. Ask us about the documentation your project needs.</span>
-              <button class="inline-link js-quote" type="button" data-service="other">
-                <span data-i18n="ind.moreCta">Ask about your industry</span>
-                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
-              </button>
-            </p>
+            <p class="order-search-hint" data-i18n="ind.searchHint">Search two field guides and detailed sections — for example: industrial control, IoT, power, relay, sensors, smart home.</p>
+            <div class="order-search-results" id="industrySearchResults" role="region" aria-label="Search results" data-i18n-attr="aria-label:ind.searchResultsLabel" hidden></div>
           </div>
-        </section>
+          <p class="how-hero-lede" data-i18n="ind.lede">Every industry asks a different question of the board. We build around the environment, the enclosure and the product lifecycle — from industrial control cabinets to connected devices in the home.</p>
+        </div>
+        <div class="how-hero-stats" role="list">
+          <div class="how-hero-stat" role="listitem"><strong>04</strong><span data-i18n="ind.stat1">application areas</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>02</strong><span data-i18n="ind.stat2">deep-dive guides</span></div>
+          <div class="how-hero-stat" role="listitem"><strong>08</strong><span data-i18n="ind.stat3">sectors supported</span></div>
+        </div>
+      </div>
+    </section>
 
-    <section class="section sector-playbook" id="sectors" aria-labelledby="sectorTitle">
-          <div class="container">
-            <div class="section-head" data-reveal>
-              <div>
-                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="sector.eyebrow">Across the economy</span></p>
-                <h2 id="sectorTitle" data-i18n="sector.title">Eight sectors. Eight different sets of demands.</h2>
-              </div>
-              <p class="section-intro" data-i18n="sector.intro">The same factory floor, tuned differently for each product environment. Here is what changes by sector.</p>
-            </div>
-            <div class="sector-grid">
-              <article class="sector-card">
-                <span class="sector-num">01</span>
-                <h3 data-i18n="sector.1.title">Industrial control</h3>
-                <p data-i18n="sector.1.body">PLCs, servo drives, HMIs, DIN-rail modules and industrial gateways built for heat, vibration and long service.</p>
-                <span class="sector-tag" data-i18n="sector.1.tag">Heavy copper · -40 to +125°C · High-Tg</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">02</span>
-                <h3 data-i18n="sector.2.title">Telecom &amp; 5G</h3>
-                <p data-i18n="sector.2.body">AAUs, baseband units, optical line cards and data-center switches where signal integrity is everything.</p>
-                <span class="sector-tag" data-i18n="sector.2.tag">32 layers · Back-drilling · Low-loss laminates</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">03</span>
-                <h3 data-i18n="sector.3.title">IoT &amp; communication</h3>
-                <p data-i18n="sector.3.body">Sensor nodes, wireless gateways, wearables and cellular modules that need to do more in less space.</p>
-                <span class="sector-tag" data-i18n="sector.3.tag">Rigid-flex to 8L · 75 µm vias · Rogers hybrid</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">04</span>
-                <h3 data-i18n="sector.4.title">Consumer &amp; audio</h3>
-                <p data-i18n="sector.4.body">Smart-home devices, audio systems, wearables and set-top boxes moving from first build to full volume.</p>
-                <span class="sector-tag" data-i18n="sector.4.tag">Any-layer HDI · 01005 placement · High-volume SMT</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">05</span>
-                <h3 data-i18n="sector.5.title">Automotive</h3>
-                <p data-i18n="sector.5.body">Engine control units, ADAS, infotainment and power modules with automotive-grade documentation.</p>
-                <span class="sector-tag" data-i18n="sector.5.tag">IATF 16949 · PPAP &amp; IMDS documentation</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">06</span>
-                <h3 data-i18n="sector.6.title">Medical</h3>
-                <p data-i18n="sector.6.body">Patient monitors, diagnostic equipment and medical device electronics requiring clean processes and full traceability.</p>
-                <span class="sector-tag" data-i18n="sector.6.tag">Serialization · Clean processes · Traceable records</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">07</span>
-                <h3 data-i18n="sector.7.title">Energy</h3>
-                <p data-i18n="sector.7.body">Solar inverters, EV chargers, battery management systems and LED drivers that handle high voltage and current.</p>
-                <span class="sector-tag" data-i18n="sector.7.tag">High voltage · Heavy copper · Metal-core</span>
-              </article>
-              <article class="sector-card">
-                <span class="sector-num">08</span>
-                <h3 data-i18n="sector.8.title">Aerospace &amp; defense</h3>
-                <p data-i18n="sector.8.body">High-reliability electronics for harsh, mission-critical environments where documentation matters as much as the board.</p>
-                <span class="sector-tag" data-i18n="sector.8.tag">High-reliability soldering · Conformal coating · Extended-temperature testing</span>
-              </article>
-            </div>
+    <section class="ind-fields" id="fields" aria-labelledby="indFieldsTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.browseEyebrow">Find your field</span></p>
+            <h2 id="indFieldsTitle" data-i18n="ind.browseTitle">Four application areas. Two deep-dive field guides.</h2>
           </div>
-        </section>
+          <p class="section-intro" data-i18n="ind.browseIntro">Each card opens a guide built around that industry. Industrial Control and IoT have dedicated pages; Power and Smart Home open their focused section inside those guides.</p>
+        </div>
+        <div class="ind-card-grid">
+        <a class="ind-card" href="industries/industrial-control.html" data-internal data-base="industries/industrial-control.html">
+          <figure class="ind-card-media"><img src="assets/board-industrial.webp" alt="Green industrial control PCI circuit board with gold edge connector" loading="lazy" decoding="async"><span class="ind-card-num" aria-hidden="true">01</span></figure>
+          <div class="ind-card-body">
+            <h3 data-i18n="ind.industrial-control.title">Industrial Control PCB</h3>
+            <p data-i18n="ind.industrial-control.short">Control, I/O and power boards that keep production lines, buildings and process equipment running.</p>
+            <span class="ind-card-foot"><span data-i18n="ind.open">Open field guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </div>
+        </a>
+        <a class="ind-card" href="industries/iot-smart-devices.html" data-internal data-base="industries/iot-smart-devices.html">
+          <figure class="ind-card-media"><img src="assets/board-iot.webp" alt="Green GSM and STM32 wireless communication circuit board" loading="lazy" decoding="async"><span class="ind-card-num" aria-hidden="true">02</span></figure>
+          <div class="ind-card-body">
+            <h3 data-i18n="ind.iot-smart-devices.title">IoT &amp; Smart Devices PCB</h3>
+            <p data-i18n="ind.iot-smart-devices.short">Compact wireless boards for connected sensors, gateways and smart-home products.</p>
+            <span class="ind-card-foot"><span data-i18n="ind.open">Open field guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </div>
+        </a>
+        <a class="ind-card" href="industries/industrial-control.html#power-energy" data-internal data-base="industries/industrial-control.html#power-energy">
+          <figure class="ind-card-media"><img src="assets/board-blue.webp" alt="Blue power control circuit board with relays, terminals and heatsink" loading="lazy" decoding="async"><span class="ind-card-num" aria-hidden="true">03</span></figure>
+          <div class="ind-card-body">
+            <h3 data-i18n="ind.power.title">Power &amp; Energy</h3>
+            <p data-i18n="ind.power.short">Heavy-copper power conversion, gate-drive and energy-metering boards.</p>
+            <span class="ind-card-foot"><span data-i18n="ind.open">Open field guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </div>
+        </a>
+        <a class="ind-card" href="industries/iot-smart-devices.html#smart-home" data-internal data-base="industries/iot-smart-devices.html#smart-home">
+          <figure class="ind-card-media"><img src="assets/board-red.webp" alt="Red smart-home control circuit board with multiple connectors" loading="lazy" decoding="async"><span class="ind-card-num" aria-hidden="true">04</span></figure>
+          <div class="ind-card-body">
+            <h3 data-i18n="ind.smarthome.title">Smart Home &amp; Consumer</h3>
+            <p data-i18n="ind.smarthome.short">Connected hubs, relay boards, wall panels and appliance controllers.</p>
+            <span class="ind-card-foot"><span data-i18n="ind.open">Open field guide</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
 
-        <section class="section pressures" id="design-pressures" aria-labelledby="pressTitle">
-          <div class="container">
-            <div class="section-head" data-reveal>
-              <div>
-                <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="press.eyebrow">Design pressures</span></p>
-                <h2 id="pressTitle" data-i18n="press.title">Four pressures we solve before they reach your line.</h2>
-              </div>
-              <p class="section-intro" data-i18n="press.intro">Most hard problems in electronics come down to heat, speed, size or time in service. Our answer usually starts with the stack-up.</p>
-            </div>
-            <div class="pressure-grid">
-              <article class="pressure-card">
-                <div class="pressure-top"><span class="pressure-num">01</span><span class="pressure-rule" aria-hidden="true"></span></div>
-                <h3 data-i18n="press.1.title">Heat with nowhere to go</h3>
-                <p class="pressure-problem" data-i18n="press.1.problem">Power-dense products pack more current into smaller enclosures, often with no room for a fan.</p>
-                <div class="pressure-answer">
-                  <span class="pressure-label" data-i18n="press.responseLabel">Our engineering response</span>
-                  <p data-i18n="press.1.response">Heavy copper planes up to 12 oz, thermal via arrays, metal-core laminates and aluminium-backed options.</p>
-                </div>
-              </article>
-              <article class="pressure-card">
-                <div class="pressure-top"><span class="pressure-num">02</span><span class="pressure-rule" aria-hidden="true"></span></div>
-                <h3 data-i18n="press.2.title">Gigabit signals on a thin margin</h3>
-                <p class="pressure-problem" data-i18n="press.2.problem">At high speed, a small impedance shift or an unused via stub can close the eye of the signal.</p>
-                <div class="pressure-answer">
-                  <span class="pressure-label" data-i18n="press.responseLabel">Our engineering response</span>
-                  <p data-i18n="press.2.response">Low-loss laminates, ±5% impedance control with TDR verification and back-drilling on high-speed via transitions.</p>
-                </div>
-              </article>
-              <article class="pressure-card">
-                <div class="pressure-top"><span class="pressure-num">03</span><span class="pressure-rule" aria-hidden="true"></span></div>
-                <h3 data-i18n="press.3.title">Smaller with every revision</h3>
-                <p class="pressure-problem" data-i18n="press.3.problem">Each generation adds functions while the enclosure keeps shrinking. The layout has to become denser without making assembly fragile.</p>
-                <div class="pressure-answer">
-                  <span class="pressure-label" data-i18n="press.responseLabel">Our engineering response</span>
-                  <p data-i18n="press.3.response">Any-layer HDI with 75 µm laser microvias, 01005 placement and rigid-flex constructions up to eight layers.</p>
-                </div>
-              </article>
-              <article class="pressure-card">
-                <div class="pressure-top"><span class="pressure-num">04</span><span class="pressure-rule" aria-hidden="true"></span></div>
-                <h3 data-i18n="press.4.title">Built to last a decade</h3>
-                <p class="pressure-problem" data-i18n="press.4.problem">Vibration, humidity, thermal cycling and contamination all find the weakest joint eventually.</p>
-                <div class="pressure-answer">
-                  <span class="pressure-label" data-i18n="press.responseLabel">Our engineering response</span>
-                  <p data-i18n="press.4.response">High-Tg FR-4 or polyimide, conformal coating, X-ray inspection and traceable lot records.</p>
-                </div>
-              </article>
-            </div>
+    <section class="ind-sectors" aria-labelledby="indSectorsTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.sectorEyebrow">Also on the floor</span></p>
+            <h2 id="indSectorsTitle" data-i18n="ind.sectorTitle">Eight sectors, one manufacturing process.</h2>
           </div>
-        </section>
-
-    <section class="cta-band" id="contact" aria-labelledby="ctaTitle">
-          <div class="cta-trace" aria-hidden="true"></div>
-          <div class="container cta-inner">
-            <div class="cta-copy" data-reveal>
-              <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="cta.eyebrow">Start a project</span></p>
-              <h2 id="ctaTitle" data-i18n="cta.title">Ready to build your next board?</h2>
-              <p data-i18n="cta.body">Send your files or tell us what you're working on. We'll reply with DFM feedback and a clear quotation within one business day.</p>
-            </div>
-            <div class="cta-actions" data-reveal>
-              <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey">
-                <span data-i18n="cta.button">Request a quote</span>
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-              </button>
-            </div>
-          </div>
-        </section>
+          <p class="section-intro" data-i18n="ind.sectorIntro">The same DFM, fabrication, assembly and test discipline travels across these adjacent markets.</p>
+        </div>
+        <ul class="ind-sector-list" role="list">
+          <li data-i18n="ind.sector1">Industrial control</li>
+          <li data-i18n="ind.sector2">IoT &amp; telemetry</li>
+          <li data-i18n="ind.sector3">Power &amp; energy</li>
+          <li data-i18n="ind.sector4">Smart home</li>
+          <li data-i18n="ind.sector5">Automation &amp; robotics</li>
+          <li data-i18n="ind.sector6">Building systems</li>
+          <li data-i18n="ind.sector7">Test &amp; instrumentation</li>
+          <li data-i18n="ind.sector8">Security &amp; access</li>
+        </ul>
+      </div>
+    </section>
+    <section class="cta-band faq-closing ind-closing" id="contact" aria-labelledby="indCtaTitle">
+      <div class="cta-trace" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <div class="cta-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="ind.ctaEyebrow">Not sure which field fits?</span></p>
+          <h2 id="indCtaTitle" data-i18n="ind.ctaTitle">Send the application. We'll find the right build.</h2>
+          <p data-i18n="ind.ctaBody">Tell us the environment, the enclosure and the volume. Our engineers will propose a stack-up, materials and test plan that fit the product, not just the Gerber.</p>
+        </div>
+        <div class="cta-actions" data-reveal>
+          <a class="btn btn--cta btn--lg" href="quote.html" data-internal data-base="quote.html">
+            <span data-i18n="ind.ctaButton">Get a Quote</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+          <p class="cta-alt"><a href="faq.html" data-internal data-base="faq.html"><span data-i18n="ind.ctaAlt">Read the FAQ</span> <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
