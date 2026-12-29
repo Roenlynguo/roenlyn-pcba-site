@@ -1631,7 +1631,13 @@
     "ind.iot-smart-devices.faq4.q": "What assembly and test options fit compact IoT boards?",
     "ind.iot-smart-devices.faq4.a": "Fine-pitch SMT down to 01005 passives and BGA/QFN, through-hole, conformal coating, 3D SPI, 100% AOI, X-ray sampling, flying probe, ICT and functional test where agreed.",
     "ind.iot-smart-devices.faq5.q": "Can you help with certification samples and documentation?",
-    "ind.iot-smart-devices.faq5.a": "We can build samples for firmware, enclosure and certification testing and provide available material declarations, inspection records and test logs. Confirm the document package you need in your RFQ."
+    "ind.iot-smart-devices.faq5.a": "We can build samples for firmware, enclosure and certification testing and provide available material declarations, inspection records and test logs. Confirm the document package you need in your RFQ.",
+    "footer.statementEyebrow": "ROENLYN · PCB & PCBA",
+    "footer.support": "Plan & support",
+    "footer.cap1": "PCB fabrication",
+    "footer.cap2": "SMT assembly",
+    "footer.cap3": "Component sourcing",
+    "footer.cap4": "Box build"
   };
 
   const ES = {
@@ -3264,7 +3270,13 @@
     "ind.iot-smart-devices.faq4.q": "¿Qué ensamblaje y prueba convienen a placas IoT compactas?",
     "ind.iot-smart-devices.faq4.a": "SMT de paso fino hasta pasivos 01005 y BGA/QFN, through-hole, recubrimiento conformal, SPI 3D, AOI 100%, muestreo de rayos X, flying probe, ICT y prueba funcional según acuerdo.",
     "ind.iot-smart-devices.faq5.q": "¿Ayudan con muestras de certificación y documentación?",
-    "ind.iot-smart-devices.faq5.a": "Podemos construir muestras para firmware, caja y pruebas de certificación y entregar declaraciones de materiales, registros de inspección y logs disponibles. Confirma el paquete documental en tu RFQ."
+    "ind.iot-smart-devices.faq5.a": "Podemos construir muestras para firmware, caja y pruebas de certificación y entregar declaraciones de materiales, registros de inspección y logs disponibles. Confirma el paquete documental en tu RFQ.",
+    "footer.statementEyebrow": "ROENLYN · PCB y PCBA",
+    "footer.support": "Planificación y soporte",
+    "footer.cap1": "Fabricación de PCB",
+    "footer.cap2": "Ensamblaje SMT",
+    "footer.cap3": "Compra de componentes",
+    "footer.cap4": "Montaje final"
   };
 
   const I18N = { en: EN, es: ES };

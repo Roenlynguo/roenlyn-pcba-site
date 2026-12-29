@@ -1372,3 +1372,132 @@ html { scroll-behavior: auto !important; }
   .desktop-nav { gap: 8px; }
   .desktop-nav a { font-size: .765rem; }
 }
+
+/* ==========================================================================
+   Brand footer — editorial closing block with statement, capability tags,
+   two link groups and a large outlined wordmark.
+   ========================================================================== */
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  padding-block: 0 22px;
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+.site-footer > .container { position: relative; z-index: 1; }
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--footer-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--footer-line) 1px, transparent 1px);
+  background-size: 88px 88px;
+  opacity: .2;
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, .1), #000 45%, #000 100%);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, .1), #000 45%, #000 100%);
+}
+.site-footer::after {
+  content: "ROENLYN";
+  position: absolute;
+  z-index: 0;
+  right: -0.035em;
+  bottom: -0.16em;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--footer-line);
+  font-size: clamp(11rem, 26vw, 25rem);
+  font-weight: 800;
+  line-height: .9;
+  letter-spacing: -.08em;
+  opacity: .55;
+  pointer-events: none;
+  user-select: none;
+}
+.footer-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  padding: clamp(44px, 5.2vw, 72px) 0 clamp(30px, 4vw, 46px);
+  border-bottom: 1px solid var(--footer-line);
+}
+.footer-kicker {
+  margin: 0 0 13px;
+  color: var(--footer-accent);
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.footer-statement {
+  max-width: 15ch;
+  margin: 0;
+  color: var(--footer-text);
+  font-size: clamp(2.45rem, 5vw, 4.4rem);
+  font-weight: 700;
+  line-height: .98;
+  letter-spacing: -.055em;
+}
+.footer-statement-accent { color: var(--footer-accent); }
+.footer-quote-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  min-height: 52px;
+  padding: 0 22px;
+  color: #071b23;
+  background: var(--footer-accent);
+  border-radius: 999px;
+  font-size: .84rem;
+  font-weight: 800;
+  letter-spacing: .035em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .2);
+  transition: transform .2s ease, filter .2s ease;
+}
+.footer-quote-cta:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.footer-quote-cta .icon { width: 17px; height: 17px; }
+.footer-grid {
+  grid-template-columns: minmax(0, 1.5fr) minmax(150px, .42fr) minmax(195px, .52fr);
+  gap: clamp(28px, 5vw, 72px);
+  padding: clamp(36px, 4.2vw, 54px) 0 clamp(36px, 4.2vw, 48px);
+  border-bottom: 1px solid var(--footer-line);
+}
+.footer-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.footer-tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 6px 11px;
+  color: var(--footer-text);
+  background: rgba(255, 255, 255, .035);
+  border: 1px solid var(--footer-line);
+  border-radius: 999px;
+  font-size: .74rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.footer-tags .icon { flex: none; width: 14px; height: 14px; color: var(--footer-accent); }
+.footer-col--support > a.footer-style-link { margin-top: 12px; }
+.footer-bottom { position: relative; z-index: 1; padding-top: 21px; }
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(170px, .5fr); }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .footer-top { align-items: flex-start; flex-direction: column; gap: 22px; }
+  .footer-statement { max-width: 100%; }
+  .footer-grid { grid-template-columns: 1fr; gap: 25px; }
+  .footer-brand { grid-column: auto; }
+  .site-footer::after { font-size: clamp(8rem, 40vw, 13rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer-quote-cta { transition: none; }
+  .footer-quote-cta:hover { transform: none; }
+}

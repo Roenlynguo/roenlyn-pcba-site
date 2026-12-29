@@ -26,10 +26,10 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <link rel="stylesheet" href="kb-pages.css?v=1">
   <link rel="stylesheet" href="kb-directory.css?v=4">
-  <script src="app.js?v=12" defer></script>
+  <script src="app.js?v=13" defer></script>
   <script src="order-search.js?v=2" defer></script>
 
 </head>
@@ -226,12 +226,28 @@
   </main>
 
   <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-statement-wrap">
+        <p class="footer-kicker" data-i18n="footer.statementEyebrow">ROENLYN · PCB &amp; PCBA</p>
+        <p class="footer-statement"><span data-i18n="hero.title1">From bare board</span><br><span data-i18n="hero.title2">to finished</span> <span class="footer-statement-accent" data-i18n="hero.title3">product.</span></p>
+      </div>
+      <a class="footer-quote-cta" href="quote.html" data-internal data-base="quote.html">
+        <span data-i18n="footer.getQuote">Get a Quote</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </a>
+    </div>
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
           <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
         </a>
         <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
+        <ul class="footer-tags" role="list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg><span data-i18n="footer.cap1">PCB fabrication</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg><span data-i18n="footer.cap2">SMT assembly</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg><span data-i18n="footer.cap3">Component sourcing</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-factory"></use></svg><span data-i18n="footer.cap4">Box build</span></li>
+        </ul>
       </div>
 
       <nav class="footer-col" aria-label="Explore" data-i18n-attr="aria-label:footer.explore">
@@ -240,9 +256,13 @@
         <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
         <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
         <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+      </nav>
+
+      <nav class="footer-col footer-col--support" aria-label="Plan &amp; support" data-i18n-attr="aria-label:footer.support">
+        <h3 data-i18n="footer.support">Plan &amp; support</h3>
         <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
-        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="footer.shipping">Shipping &amp; Delivery</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
         <a href="quote.html" data-internal data-base="quote.html" data-i18n="footer.getQuote">Get a Quote</a>
         <a href="style-cards.html" class="footer-style-link" data-internal data-base="style-cards.html" data-i18n="footer.styleLink">Style directions</a>
       </nav>
