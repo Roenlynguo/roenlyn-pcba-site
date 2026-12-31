@@ -391,5 +391,31 @@
     });
   }
 
+  // Prefill from the price calculator link, when present.
+  (function prefillFromQuery() {
+    var params = new URLSearchParams(window.location.search);
+    if (!params.toString()) return;
+    function setInput(field, key) {
+      var value = params.get(key);
+      if (field && value !== null && value !== "") field.value = value;
+    }
+    function setSelect(field, key) {
+      var value = params.get(key);
+      if (!field || value === null || value === "") return;
+      for (var i = 0; i < field.options.length; i++) {
+        if (field.options[i].value === value) {
+          field.value = value;
+          return;
+        }
+      }
+    }
+    setInput(qty, "quantity");
+    setInput(width, "width");
+    setInput(height, "height");
+    setSelect(layers, "layers");
+    setSelect(thickness, "thickness");
+    setSelect(finish, "finish");
+  })();
+
   updateSummary();
 })();

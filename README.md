@@ -33,6 +33,11 @@
 | `guides/<slug>.html` | **5 个独立指南章节页**：每章独立大图 Hero + 产品实拍图 + 章节正文 + Field note + 工程检查清单 + 视觉模块 + Common mistakes + Send inquiry（无同页目录，每章独立 URL） |
 | `blog.html` | **Blog 浅色编辑目录页**：参考 AdvancedPCB Blog 的亮色版式，标题 + 2 篇文章列表（封面图、分类、日期、阅读时间、一句摘要、Read more）+ Send inquiry CTA |
 | `blog/<slug>.html` | **2 篇 NextPCB 式技术文章页**：浅色背景、标题、Posted / Last Updated / Writer、摘要、Table of Contents、At a glance 对照表、5 节正文、6 条 FAQ、Recommended article、About the Author、末尾 Send inquiry |
+| `privacy.html` | **Privacy Policy**：亮色法务 Hero + 生效日期/适用范围/联系邮箱 + Privacy at a glance 3 卡 + 数据收集表 + 10 个编号条款 + 联系 CTA |
+| `terms.html` | **Terms of Service**：同样法务版式 + 4 条摘要卡 + 报价到交付表 + 11 个编号条款（报价/订单/付款/交期/运输/质量/变更/责任等）+ 联系 CTA |
+| `404.html` | **自定义 404**：大号 404、Page not found、Back to Home 按钮、产品图、3 个常用入口；支持 GitHub Pages 任意丢失路径 |
+| `price/index.html` | **在线报价器 `/price/`**：层数、板厚、尺寸、数量、表面处理 → 实时 USD 参考价 + 预计交期 → 一键带入报价表单；含价格因素、假设说明、FAQ |
+| `price.html` | 旧式 `.html` 地址跳转到 `price/` |
 | `style-cards.html` | 三张视觉风格卡与首页预览入口 |
 
 - 点击顶部 `Capabilities / Industries / Quality / Company / How It Works / Shipping / FAQ` 会打开各自独立的 HTML 页面，当前页导航高亮；右上角 `Get a quote` 及移动端菜单 CTA 直达 `quote.html`；移动端菜单与页脚也都有 `Shipping & Delivery` 和 `Get a Quote` 链接。首页仍保留 `#process` 四步概览区块。
@@ -42,7 +47,7 @@
 ## 内容规模
 
 - 站内可见文字约 17,100 字符（首页）/ 11,800（Capabilities）/ 11,200（Industries）/ 11,200（Quality）/ 8,000（Company）/ 12,000（FAQ），相比上一版每个内页约翻倍。
-- EN / ES 各 **2051 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
+- EN / ES 各 **2335 个文案键**，字典结构一一对应；新增内容全部支持中英切换。
 - 能力：6 项服务卡、12 组 Fab / Assembly 技术参数、3 种生产阶段。
 - 行业：**目录页（带搜索）→ 2 个独立行业深度页**。2 张行业卡：Industrial Control、IoT & Smart Devices；每张卡都打开自己的独立行业页。每张行业页含 7 个内容模块、13 张分析/标准卡、4 项指标、10 个应用标签、8 行规格、5 步流程、5 条 FAQ、大图 Hero、3 张配图和 Get a Quote。
 - 质量：4 个质量数字、6 个检测环节、6 项标准、4 类可追溯记录。
@@ -98,6 +103,9 @@ shipping-search.js      Shipping 本地搜索：内置 20 条中英索引（4 �
 quote-page.js           Get a Quote 页校验、实时摘要与双通道提交（FormSubmit + 班级询盘接口）
 guides-blog.css         Design Guides 与 Blog 的专用视觉样式（Stack-up 图解、杂志卡片、文章排版、Pull Quote）
 guides-search.js        Design Guides 本地搜索：内置 5 条中英章节索引，结果直接打开独立章节页
+legal-pricing.css       Privacy / Terms / 404 / 报价器的专用视觉样式
+price-calculator.js     报价器实时计算、交期估算与带入询价表单
+price/                  报价器页面目录（/price/）
 industries.css          行业目录的工厂大图 Hero、行业图片卡、行业深度页板卡图框与编号段落样式
 industry-search.js      行业搜索：内置 24 条中英索引（2 个行业页 + 6 个核心段落 + 2 个规格 + 2 个流程 + 2 个标准 + 10 条 FAQ）
 app.js                  EN/ES 字典（各 1973 键）、主题/语言同步、询价弹窗与 FormSubmit 发送、校验、菜单

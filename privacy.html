@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en" data-theme="precision">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pp.metaTitle">Privacy Policy | ROENLYN PCB &amp; PCBA</title>
+  <meta name="description" id="metaDescription" content="How ROENLYN collects, uses, stores and protects inquiry details, design files and order information — and how to contact us about privacy.">
+  <meta name="theme-color" id="themeColor" content="#0D222D">
+  <meta property="og:title" content="Privacy Policy | ROENLYN PCB &amp; PCBA">
+  <meta property="og:description" content="How ROENLYN collects, uses, stores and protects inquiry details, design files and order information — and how to contact us about privacy.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search);
+        var t = q.get("theme");
+        if (t === "precision" || t === "signal" || t === "paper") {
+          document.documentElement.dataset.theme = t;
+        } else {
+          var s = localStorage.getItem("roenlyn-theme");
+          if (s === "precision" || s === "signal" || s === "paper") document.documentElement.dataset.theme = s;
+        }
+        var l = q.get("lang") || localStorage.getItem("roenlyn-lang");
+        if (l === "en" || l === "es") document.documentElement.lang = l;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=9">
+  <script src="app.js?v=18" defer></script>
+  <link rel="stylesheet" href="legal-pricing.css?v=1">
+</head>
+<body data-page="privacy" data-meta-key="pp.metaDesc">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Icon sprite: one consistent, hand-drawn line family. -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L19.5 6.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.7 3.2 14.3 0 18M12 3c-3.2 3.7-3.2 14.3 0 18"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-3.5-3.5M20 16H5l3.5 3.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 3.5h3.5l1.8 4.5-2.4 1.8a14.3 14.3 0 0 0 6.1 6.1l1.8-2.4 4.5 1.8v3.5c0 1-.8 1.7-1.8 1.7C10.2 21 3 13.8 3 5.3c0-1 .9-1.8 2.2-1.8Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10.2c0 5-8 11.8-8 11.8s-8-6.8-8-11.8a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.2" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.3l3.3 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4V4h3l3 17H3Z"/><path d="M7 17h1M12 17h1M17 17h1"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></symbol>
+  </svg>
+
+  <header class="masthead" id="top">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="topbar.note">ROENLYN · From bare board to finished product</span></p>
+        <div class="topbar-meta"><a href="design-guides.html" data-internal data-base="design-guides.html" data-i18n="nav.guides">Design Guides</a><span aria-hidden="true">/</span><a href="blog.html" data-internal data-base="blog.html" data-i18n="nav.blog">Blog</a><span aria-hidden="true">/</span><a href="price/" data-internal data-base="price/" data-i18n="nav.price">Price</a></div>
+      </div>
+    </div>
+    <div class="nav-shell">
+      <div class="container nav-row">
+        <a class="brand" href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+          <img class="logo logo--light" src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+          <img class="logo logo--dark" src="assets/logo-dark.svg" width="390" height="100" alt="">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:nav.primaryLabel">
+          <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+          <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+          <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+          <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+          <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
+          <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="nav.shipping">Shipping</a>
+          <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Spanish" title="Switch to Spanish" data-i18n-attr="aria-label:nav.langSwitch;title:nav.langSwitch">
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-globe"></use></svg>
+            <span class="lang-current">EN</span>
+            <span class="lang-slash" aria-hidden="true">/</span>
+            <span class="lang-other">ES</span>
+            <svg class="icon icon--xs lang-swap" aria-hidden="true"><use href="#i-swap"></use></svg>
+          </button>
+          <a class="btn btn--primary btn--nav" href="quote.html" data-internal data-base="quote.html" data-i18n="nav.quote">Get a quote</a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" data-i18n-attr="aria-label:nav.mobileLabel" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+        <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+        <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+        <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
+        <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="nav.shipping">Shipping</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="design-guides.html" data-internal data-base="design-guides.html" data-i18n="nav.guides">Design Guides</a>
+        <a href="blog.html" data-internal data-base="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="price/" data-internal data-base="price/" data-i18n="nav.price">Price</a>
+        <a class="btn btn--primary btn--lg" href="quote.html" data-internal data-base="quote.html"><span data-i18n="nav.quote">Get a quote</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+    </nav>
+  </header>
+
+    <main id="main">
+    <section class="lp-legal-hero" aria-labelledby="legalTitle">
+      <span class="lp-legal-watermark" aria-hidden="true">PRIVACY</span>
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="pp.eyebrow">Legal / Privacy</span></p>
+        <h1 id="legalTitle" data-i18n="pp.title">Privacy Policy</h1>
+        <p class="lp-legal-lede" data-i18n="pp.lede">This policy explains what ROENLYN collects when you request a quote, send design files or use this website — and how that information is used, stored and protected.</p>
+        <div class="lp-legal-meta">
+          <div><span data-i18n="pp.effectiveLabel">Effective date</span><strong data-i18n="pp.effectiveDate">December 31, 2026</strong></div>
+          <div><span data-i18n="pp.scopeLabel">Applies to</span><strong data-i18n="pp.scopeValue">ROENLYN PCB &amp; PCBA website, quotes and orders</strong></div>
+          <div><span data-i18n="pp.contactLabel">Contact</span><strong data-i18n="pp.contactValue">2039846245@qq.com</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-legal-body">
+      <div class="container">
+        <div class="lp-summary">
+          <div class="lp-summary-head">
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="pp.summaryEyebrow">Privacy at a glance</span></p>
+            <h2 data-i18n="pp.summaryTitle">What this policy covers</h2>
+            <p data-i18n="pp.summaryIntro">We collect only the information needed to answer your inquiry, review the build and deliver the order. The short version is below; the full details follow.</p>
+          </div>
+          <div class="lp-summary-grid">
+            <article class="lp-summary-card">
+              <span class="lp-summary-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
+              <h3 data-i18n="pp.card1.t">What you give us</h3>
+              <p data-i18n="pp.card1.d">Your email, contact details, order requirements and the files you send for review or production.</p>
+            </article>
+            <article class="lp-summary-card">
+              <span class="lp-summary-icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+              <h3 data-i18n="pp.card2.t">What we use it for</h3>
+              <p data-i18n="pp.card2.d">Quoting, DFM review, manufacturing, shipping, support and the records needed to repeat a build.</p>
+            </article>
+            <article class="lp-summary-card">
+              <span class="lp-summary-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+              <h3 data-i18n="pp.card3.t">What we never do</h3>
+              <p data-i18n="pp.card3.d">We do not sell your contact data or design files, and we do not share them for unrelated marketing.</p>
+            </article>
+          </div>
+        </div>
+
+        <section class="lp-table-block" aria-labelledby="lpTableTitle">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="pp.eyebrow">Legal / Privacy</span></p>
+          <h2 id="lpTableTitle" data-i18n="pp.tableTitle">Information we collect</h2>
+          <p class="lp-table-intro" data-i18n="pp.tableIntro">We collect information in the categories below. Not every category applies to every inquiry.</p>
+          <div class="lp-table-wrap">
+            <table class="lp-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="pp.table.c1">Category</th>
+                  <th scope="col" data-i18n="pp.table.c2">Examples</th>
+                  <th scope="col" data-i18n="pp.table.c3">Why we need it</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" data-i18n="pp.table.r1.c1">Contact details</th>
+                  <td data-i18n="pp.table.r1.c2">Name, email, company, phone if you provide it</td>
+                  <td data-i18n="pp.table.r1.c3">Reply to your inquiry and confirm the order</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="pp.table.r2.c1">Order and technical data</th>
+                  <td data-i18n="pp.table.r2.c2">Gerber, BOM, drawings, stack-up, quantity, delivery details</td>
+                  <td data-i18n="pp.table.r2.c3">Review, quote and manufacture the board</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="pp.table.r3.c1">Communication</th>
+                  <td data-i18n="pp.table.r3.c2">Emails, form messages, revision notes</td>
+                  <td data-i18n="pp.table.r3.c3">Keep a record of decisions and approvals</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="pp.table.r4.c1">Payment and shipping</th>
+                  <td data-i18n="pp.table.r4.c2">Billing name, shipping address, carrier tracking</td>
+                  <td data-i18n="pp.table.r4.c3">Process payment and deliver the order</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="pp.table.r5.c1">Website preferences</th>
+                  <td data-i18n="pp.table.r5.c2">Theme and language choice stored in your browser</td>
+                  <td data-i18n="pp.table.r5.c3">Remember the view you selected</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="lp-doc">
+          <section class="lp-section" id="collection">
+            <div class="lp-section-num" aria-hidden="true">01</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec1.title">Information you give us</h2>
+                            <p data-i18n="pp.sec1.p1">We collect the details you type into the quote form, send by email or upload with an order. That usually includes your name, email address, company and the board specification you want us to review.</p>
+              <p data-i18n="pp.sec1.p2">When you ask for a production quote, we also need technical files such as Gerber, drill, BOM, centroid, stack-up or fabrication notes. The more complete the package, the fewer questions we need to ask before we can reply.</p>
+              <ul class="lp-list">
+                <li data-i18n="pp.sec1.b1">Contact details you choose to share</li>
+                <li data-i18n="pp.sec1.b2">Board, order and delivery requirements</li>
+                <li data-i18n="pp.sec1.b3">Files and messages you send for review or production</li>
+              </ul>
+            </div>
+          </section>
+          <section class="lp-section" id="use">
+            <div class="lp-section-num" aria-hidden="true">02</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec2.title">How we use information</h2>
+                            <p data-i18n="pp.sec2.p1">We use your information to reply to the inquiry, review the files, prepare a quotation and carry out the work you approve. The same records help us answer questions about an existing order and repeat a build consistently.</p>
+              <p data-i18n="pp.sec2.p2">We may also use contact details to confirm an approval, flag a technical question or send a delivery update. We do not use your design files to advertise a different product or to contact your customers.</p>
+              <ul class="lp-list">
+                <li data-i18n="pp.sec2.b1">Prepare quotations and engineering feedback</li>
+                <li data-i18n="pp.sec2.b2">Manufacture, inspect, ship and support the order</li>
+                <li data-i18n="pp.sec2.b3">Keep an audit trail of approvals and revisions</li>
+              </ul>
+            </div>
+          </section>
+          <section class="lp-section" id="files">
+            <div class="lp-section-num" aria-hidden="true">03</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec3.title">Design files and confidentiality</h2>
+                            <p data-i18n="pp.sec3.p1">Your design files remain your property. We use them only to evaluate, quote, manufacture or support the order you requested, and we limit access to people who need the files for that work.</p>
+              <p data-i18n="pp.sec3.p2">Please do not send information you are not allowed to share. If your project needs a confidentiality agreement, tell us before the upload so we can agree on the handling process first.</p>
+              <ul class="lp-list">
+                <li data-i18n="pp.sec3.b1">Design files are used for the requested build</li>
+                <li data-i18n="pp.sec3.b2">Access is limited to the people doing the work</li>
+                <li data-i18n="pp.sec3.b3">Confidentiality requirements can be agreed before files are sent</li>
+              </ul>
+            </div>
+          </section>
+          <section class="lp-section" id="sharing">
+            <div class="lp-section-num" aria-hidden="true">04</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec4.title">When we share information</h2>
+                            <p data-i18n="pp.sec4.p1">We share information only when it is needed to deliver the service. A shipping carrier needs the delivery address, a payment provider needs payment details, and a service provider may host the form or email system that carries your message.</p>
+              <p data-i18n="pp.sec4.p2">We may also disclose information if the law requires it, if it is needed to protect our rights or if you ask us to share it with another party. We do not sell personal information or use it for unrelated advertising.</p>
+              <ul class="lp-list">
+                <li data-i18n="pp.sec4.b1">Logistics and payment providers when needed to complete an order</li>
+                <li data-i18n="pp.sec4.b2">Form, email and hosting providers that process messages for us</li>
+                <li data-i18n="pp.sec4.b3">Legal or safety disclosures where required</li>
+              </ul>
+            </div>
+          </section>
+          <section class="lp-section" id="providers">
+            <div class="lp-section-num" aria-hidden="true">05</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec5.title">Service providers and transfers</h2>
+                            <p data-i18n="pp.sec5.p1">Our website is hosted on GitHub Pages. Quote forms are delivered through FormSubmit and the inquiry record used by our team, and email may be handled by our mail provider. Those services process data on our behalf or under their own terms.</p>
+              <p data-i18n="pp.sec5.p2">Some providers operate outside the country where you are located. When a provider processes information for us, we choose services that are appropriate for the task and limit what we send to what the task requires.</p>
+            </div>
+          </section>
+          <section class="lp-section" id="cookies">
+            <div class="lp-section-num" aria-hidden="true">06</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec6.title">Cookies and browser preferences</h2>
+                            <p data-i18n="pp.sec6.p1">This site does not run advertising or cross-site tracking cookies. We store your theme and language choice in your browser so the pages you open keep the view you selected.</p>
+              <p data-i18n="pp.sec6.p2">Hosting and form providers may keep standard technical logs such as IP address, browser type, requested page and timestamp. Those logs help keep the service available and diagnose errors.</p>
+            </div>
+          </section>
+          <section class="lp-section" id="retention">
+            <div class="lp-section-num" aria-hidden="true">07</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec7.title">How long we keep records</h2>
+                            <p data-i18n="pp.sec7.p1">We keep inquiry and order records for as long as needed to answer the request, repeat the order and meet recordkeeping or legal obligations. The exact period depends on the type of record and the project.</p>
+              <p data-i18n="pp.sec7.p2">When a record is no longer needed, we delete or archive it in a way that limits access. If you ask us to remove an inquiry that is not part of an active or completed order, we will review the request and explain any record we must keep.</p>
+            </div>
+          </section>
+          <section class="lp-section" id="security">
+            <div class="lp-section-num" aria-hidden="true">08</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec8.title">How we protect information</h2>
+                            <p data-i18n="pp.sec8.p1">We use access controls, sensible retention and careful handling to reduce the risk of loss, misuse or unauthorised access. No website or email system can promise perfect security, so we also rely on clear handoffs and approvals.</p>
+              <p data-i18n="pp.sec8.p2">If you believe a message or file was sent to the wrong place, contact us immediately. Please do not send passwords, payment card numbers or other secrets through the website form.</p>
+              <ul class="lp-list">
+                <li data-i18n="pp.sec8.b1">Limit access to people working on your request</li>
+                <li data-i18n="pp.sec8.b2">Do not send passwords or card numbers by form</li>
+                <li data-i18n="pp.sec8.b3">Report a suspected privacy issue directly to our team</li>
+              </ul>
+            </div>
+          </section>
+          <section class="lp-section" id="choices">
+            <div class="lp-section-num" aria-hidden="true">09</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec9.title">Your choices and rights</h2>
+                            <p data-i18n="pp.sec9.p1">You can ask what information we hold about you, ask for a correction, withdraw a consent where we rely on one, or ask us to delete information that we do not need to keep. We may need to verify the request before acting on it.</p>
+              <p data-i18n="pp.sec9.p2">You can also stop non-essential email at any time by replying to the message and telling us. Order, quality and delivery messages may still be needed to complete a build you asked us to run.</p>
+              <ul class="lp-list">
+                <li data-i18n="pp.sec9.b1">Ask for access or correction</li>
+                <li data-i18n="pp.sec9.b2">Ask for deletion where records are not required</li>
+                <li data-i18n="pp.sec9.b3">Opt out of non-essential messages</li>
+              </ul>
+            </div>
+          </section>
+          <section class="lp-section" id="changes">
+            <div class="lp-section-num" aria-hidden="true">10</div>
+            <div class="lp-section-main">
+              <h2 data-i18n="pp.sec10.title">Changes to this policy</h2>
+                            <p data-i18n="pp.sec10.p1">We may update this policy when our website, services or recordkeeping changes. The effective date at the top of the page shows when the current version starts.</p>
+              <p data-i18n="pp.sec10.p2">If a change is material, we will make it clear on this page or in a direct message to people who have an active project with us. Continued use of the site after the effective date means you have read the updated version.</p>
+            </div>
+          </section>
+        </div>
+
+        <section class="lp-contact" aria-labelledby="lpContactTitle">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="pp.contactEyebrow">Questions about privacy?</span></p>
+            <h2 id="lpContactTitle" data-i18n="pp.contactTitle">Talk to a person, not a robot.</h2>
+            <p data-i18n="pp.contactBody">If you have a privacy question, a file-handling request or a concern about an inquiry, email us directly. We will reply with a clear answer and, where needed, a specific next step.</p>
+          </div>
+          <div class="lp-contact-actions">
+            <button class="btn btn--cta btn--lg js-quote" type="button" data-service="turnkey"><span data-i18n="pp.contactButton">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            <a class="lp-contact-mail" href="mailto:2039846245@qq.com"><span data-i18n="pp.contactAlt">Email 2039846245@qq.com</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-statement-wrap">
+        <p class="footer-kicker" data-i18n="footer.statementEyebrow">ROENLYN · PCB &amp; PCBA</p>
+        <p class="footer-statement"><span data-i18n="hero.title1">From bare board</span><br><span data-i18n="hero.title2">to finished</span> <span class="footer-statement-accent" data-i18n="hero.title3">product.</span></p>
+      </div>
+      <a class="footer-quote-cta" href="quote.html" data-internal data-base="quote.html">
+        <span data-i18n="footer.getQuote">Get a Quote</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </a>
+    </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" data-internal data-base="index.html" aria-label="ROENLYN — Home" data-i18n-attr="aria-label:nav.homeLabel">
+          <img src="assets/logo-light.svg" width="390" height="100" alt="ROENLYN">
+        </a>
+        <p data-i18n="footer.blurb">PCB fabrication, SMT assembly, and box build — serving buyers and engineers worldwide.</p>
+        <ul class="footer-tags" role="list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg><span data-i18n="footer.cap1">PCB fabrication</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg><span data-i18n="footer.cap2">SMT assembly</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg><span data-i18n="footer.cap3">Component sourcing</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-factory"></use></svg><span data-i18n="footer.cap4">Box build</span></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Explore" data-i18n-attr="aria-label:footer.explore">
+        <h3 data-i18n="footer.explore">Explore</h3>
+        <a href="capabilities.html" data-internal data-base="capabilities.html" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="industries.html" data-internal data-base="industries.html" data-i18n="nav.industries">Industries</a>
+        <a href="quality.html" data-internal data-base="quality.html" data-i18n="nav.quality">Quality</a>
+        <a href="company.html" data-internal data-base="company.html" data-i18n="nav.company">Company</a>
+        <a href="design-guides.html" data-internal data-base="design-guides.html" data-i18n="nav.guides">Design Guides</a>
+        <a href="blog.html" data-internal data-base="blog.html" data-i18n="nav.blog">Blog</a>
+      </nav>
+
+      <nav class="footer-col footer-col--support" aria-label="Plan &amp; support" data-i18n-attr="aria-label:footer.support">
+        <h3 data-i18n="footer.support">Plan &amp; support</h3>
+        <a href="how-it-works.html" data-internal data-base="how-it-works.html" data-i18n="nav.how">How It Works</a>
+        <a href="shipping.html" data-internal data-base="shipping.html" data-i18n="footer.shipping">Shipping &amp; Delivery</a>
+        <a href="faq.html" data-internal data-base="faq.html" data-i18n="nav.faq">FAQ</a>
+        <a href="quote.html" data-internal data-base="quote.html" data-i18n="footer.getQuote">Get a Quote</a>
+        <a href="price/" data-internal data-base="price/" data-i18n="nav.priceLong">Instant price</a>
+        <a href="style-cards.html" class="footer-style-link" data-internal data-base="style-cards.html" data-i18n="footer.styleLink">Style directions</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 ROENLYN. All rights reserved.</p>
+        <nav class="footer-legal" aria-label="Legal"><a aria-current="page" href="privacy.html" data-internal data-base="privacy.html" data-i18n="nav.privacy">Privacy Policy</a><a href="terms.html" data-internal data-base="terms.html" data-i18n="nav.terms">Terms of Service</a></nav>
+      <a href="#top" class="back-top"><span data-i18n="footer.backTop">Back to top</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <!-- QUOTE DIALOG -->
+  <dialog class="quote-dialog" id="quoteDialog" aria-labelledby="quoteTitle">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span data-i18n="quote.eyebrow">RFQ</span></p>
+          <h2 id="quoteTitle" data-i18n="quote.title">Request a quote</h2>
+        </div>
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="Close quote form" data-i18n-attr="aria-label:quote.close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="dialog-step" id="quoteFormView">
+        <p class="dialog-lede" data-i18n="quote.lede">Share a few details and we'll send your request straight to our team.</p>
+        <p class="quote-interest" id="quoteInterest" hidden><span data-i18n="quote.interest">Starting point</span><strong id="quoteInterestValue"></strong></p>
+        <form id="quoteForm" novalidate>
+          <div class="form-error" id="formError" role="alert" hidden></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="quoteName"><span data-i18n="quote.name">Name</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="quoteName" name="name" type="text" autocomplete="name" required aria-describedby="quoteNameError" placeholder="Your name" data-i18n-attr="placeholder:quote.namePlaceholder">
+              <p class="field-error" id="quoteNameError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="quoteEmail"><span data-i18n="quote.email">Work email</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="quoteEmail" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="quoteEmailError" placeholder="you@company.com">
+              <p class="field-error" id="quoteEmailError" hidden></p>
+            </div>
+            <div class="field">
+              <label for="quoteCompany" data-i18n="quote.company">Company (optional)</label>
+              <input id="quoteCompany" name="company" type="text" autocomplete="organization" placeholder="Your company" data-i18n-attr="placeholder:quote.companyPlaceholder">
+            </div>
+            <div class="field">
+              <label for="quoteService"><span data-i18n="quote.service">What do you need?</span> <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="quoteService" name="service" required>
+                  <option value="turnkey" data-i18n="quote.serviceTurnkey">Turnkey PCB assembly</option>
+                  <option value="pcb" data-i18n="quote.servicePcb">PCB fabrication</option>
+                  <option value="smt" data-i18n="quote.serviceSmt">SMT assembly</option>
+                  <option value="box" data-i18n="quote.serviceBox">Testing &amp; box build</option>
+                  <option value="other" data-i18n="quote.serviceOther">Not sure yet</option>
+                </select>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron"></use></svg>
+              </div>
+            </div>
+          </div>
+          <div class="field field--full">
+            <label for="quoteDetails"><span data-i18n="quote.details">Project details</span> <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="quoteDetails" name="details" rows="4" required aria-describedby="quoteDetailsError quoteFileNote" placeholder="Layer count, quantity, timeline, target market…" data-i18n-attr="placeholder:quote.detailsPlaceholder"></textarea>
+            <p class="field-error" id="quoteDetailsError" hidden></p>
+            <p class="file-note" id="quoteFileNote"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="quote.fileNote">Have Gerber or BOM files? Mention them here; we'll reply with the best way to send them.</span></p>
+          </div>
+          <input name="_honey" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <p class="req-note"><span aria-hidden="true">*</span> <span data-i18n="quote.required">Required fields</span></p>
+          <div class="dialog-actions">
+            <button class="btn btn--outline" id="quoteCancel" type="button" data-i18n="quote.cancel">Cancel</button>
+            <button class="btn btn--primary" id="quoteSubmit" type="submit"><span data-i18n="quote.send">Send inquiry</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+          <p class="privacy-note" data-i18n="quote.privacy">Your details are sent to our team by email through FormSubmit and recorded in the class inquiry system so we can reply.</p>
+        </form>
+      </div>
+
+      <div class="dialog-step" id="quoteSuccessView" hidden>
+        <div class="review-check" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></div>
+        <h3 id="quoteSuccessTitle" tabindex="-1" data-i18n="quote.sentTitle">Thank you — your inquiry has been received.</h3>
+        <p class="dialog-lede" data-i18n="quote.sentBody">Your request has been sent to our team. We'll reply to your email address.</p>
+        <div class="review-actions">
+          <button class="btn btn--primary" id="quoteDone" type="button" data-i18n="quote.done">Done</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

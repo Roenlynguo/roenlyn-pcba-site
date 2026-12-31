@@ -785,6 +785,9 @@ p { text-wrap: pretty; }
 .footer-contact-line a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 4px; margin: -6px -4px; color: var(--footer-text); text-decoration: none; overflow-wrap: anywhere; }
 .footer-address, .footer-hours { max-width: 39ch; }
 .footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px 24px; padding-top: 19px; border-top: 1px solid var(--footer-line); color: var(--footer-muted); font-size: .77rem; }
+.footer-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 18px; }
+.footer-legal a { color: var(--footer-muted); text-decoration: none; }
+.footer-legal a:hover { color: var(--footer-text); text-decoration: underline; text-underline-offset: 4px; }
 .back-top { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding-block: 9px; color: var(--footer-text); font-weight: 700; text-decoration: none; }
 .back-top:hover { text-decoration: underline; text-underline-offset: 4px; }
 
