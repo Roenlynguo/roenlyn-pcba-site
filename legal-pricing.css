@@ -131,8 +131,8 @@
 .pr-stat { display: flex; flex-direction: column; gap: 2px; padding-left: 16px; border-left: 2px solid rgba(224, 173, 102, .5); }
 .pr-stat strong { color: #e0ad66; font-size: 1.45rem; line-height: 1.1; letter-spacing: -.02em; }
 .pr-stat span { color: #a9c2bd; font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
-.pr-calc-section { position: relative; z-index: 1; padding-top: clamp(52px, 6.5vw, 92px); padding-bottom: clamp(56px, 7vw, 84px); background: var(--bg); }
-.pr-calc-layout { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(300px, .86fr); gap: clamp(44px, 5vw, 80px); align-items: start; }
+.pr-calc-section { position: relative; z-index: 1; padding-top: clamp(84px, 8vw, 126px); padding-bottom: clamp(56px, 7vw, 84px); background: var(--bg); }
+.pr-calc-layout { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(300px, .86fr); gap: clamp(50px, 6vw, 96px); align-items: start; }
 .pr-form { padding: clamp(24px, 3.2vw, 40px); background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 24px 64px rgba(8, 27, 36, .14); }
 .pr-form-head .eyebrow { margin-bottom: 10px; color: var(--accent); }
 .pr-form-head h2 { margin: 0 0 9px; color: var(--ink); font-size: clamp(1.7rem, 2.5vw, 2.2rem); line-height: 1.12; letter-spacing: -.035em; }
